@@ -353,8 +353,29 @@ function parseScreener(html) {
     });
     return { dates, rows };
   };
+  // Shareholding pattern (quarterly). First table in #shareholding has quarterly dates.
+  let shareholding = null;
+  const shTables = $('#shareholding table.data-table');
+  if (shTables.length) {
+    const st = shTables.first();
+    const dates = [];
+    st.find('thead th[data-date-key]').each((i, th) => dates.push($(th).attr('data-date-key')));
+    // fallback: read header text like "Sep 2026"
+    if (!dates.length) st.find('thead th').each((i, th) => { const txt = $(th).text().trim(); if (txt) dates.push(txt); });
+    const rows = {};
+    st.find('tbody tr').each((i, tr) => {
+      const tds = $(tr).find('td');
+      if (!tds.length) return;
+      const label = $(tds[0]).text().replace(/\s*\+\s*$/, '').replace(/\s+/g, ' ').trim();
+      const vals = [];
+      tds.slice(1).each((j, td) => vals.push(num($(td).text())));
+      if (label) rows[label] = vals;
+    });
+    shareholding = { dates, rows };
+  }
+
   return {
-    top, topRaw, ranges,
+    top, topRaw, ranges, shareholding,
     q: table('#quarters'), pl: table('#profit-loss'),
     bs: table('#balance-sheet'), cf: table('#cash-flow'), rat: table('#ratios'),
   };
@@ -502,18 +523,33 @@ function deriveFund(rawS, yFin) {
   const roceImproving = (roce != null && roce3 != null) ? roce > roce3 : null;
   const roe = top['ROE'] ?? pct(NP[n - 1], equity);
 
-  // ---- ChatGPT-review additions ----
-  // Quarterly earnings acceleration: YoY growth of the last 4 quarters, and the trend
-  let qGrowth = [], qAccel = null, qLatestYoY = null;
-  if (q?.dates?.length >= 5) {
+  // ---- Quarterly profit changes ----
+  // % YoY: latest quarter vs same quarter of previous financial year (4 quarters back)
+  // % QoQ: latest quarter vs immediately previous quarter
+  let qProfitYoY = null, qProfitQoQ = null;
+  if (q?.dates?.length >= 2) {
     const qnp = q.rows['Net Profit'] || [];
     const L = qnp.length;
-    for (let i = 4; i < L; i++) {
-      const cur = qnp[i], prev = qnp[i - 4];
-      if (cur != null && prev != null && Math.abs(prev) > 0) qGrowth.push((cur - prev) / Math.abs(prev) * 100);
+    const cur = qnp[L - 1];
+    if (L >= 5) {
+      const prevYear = qnp[L - 5];
+      if (cur != null && prevYear != null && Math.abs(prevYear) > 0)
+        qProfitYoY = (cur - prevYear) / Math.abs(prevYear) * 100;
     }
-    qLatestYoY = qGrowth.length ? qGrowth[qGrowth.length - 1] : null;
-    if (qGrowth.length >= 2) qAccel = qGrowth[qGrowth.length - 1] - qGrowth[0]; // >0 = accelerating
+    const prevQ = qnp[L - 2];
+    if (cur != null && prevQ != null && Math.abs(prevQ) > 0)
+      qProfitQoQ = (cur - prevQ) / Math.abs(prevQ) * 100;
+  }
+
+  // Promoter shareholding change QoQ (percentage points) from Screener.in shareholding table
+  let promoterHolding = null, promoterChangeQoQ = null, promoterDates = null;
+  if (rawS.shareholding?.rows?.Promoters) {
+    const vals = rawS.shareholding.rows['Promoters'].filter(v => v != null);
+    promoterDates = rawS.shareholding.dates;
+    if (vals.length) {
+      promoterHolding = vals[vals.length - 1];
+      if (vals.length >= 2) promoterChangeQoQ = vals[vals.length - 1] - vals[vals.length - 2];
+    }
   }
   const avgROCE3 = (() => {
     const v = roceSeries.slice(-3).filter(x => x != null);
@@ -553,7 +589,8 @@ function deriveFund(rawS, yFin) {
     debtorTrend: stable(days('Debtor Days')), invTrend: stable(days('Inventory Days')), wcTrend: stable(days('Working Capital Days')),
     roceImproving,
     // ChatGPT-review additions
-    qGrowth, qAccel, qLatestYoY, avgROCE3, incRoce, currentRatio, evEbitda, peg, revYoY, npYoY,
+    qProfitYoY, qProfitQoQ, promoterHolding, promoterChangeQoQ, promoterDates,
+    avgROCE3, incRoce, currentRatio, evEbitda, peg, revYoY, npYoY,
     ebitdaAbs,
     latestQuarter: q?.dates?.[q.dates.length - 1] || null,
     latestAnnual: dates[dates.length - 1] || null,
@@ -759,14 +796,15 @@ function buildDecision(stocks, newsBySymbol) {
     // ---- Strategy buckets ----
     const strategies = [];
     if (fScore >= 80 && tScore >= 60 && f.np3 >= 15 && f.roce >= 18 && (f.peg == null || f.peg < 2)) strategies.push('Quality Growth');
-    if (fScore >= 70 && tScore >= 80 && s.rsRating >= 80 && f.qAccel > 0) strategies.push('Growth Momentum');
-    if (fScore >= 55 && (f.peg != null && f.peg < 1 || (f.pe != null && f.sectorPe != null && f.pe < f.sectorPe * 0.8)) && f.qAccel > 0 && (t.distMA200 ?? -100) > -5) strategies.push('Value + Turnaround');
+    if (fScore >= 70 && tScore >= 80 && s.rsRating >= 80 && f.qProfitYoY > 0 && f.qProfitQoQ > 0) strategies.push('Growth Momentum');
+    if (fScore >= 55 && (f.peg != null && f.peg < 1 || (f.pe != null && f.sectorPe != null && f.pe < f.sectorPe * 0.8)) && f.qProfitYoY > 0 && (t.distMA200 ?? -100) > -5) strategies.push('Value + Turnaround');
     s.strategies = strategies;
 
     // ---- Thesis bullets (auto-generated from data) ----
     const thesis = [], risks = [];
     if (f.rev3 > 12) thesis.push('Revenue compounding at ' + f.rev3.toFixed(0) + '% (3Y CAGR)');
-    if (f.qAccel > 0) thesis.push('Quarterly earnings accelerating (+' + f.qAccel.toFixed(0) + ' pp YoY trend)');
+    if (f.qProfitYoY > 0) thesis.push('Latest quarter PAT up ' + f.qProfitYoY.toFixed(0) + '% YoY');
+    if (f.qProfitQoQ > 0) thesis.push('Quarterly profit up ' + f.qProfitQoQ.toFixed(0) + '% QoQ');
     if (f.roce > 18) thesis.push('ROCE ' + f.roce.toFixed(0) + '% — strong capital efficiency');
     if (f.ocfNp > 0.8) thesis.push('Cash conversion healthy (OCF/PAT ' + f.ocfNp.toFixed(2) + 'x)');
     if (s.rsRating >= 70) thesis.push('Top-' + (100 - s.rsRating) + '% relative strength vs universe');
@@ -822,6 +860,33 @@ function buildDecision(stocks, newsBySymbol) {
   const idxTime = num(indexQuote.regularMarketTime) ?? num(indexMeta.regularMarketTime) ?? null;
   const indexAsOf = idxTime ? new Date(idxTime * 1000).toISOString() : new Date().toISOString();
   console.log('  index quote:', idxPrice, idxChangePct + '%', 'as of', indexAsOf);
+
+  // Major NIFTY sector indices for the Market Today tab
+  const SECTOR_INDICES = [
+    { key: 'IT', symbol: '^CNXIT', name: 'NIFTY IT' },
+    { key: 'Banking', symbol: '^NSEBANK', name: 'NIFTY BANK' },
+    { key: 'Pharma', symbol: '^CNXPHARMA', name: 'NIFTY PHARMA' },
+    { key: 'Auto', symbol: '^CNXAUTO', name: 'NIFTY AUTO' },
+    { key: 'FMCG', symbol: '^CNXFMCG', name: 'NIFTY FMCG' },
+    { key: 'Metal', symbol: '^CNXMETAL', name: 'NIFTY METAL' },
+    { key: 'Energy', symbol: '^CNXENERGY', name: 'NIFTY ENERGY' },
+    { key: 'Infra', symbol: '^CNXINFRA', name: 'NIFTY INFRA' },
+    { key: 'Realty', symbol: '^CNXREALTY', name: 'NIFTY REALTY' },
+    { key: 'Media', symbol: '^CNXMEDIA', name: 'NIFTY MEDIA' },
+    { key: 'PSU Bank', symbol: '^CNXPSUBANK', name: 'NIFTY PSU BANK' },
+  ];
+  const sectorIndices = [];
+  for (const si of SECTOR_INDICES) {
+    const q = await getJson('https://query1.finance.yahoo.com/v7/finance/quote?symbols=' + encodeURIComponent(si.symbol) + '&crumb=' + encodeURIComponent(session.crumb));
+    const r = q?.quoteResponse?.result?.[0];
+    if (r) sectorIndices.push({
+      key: si.key, name: si.name, symbol: si.symbol,
+      price: num(r.regularMarketPrice),
+      changePct: num(r.regularMarketChangePercent),
+    });
+    await sleep(40);
+  }
+  console.log('  sector indices:', sectorIndices.length);
 
   // quotes
   const quoteMap = {};
@@ -960,6 +1025,7 @@ function buildDecision(stocks, newsBySymbol) {
   const out = {
     title: TITLE,
     sectorStats,
+    sectorIndices,
     generatedAt: new Date().toISOString(),
     asOf: asOf.toISOString(),
     index: {

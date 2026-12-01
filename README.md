@@ -6,7 +6,7 @@ Scored fundamental + technical screening with a macro-news section mapping event
 - `dashboard.html` — self-contained dashboard (open in any browser; data & news embedded, no server needed).
 
 ## Sections
-0. **Market Today** — daily snapshot: index level, advancers/decliners, total volume & turnover, a **market-cap-sized heatmap** coloured by % change, and a sortable table of price, volume, avg volume, volume ratio, turnover and day range for every constituent. Searchable by name/symbol and filterable by sector, gainers/losers and high volume.
+0. **Market Today** — daily snapshot: index level, advancers/decliners, total volume & turnover, **today's performance of major NIFTY sector indices** (IT, Banking, Pharma, Auto, FMCG, Metal, Energy, Infra, Realty, Media, PSU Bank), a **market-cap-sized heatmap** coloured by % change (green=gains, red=losses), and a sortable table of price, volume, avg volume, volume ratio, turnover and day range for every constituent. Searchable by name/symbol and filterable by sector, gainers/losers and high volume.
 1. **Investment Decision** — a two-stage engine built from the ChatGPT review:
    - **Stage 1 – Eligibility** hard checks (excessive leverage, earnings deterioration, weak cash conversion, extreme valuation, illiquidity, governance UNKNOWN). A REJECT cannot be a Buy regardless of score.
    - **Stage 2 – Attractiveness** composite /100 = Fundamental 35 + Technical 25 + News 15 + Risk 15 + Valuation 10.
@@ -14,7 +14,7 @@ Scored fundamental + technical screening with a macro-news section mapping event
    - Three strategies: **Quality Growth**, **Growth Momentum**, **Value + Turnaround**.
    - RS Rating (percentile vs universe), sector strength/breadth, per-stock news with sentiment/materiality scoring, and expandable research cards with thesis + invalidation risks.
 1. **Fundamentals** — score /100 from the master checklist:
-   - Growth (revenue/PAT/EPS CAGRs, quarterly YoY)
+   - Growth (revenue/PAT/EPS CAGRs, **latest quarter PAT % YoY** vs same quarter last FY, **% QoQ** vs previous quarter, promoter holding change QoQ in percentage points)
    - Profitability (ROCE, ROE, ROA, margins, incremental ROCE)
    - Financial strength (D/E, net debt/EBITDA, borrowings, FCF)
    - Cash flow quality (OCF/PAT, FCF, working-capital days)

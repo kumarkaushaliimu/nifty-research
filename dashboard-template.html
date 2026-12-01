@@ -165,6 +165,12 @@
   .tone-pos{--ac:rgba(47,209,140,.12)}.tone-neg{--ac:rgba(255,107,107,.12)}.tone-neu{--ac:rgba(167,139,250,.12)}
 
   /* Market Today heatmap */
+  .sectorwrap{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:16px 18px;margin-bottom:14px}
+  .secgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .seccard{border-radius:9px;padding:10px 12px;border:1px solid var(--line);background:var(--bg2)}
+  .seccard .sn{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .seccard .sv{font-size:15px;font-weight:650;margin-top:3px;font-variant-numeric:tabular-nums}
+  .seccard .sc{font-size:11px;margin-top:2px;font-variant-numeric:tabular-nums}
   .heatwrap{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:16px 18px;margin-bottom:14px}
   .heathead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .heathead h3{font-size:14px;font-weight:650}
@@ -261,8 +267,12 @@
       <button class="btn" id="mktRefresh">↻ Refresh view</button>
     </div>
     <div class="dcsummary" id="mktSummary"></div>
+    <div class="sectorwrap">
+      <div class="heathead"><h3>Major NIFTY Indices — Today</h3><span class="chip" id="sectorIdxTime"></span></div>
+      <div class="secgrid" id="sectorGrid"></div>
+    </div>
     <div class="heatwrap">
-      <div class="heathead"><h3>NIFTY 200 Heatmap</h3><span class="chip">Tile size = market cap · Colour = % change · Hover for details</span></div>
+      <div class="heathead"><h3 id="heatTitle">Heatmap</h3><span class="chip">Tile size = market cap · Colour = % change · Hover for details</span></div>
       <div id="heatmap" class="heatmap"></div>
       <div class="heatlegend"><span>−5%</span><span class="sw" style="background:#ff4444"></span><span class="sw" style="background:#e05252"></span><span class="sw" style="background:#c05656"></span><span class="sw" style="background:#3a3f4b"></span><span class="sw" style="background:#2fa268"></span><span class="sw" style="background:#1a7f4b"></span><span class="sw" style="background:#0f5132"></span><span>+5%</span></div>
     </div>
@@ -328,7 +338,9 @@
           <th class="f" data-key="roe">ROE <span class="ar">▼</span></th>
           <th class="f" data-key="de">D/E <span class="ar">▼</span></th>
           <th class="f" data-key="ocfNp">OCF/PAT <span class="ar">▼</span></th>
-          <th class="f" data-key="qAccel" title="Change in quarterly YoY profit growth over last 4 quarters (pp)">Qtr Accel <span class="ar">▼</span></th>
+          <th class="f" data-key="qProfitYoY" title="Latest quarter net profit vs same quarter last FY (%)">PAT YoY <span class="ar">▼</span></th>
+          <th class="f" data-key="qProfitQoQ" title="Latest quarter net profit vs previous quarter (%)">PAT QoQ <span class="ar">▼</span></th>
+          <th class="f" data-key="promoterChangeQoQ" title="Promoter shareholding change vs previous quarter (percentage points)">Promoter Δ <span class="ar">▼</span></th>
           <th class="f" data-key="incRoce" title="Incremental return on invested capital">Inc ROCE <span class="ar">▼</span></th>
           <th class="f" data-key="peg">PEG <span class="ar">▼</span></th>
           <th class="f" data-key="evEbitda">EV/EBITDA <span class="ar">▼</span></th>
@@ -594,7 +606,9 @@ function renderF(){
       <td class="${f.roe>15?'pass':(f.roe!=null?'fail':'neutral')}">${pct(f.roe,0)}</td>
       <td class="${f.de<.5?'pass':(f.de!=null?'fail':'neutral')}">${fmt(f.de,2)}</td>
       <td class="${f.ocfNp>.8?'pass':(f.ocfNp!=null?'fail':'neutral')}">${fmt(f.ocfNp,2)}</td>
-      <td class="${f.qAccel>0?'pass':(f.qAccel!=null?'fail':'neutral')}">${f.qAccel!=null?(f.qAccel>0?'+':'')+fmt(f.qAccel,0):'—'}</td>
+      <td class="${f.qProfitYoY>0?'pass':(f.qProfitYoY!=null?'fail':'neutral')}">${f.qProfitYoY!=null?(f.qProfitYoY>0?'+':'')+fmt(f.qProfitYoY,0)+'%':'—'}</td>
+      <td class="${f.qProfitQoQ>0?'pass':(f.qProfitQoQ!=null?'fail':'neutral')}">${f.qProfitQoQ!=null?(f.qProfitQoQ>0?'+':'')+fmt(f.qProfitQoQ,0)+'%':'—'}</td>
+      <td class="${f.promoterChangeQoQ>0?'pass':(f.promoterChangeQoQ!=null?'fail':'neutral')}">${f.promoterChangeQoQ!=null?(f.promoterChangeQoQ>0?'+':'')+fmt(f.promoterChangeQoQ,2):'—'}</td>
       <td class="${f.incRoce>15?'pass':(f.incRoce!=null?'fail':'neutral')}">${fmt(f.incRoce,0)}</td>
       <td class="${f.peg!=null&&f.peg<1?'pass':(f.peg!=null?'fail':'neutral')}">${fmt(f.peg,2)}</td>
       <td class="chip">${fmt(f.evEbitda,1)}</td>
@@ -734,7 +748,7 @@ function detailHTML(s,kind){
 
 /* ---------- Methodology panels ---------- */
 function buildMethod(){
-  const fg=[['Revenue CAGR 3Y / 5Y','>12% / >10%'],['Net profit CAGR 3Y / 5Y','>15% / >12%'],['EPS CAGR 5Y','>12%'],['Quarterly revenue / PAT YoY','Positive'],['ROCE / ROE / ROA','>20% / >15% / >10%'],['Operating margin','>15%'],['Net / gross / EBITDA margin','Stable or rising'],['Incremental ROCE','Improving'],['Debt / equity','<0.5x'],['Net debt / EBITDA','<1.5x'],['Borrowings','Stable or declining'],['Free cash flow','Positive ≥3 of 5 yrs'],['Operating cash flow','Positive most years'],['OCF / Net profit (5Y)','>0.8x'],['Receivable / inventory / WC days','Stable or declining'],['P/E vs sector median','Below median']];
+  const fg=[['Revenue CAGR 3Y / 5Y','>12% / >10%'],['Net profit CAGR 3Y / 5Y','>15% / >12%'],['EPS CAGR 5Y','>12%'],['Latest PAT % YoY / % QoQ','Positive'],['Promoter holding Δ QoQ','Stable / rising'],['ROCE / ROE / ROA','>20% / >15% / >10%'],['Operating margin','>15%'],['Net / gross / EBITDA margin','Stable or rising'],['Incremental ROCE','Improving'],['Debt / equity','<0.5x'],['Net debt / EBITDA','<1.5x'],['Borrowings','Stable or declining'],['Free cash flow','Positive ≥3 of 5 yrs'],['Operating cash flow','Positive most years'],['OCF / Net profit (5Y)','>0.8x'],['Receivable / inventory / WC days','Stable or declining'],['P/E vs sector median','Below median']];
   $('#fmethod').innerHTML=`<h3>Fundamental scoring — master checklist</h3><div class="grid">
     <div class="box"><h4>1 · Business growth</h4><ul>${fg.slice(0,4).map(x=>`<li>${x[0]}<b>${x[1]}</b></li>`).join('')}</ul></div>
     <div class="box"><h4>2 · Profitability</h4><ul>${fg.slice(4,8).map(x=>`<li>${x[0]}<b>${x[1]}</b></li>`).join('')}</ul></div>
@@ -788,6 +802,18 @@ $('#newsRefresh').addEventListener('click',async()=>{
 });
 
 /* ---------- Market Today render ---------- */
+function buildSectorIndices(){
+  const list = DATA.sectorIndices || [];
+  $('#heatTitle').textContent = (DATA.title || 'NIFTY 500') + ' Heatmap';
+  $('#sectorIdxTime').textContent = 'as of ' + new Date(DATA.index?.asOf || DATA.asOf).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'}) + ' IST';
+  $('#sectorGrid').innerHTML = list.length ? list.map(x => {
+    const c = x.changePct >= 0 ? 'var(--green)' : 'var(--red)';
+    return `<div class="seccard"><div class="sn" title="${x.name} (${x.symbol})">${x.key} · ${x.name.replace('NIFTY ','')}</div>
+      <div class="sv">${fmt(x.price,0)}</div><div class="sc" style="color:${c}">${pct(x.changePct,2)}</div></div>`;
+  }).join('') : '<div class="chip">Sector index data unavailable</div>';
+}
+buildSectorIndices();
+
 const mktStocks = stocks.map(s => ({ ...s,
   volRatio: (s.volume && s.avgVolume) ? s.volume / s.avgVolume : null,
   intraday: s.changePct,
@@ -949,7 +975,8 @@ function researchCard(s){
       <div class="rline">RS Rating (percentile): <b>${fmt(s.rsRating,0)}</b></div>
       <div class="rline">Sector 3M return: <b>${pct(s.sectorStrength?.ret3m)}</b></div>
       <div class="rline">Sector breadth (>50DMA): <b>${fmt(s.sectorStrength?.breadth50,0)}%</b></div>
-      <div class="rline">Quarterly earnings accel: <b>${s.f?.qAccel!=null?(s.f.qAccel>0?'+':'')+fmt(s.f.qAccel,0)+' pp':'—'}</b></div>
+      <div class="rline">Latest quarter PAT YoY / QoQ: <b>${s.f?.qProfitYoY!=null?fmt(s.f.qProfitYoY,0)+'% / ':''}${s.f?.qProfitQoQ!=null?fmt(s.f.qProfitQoQ,0)+'%':'—'}</b></div>
+      <div class="rline">Promoter holding (Δ QoQ): <b>${s.f?.promoterHolding!=null?fmt(s.f.promoterHolding,1)+'% ('+(s.f.promoterChangeQoQ>0?'+':'')+fmt(s.f.promoterChangeQoQ,2)+' pp)':'—'}</b></div>
       <div class="rline">PEG / EV-EBITDA: <b>${fmt(s.f?.peg,2)} / ${fmt(s.f?.evEbitda,1)}</b></div>
       <div class="rline">Volatility / Max DD: <b>${fmt(s.t?.volatility,0)}% / ${fmt(s.t?.maxDD,0)}%</b></div>
       <div class="rline">ATR% / Avg traded value: <b>${fmt(s.t?.atrPct,1)}% / ${abbr(s.t?.avgTradedValue)}</b></div>
