@@ -679,6 +679,172 @@ function techChecks(t, bench) {
   add('breakout', 'Volume', 'Breakout day with >1.5x volume', 5, t.breakoutVol, t.breakoutVol ? 'Yes' : 'No');
   add('high52', '52W proximity', 'Within 10% of 52-week high', 5, t.distHigh == null ? null : t.distHigh >= -10, p(t.distHigh) + '%');
 
+  // --- Support/Resistance/Target calculation (60-trading-day rolling window) ---
+  const calculateSupportResistanceTarget = (t, price) => {
+    if (!t || !t.high52 || !t.low52 || t.high52 === t.low52) return { S1: null, S2: null, R1: null, R2: null, target: null };
+
+    // Use 60 trading days of historical data from the chart history
+    // We'll use the available high/low/close from the technical data
+    const candles = t.spark ? t.spark.map((v, i) => {
+      // spark contains only closing prices; we need to reconstruct approximate OHLC
+      // For a more accurate calculation, we'd use the full 2y chart data
+      // Here we use a simplified approach with available data
+      const dayIndex = t.spark.length - 1 - i;
+      return { h: price || 0, l: price || 0, c: v, o: v };
+    }) : [];
+
+    // If we don't have enough spark data, fall back to pivot calculation
+    if (candles.length < 60) {
+      const pivot = (t.high52 + t.low52 + (price || t.price || 0)) / 3;
+      const s1 = (2 * pivot) - t.high52;
+      const s2 = pivot - (t.high52 - t.low52);
+      const r1 = (2 * pivot) - t.low52;
+      const r2 = pivot + (t.high52 - t.low52);
+      const target = r1; // Target = R1 for practical purposes
+      return { S1: s1, S2: s2, R1: r1, R2: r2, target };
+    }
+
+    // 1. Calculate 14-day ATR
+    const trValues = [];
+    for (let i = 1; i < candles.length; i++) {
+      const prevClose = candles[i-1].c;
+      const high = candles[i].h;
+      const low = candles[i].l;
+      const close = candles[i].c;
+      const tr = Math.max(
+        high - low,
+        Math.abs(high - prevClose),
+        Math.abs(low - prevClose)
+      );
+      trValues.push(tr);
+    }
+    let atr14 = 0;
+    const startIdx = trValues.length - 14;
+    if (startIdx >= 0) {
+      const relevantTRs = trValues.slice(startIdx);
+      atr14 = relevantTRs.reduce((a, b) => a + b, 0) / relevantTRs.length;
+    }
+
+    // 2. Identify swing highs and lows using 5-candle pattern
+    const swingHighs = [];
+    const swingLows = [];
+    if (candles.length >= 5) {
+      for (let i = 2; i < candles.length - 2; i++) {
+        const currentHigh = candles[i].h;
+        let isSwingHigh = true;
+        for (let j = 1; j <= 2; j++) {
+          if (currentHigh <= candles[i-j].h) { isSwingHigh = false; break; }
+        }
+        if (isSwingHigh) {
+          for (let j = 1; j <= 2; j++) {
+            if (currentHigh <= candles[i+j].h) { isSwingHigh = false; break; }
+          }
+        }
+        if (isSwingHigh) swingHighs.push(i);
+
+        const currentLow = candles[i].l;
+        let isSwingLow = true;
+        for (let j = 1; j <= 2; j++) {
+          if (currentLow >= candles[i-j].l) { isSwingLow = false; break; }
+        }
+        if (isSwingLow) {
+          for (let j = 1; j <= 2; j++) {
+            if (currentLow >= candles[i+j].l) { isSwingLow = false; break; }
+          }
+        }
+        if (isSwingLow) swingLows.push(i);
+      }
+    }
+
+    // 3. Create price zones with weighting
+    const tolerance = Math.max(0.005 * price, 0.5 * atr14);
+
+    // Process swing highs (resistance zones)
+    const resistanceZones = [];
+    for (const idx of swingHighs) {
+      const priceLevel = candles[idx].h;
+      const nearby = swingHighs.filter(idx2 => Math.abs(candles[idx2].h - priceLevel) <= tolerance);
+      if (nearby.length >= 1) {
+        let totalWeight = 0;
+        let weightedPrice = 0;
+        for (const idx2 of nearby) {
+          const touchCount = (Math.abs(candles[idx2].h - priceLevel) < 0.5 * atr14 ? 2 : 1); // simplified touch count
+          const volumeFactor = 1; // would use actual volume if available
+          const recencyFactor = 1 - (idx2 / candles.length) * 0.5; // more recent = higher weight
+          const weight = touchCount * volumeFactor * recencyFactor;
+          totalWeight += weight;
+          weightedPrice += candles[idx2].h * weight;
+        }
+        if (totalWeight > 0) {
+          const zonePrice = weightedPrice / totalWeight;
+          resistanceZones.push({
+            type: 'resistance',
+            price: zonePrice,
+            lowerBound: zonePrice - tolerance,
+            upperBound: zonePrice + tolerance,
+            touchCount: nearby.length
+          });
+        }
+      }
+    }
+
+    // Process swing lows (support zones)
+    const supportZones = [];
+    for (const idx of swingLows) {
+      const priceLevel = candles[idx].l;
+      const nearby = swingLows.filter(idx2 => Math.abs(candles[idx2].l - priceLevel) <= tolerance);
+      if (nearby.length >= 1) {
+        let totalWeight = 0;
+        let weightedPrice = 0;
+        for (const idx2 of nearby) {
+          const touchCount = (Math.abs(candles[idx2].l - priceLevel) < 0.5 * atr14 ? 2 : 1);
+          const volumeFactor = 1;
+          const recencyFactor = 1 - (idx2 / candles.length) * 0.5;
+          const weight = touchCount * volumeFactor * recencyFactor;
+          totalWeight += weight;
+          weightedPrice += candles[idx2].l * weight;
+        }
+        if (totalWeight > 0) {
+          const zonePrice = weightedPrice / totalWeight;
+          supportZones.push({
+            type: 'support',
+            price: zonePrice,
+            lowerBound: zonePrice - tolerance,
+            upperBound: zonePrice + tolerance,
+            touchCount: nearby.length
+          });
+        }
+      }
+    }
+
+    // 4. Sort zones by strength and select S1, S2, R1, R2
+    const sortByStrength = (zones) => {
+      return zones.sort((a, b) => {
+        const strengthA = a.touchCount * (a.upperBound - a.lowerBound);
+        const strengthB = b.touchCount * (b.upperBound - b.lowerBound);
+        return strengthB - strengthA;
+      });
+    };
+
+    const sortedSupport = sortByStrength(supportZones).filter(z => z.price < price);
+    const sortedResistance = sortByStrength(resistanceZones).filter(z => z.price > price);
+
+    const S1 = sortedSupport.length > 0 ? sortedSupport[0] : null;
+    const S2 = sortedSupport.length > 1 ? sortedSupport[1] : null;
+    const R1 = sortedResistance.length > 0 ? sortedResistance[0] : null;
+    const R2 = sortedResistance.length > 1 ? sortedResistance[1] : null;
+
+    // 5. Calculate target
+    let target = null;
+    if (R1 && R1.price && price) {
+      const rangeHeight = R1.price - (S1 ? S1.price : 0);
+      target = price + rangeHeight;
+    }
+
+    return { S1: S1 ? S1.price : null, S2: S2 ? S2.price : null, R1: R1 ? R1.price : null, R2: R2 ? R2.price : null, target };
+  };
+
+  // --- Continue with existing technical checks ---
   const avail = c.filter(x => x.ratio != null);
   const earned = avail.reduce((a, x) => a + x.weight * x.ratio, 0);
   const availW = avail.reduce((a, x) => a + x.weight, 0);
@@ -693,7 +859,12 @@ function techChecks(t, bench) {
   const conds = condIds.map(id => c.find(x => x.id === id)?.pass === true);
   const volPass = c.find(x => x.id === 'vol').pass || c.find(x => x.id === 'breakout').pass;
   conds.push(!!volPass);
-  return { checks: c, score: availW ? earned / availW * 100 : null, coverage: availW, cats, conditions: conds.filter(Boolean).length };
+
+  // Add support/resistance/target from new methodology
+  const price = t.price || t?.ema200 || 0;
+  const sr = calculateSupportResistanceTarget(t, price);
+
+  return { checks: c, score: availW ? earned / availW * 100 : null, coverage: availW, cats, conditions: conds.filter(Boolean).length, support1: sr.S1, support2: sr.S2, resistance1: sr.R1, resistance2: sr.R2, targetPrice: sr.target, upsidePct: sr.target && price ? ((sr.target - price) / price * 100) : null };
 }
 
 /* ---------------- investment decision engine (ChatGPT review) ---------------- */
