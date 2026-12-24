@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:52:03.999Z",
+  "generatedAt": "2026-12-24T07:00:08.207Z",
   "macro": [
     {
       "id": "rbi",
@@ -20,26 +20,20 @@
       "query": "RBI repo rate monetary policy",
       "headlines": [
         {
+          "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome - DD News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
+          "source": "DD News",
+          "date": "2026-12-23T19:09:36.000Z"
+        },
+        {
           "title": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWtxcmJuZVM2S19kT0JkMmF5VGFIRDFidms5VDB1bU1tMW5pUVFldWptZWdjOFhUZWpybF9vaElKZ0NnaFk3eFctV3dvRGRmSWVOXzA5YkxJZUc2U2JwUUlETHBNdmRORXBn?oc=5",
           "source": "Kotak Neo",
           "date": "2026-12-03T08:00:00.000Z"
         },
         {
-          "title": "RBI MPC meeting begins today; repo rate likely to remain unchanged - DD News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHNiTXl0a0lucnhybXFqVVI0QklGbUxfLV9NdktNUkxPQUZoNWE5ZlNjZ1M0T09xSnp1M1BKYmRidS11U3pHNUQtdnRTVHdKZWZ1Tm5lVEZyY2p4RzQtbC1TSGhQMTNhVUFZcDJJSjhwLXVuX0NRSENRZjY3TlBhX2kwODJ6OVFEX0p3NlRSdGpfTnNSYnc?oc=5",
-          "source": "DD News",
-          "date": "2026-12-21T19:11:08.000Z"
-        },
-        {
-          "title": "RBI's 9 major rule changes in 2026: From FD interest rates to ATM withdrawals and digital payments - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSlRJUWpuOXk1WTRiTl9vZnEyWHNyZU5aVFVJZm0tM2dTMTFCOXY3RmFJeTJPSzg4bkJ0VU1wQ0tRSDVCd2tYSXowLS0ydzlzM3lRRXZaaTRpb0s0amkweUhCZHJtUXZfeTdxOU43czhWM1Q0LVVjS0VYWkpkVTlxN29SMG1ibE5RNEtydXc4YUxWYy1ob01RNC1NUUVwSzJaU0NlZ2pod1FPNHFMcXZ5SG9WMENrMThKcG8xdU5RZ2R3LVBzWldsNjY2SV9zQk1wNnRqY1BHWjRwV0dpbEJzQjQwNVdsX2ZRU1RRN19XSWtTTm1yaGRfazdKeGZzNnNSZ05Qaw?oc=5",
-          "source": "Upstox",
-          "date": "2026-12-23T05:44:01.000Z"
-        },
-        {
-          "title": "Press Releases| Official Website of Reserve Bank of India - Reserve Bank of India",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRW5pUVo1R3lNN19KRWRhTDd2S2dnZ1pNUWJTUl84SEJUYnJNNmdmQWFqMXluOGU4Sk5VX2p5b2Y1UThvNDl6bWlqd2lTQi01TUlnbmczUXhJWjk1RUpaUTdRTnRJd2hjZ1lUQVNqaUo1alBtclJF?oc=5",
+          "title": "Press Releases - Reserve Bank of India",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRWnRYTkNCWWNpRTg0VTloMnNkN2NOLWFnc2wwS0dGOGpQa1NIUXVCN0NOQTdYeDNyLXRiZlppVnZZbk1oQlFOeVhYR3VrTXB2dV9QLWM3cmRxLTJUcDdvT0dxSGlRTFU4c3dzc1hzYlNoc1BQ?oc=5",
           "source": "Reserve Bank of India",
           "date": "2026-12-04T08:00:00.000Z"
         },
@@ -54,6 +48,12 @@
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeG16M29lNjB0bFh2Qk41MkxCcHlGOHlCUzRfVzQ3Q2g1VkdsZ3lKLTNSTUZvdDVRbjdnSi10T3dQWGhocy1ib2NiLTQtYkdjeElZaGJDa052R0dVbURHaVBseUxlQkRiQVUwWmtObnZmdEd0bWxkNWozLWdfVTd4MURUeDNQRG9fM19YNDlJUUh0cFE5aUR6eDNaQ3A5UWdyZjkzSUZlLUxwcWJHWUZmUmJiME5BZXBKQ0I5amhydXF2X1J3dFdfODIxV1RfWDY1dU90LU1QTmRYVV91TXFMOTQ2Q3NQdVJ3Nzk5a2RXRjJaemx6alhfQ2RZVjdJa1VWRUpydjBxXzhRSkRZZHlTYtIBlgJBVV95cUxQMWdFdTJISmZOa1hwbnhMekhXc2RwT0hCWld3VHY2STJXQXRKU0h0QzN0RmV6N1BEVkRsY0FpZUdiWXBodWJfR21Ub2VaUGEtWVMxMmJ3OG1CODdBMXFrdHkxNUxFMzlqdVhLek1rVExwbWdpLVJGamJtdlQ4V0s4YUNqVnhZNXQwb2lQUmtjNTYtRGJNaDhyQlRuYTRZWV9rZHo1ckdlbmVQaW5Wa3NaVGNzZk9xWXFfWHlJTlExR0I2QWVQUEstc3gzbjFYSE9NbVVtWlpncm9seUtCSTZmS0xWVUFMR2loMzh4d3FhbDZrQ2ozTjhLSVZrOGVYcUtYcG1nT2NkMk90eU13LWl6RkZkUlRVZw?oc=5",
           "source": "Livemint",
           "date": "2026-12-03T08:00:00.000Z"
+        },
+        {
+          "title": "India's monetary policy faces conflict between inflation and currency goals - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmFwY0tCUk5qYU9MV1JzZHpzZ0F2TWllQ2g0YWZ5bEdSb3FJR0l5V0c2NXhzY2JRZXJ1N05HemVlcnE3UnF2UUtwelB1d1BrSnMyX1p2WUVJS1djRUJJNk9XZFF3R0FHSUQ5dWhsWjl6c3hsaDlBU3FESVZxVDhTS1YzRHk5b3Y0eXM5YVZBakhtTEhYNnc4X1hVSF9oTWJlb3FsVVNPaU1CM3lPWS1ZSzdkTFYzdXAyQ2NfU044UjM4ZDZ0blIyZG5tY2fSAeMBQVVfeXFMUG1nbUttejZ5eXBST3l4RzFHVWNoUlNGQUFNbnBXYlhSWjU0LXBmc09JVm9MdGFVa1doTTZYcnlDajk2czl3SlVXSlM5aXlPaFFRUktYcXR5bVh1VnBBSnZ3al9UZHJLczFyWDFlY3prLTZBZWwtNlJEeVhwam9YQ1dZQUJIUWN2bG9xOFZNaHVUR2dtMEpYQnF1MVc4aDV1VDRjTnY0aGJ4Rlh5ek5wbUM3anNoU3B3QVUzaThfMGdRRlRNUHhKUDNnVE5IUmE4Q0tGaTN3OWRYSGJoNVI2QXNXajQ?oc=5",
+          "source": "Business Standard",
+          "date": "2026-12-20T16:37:08.000Z"
         }
       ]
     },
@@ -75,22 +75,16 @@
       "query": "India CPI inflation October 2026",
       "headlines": [
         {
+          "title": "Retail Inflation Rises to 6.09 percent in October, Food Inflation at 8.94 percent: Goverment Data - DD News",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEdTT2Y1Ukdubnl3MndIVEJGN2tjanpjNVBwTEFNbkx5SnlTVG5DaXo4aWhtcmxmNmNmdmFLUmdOcEUwN0tQVURHYjdVSUFDZktSeElqMXdEaEhYYms4cHpuNW1COV90UURuc3p1aHBJenJVczB5Q09aWjhCZGJnUG4xOE1zWnZoVjRubHQ3LVVyLTZXaVozRm51MXl0OVJscUROM0NHSW03NTh1cjFMV0ttdm50RWFWRWJkVDJn?oc=5",
+          "source": "DD News",
+          "date": "2026-12-23T19:33:48.000Z"
+        },
+        {
           "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026 - Press Information Bureau",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JQTlEZVJsNWlhQWRuTkNVV3M2REtSVDNVT0VrSndCSXYyaUJJSnljTU1fS2s4cjZRek96NzB5SjdxODFPQUVSSHJTSWZoQjRsRERodm5PdmhtelA4eWV5UEFVdk1YWEFtR2hKb19hRkJNOTZuSU1NMW13?oc=5",
           "source": "Press Information Bureau",
           "date": "2026-11-12T08:00:00.000Z"
-        },
-        {
-          "title": "India’s retail inflation rises to 6.17% in November, food inflation at 9.04% - DD News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczdrMEtnb1dTbnFDeWI2bGpoZkRjN1gyMzFORDBMZVhLYVJ3Y3d3dTBoVE9MU2h5a0dXVUI0MmcwT2pzOEFLLWctYW1idUphOHNBTUJ5OWFOaWJlN3RHZU1VNkt4Y3dFWDFjQV9MT3VEcHZTOUVtV09GWlVLQWVVNVBESTZmZ3FEcmtZRmhfVW5kUWdhSHFMSzVIWHdJREk?oc=5",
-          "source": "DD News",
-          "date": "2026-12-18T12:17:00.000Z"
-        },
-        {
-          "title": "State of the economy: How India's macro indicators performed in November 2026 - bfsi.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQal9Hblc3QkxYUkRQTHI3RmRqTGtTQVY5U3BSTTBkQmxvYnhtMngyVnkzaVpMV0dZTnZpMk1DUVk4NEFyMlJnUG5vc0FkWWhVZ3QtV2VTdFBRa25GdzM2SENFYmZEMXdkdmVlNVRMZVBkcWJqdmU0YUlsRVkybFYxLVZWNGZoMXU1WEhJVUtIczk4R3VYVHBkVUI3S3QyemQzMC1fMlAtX05XWW5mM2FNLWVvTFRpaU5lVmhxeXhVNDV6Y1Zwd1JjbUEtcHh4YkpFV0HSAdcBQVVfeXFMTVVXaHUyNGVILUpmWjFoRDBIazFxNDlLQXNJS2RVd2JVTExhNTdRLTRTRXQ0U2hRWS1WVWhUYk01X2FGTXpNWW9yYzZpYzRPNHMwc2RJY2ZaMUl5Q01jT2ppRUtUS3dnaGEzb2dlWWx1VTZBdXV6SGRSNFN3ckRDSERuVy13eHJmcndUNWxFeEM3bUg0ZU0wMDRyVDZfdEQxVHp5YjZHVTJBZVdrWUlRa3Zvenh0SFctcXd2cU9iMjhyYkxVUjM2NU9qa2s3bUdJbVBIUzFJd3c?oc=5",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "date": "2026-12-22T12:40:27.000Z"
         },
         {
           "title": "VIEW India's October retail inflation at 6.09% on-year - Reuters",
@@ -99,16 +93,22 @@
           "date": "2026-11-12T08:00:00.000Z"
         },
         {
-          "title": "India retail inflation at 6.17% in November, up from 6.09% in October - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-12-14T10:37:32.000Z"
+          "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR NOVEMBER, 2026 - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yblNCVEJlMEhPWmtkUXNSeEZtTHZyUmJOVWZmLWo4UmlTOVN3MFpvRmdES09KWlJ0ajhZMzM1U3h6UGxFMUR4ZDZldWVtMDM2ZElkSmpSY3VrT1ozbXM0OFhpakR1eDlNSDBVMHlNd0hRRkpOX0hZaXNqYS1Rdw?oc=5",
+          "source": "Press Information Bureau",
+          "date": "2026-12-14T08:00:00.000Z"
         },
         {
           "title": "RBI Bulletin - Reserve Bank of India",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRmJxUjVnNS05VGo4SlNwVHdFR0FpWUExM1NsWTNJMEJzZV9ZeWZmYm9MOHBXTzZ6Y1hHU1hJY0VYNDVUWTZNTVE2d0FNa3gzU3VhVWFvQ0F3dW9lZlRNU01NRXdZUjRDdm1Leg?oc=5",
           "source": "Reserve Bank of India",
           "date": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "India retail inflation at 6.17% in November, up from 6.09% in October - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5",
+          "source": "The Economic Times",
+          "date": "2026-12-14T08:00:00.000Z"
         }
       ]
     },
@@ -130,6 +130,12 @@
       "query": "Federal Reserve FOMC interest rate decision",
       "headlines": [
         {
+          "title": "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? - Forex.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnViTG1RVVFCb1dGOHlKZktxY3NMV2g3UkJaaFZOaTA2WUFVT1VLeWdnd1cxbUd4UXJHa2cwRlFYTWs5YUlhWTdnb18wVXpVYzFkMXJjbE1LMVBvOWJaeXVuODVvNEFRWTBOZGI4MVRUU0wxRXZQOHJSUUh4WHFELUR6V0VMNzhMMEFXNENXUDRfeGZSY211TkNSQjBsNEx2ak5wc2REM3d0bkhLaGNLbENLTzBLUlBGWmd5Ti1WemRwOUotaE1n?oc=5",
+          "source": "Forex.com",
+          "date": "2026-12-24T01:18:01.000Z"
+        },
+        {
           "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
           "source": "Reuters",
@@ -148,21 +154,15 @@
           "date": "2026-12-10T08:00:00.000Z"
         },
         {
-          "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
-          "source": "Investopedia",
+          "title": "What is happening with US interest rates and the economy? - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
+          "source": "BBC",
           "date": "2026-12-09T08:00:00.000Z"
         },
         {
           "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
           "source": "NBC News",
-          "date": "2026-12-09T08:00:00.000Z"
-        },
-        {
-          "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027 - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5",
-          "source": "Bloomberg.com",
           "date": "2026-12-09T08:00:00.000Z"
         }
       ]
@@ -191,12 +191,6 @@
           "date": "2026-12-01T08:00:00.000Z"
         },
         {
-          "title": "Assam Election 2026: Get Latest Updates of Constituency List in Assam Assembly Election 2026 - The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbFdUTGhZN08wQV9kV0xVX0Z1WGNoNDIzLW1QZ1ZkTV90emQ4cm9KeXlBY3NxMDZnNFdBaEhKRVlraHZ2Y1d6Y01vS1p1SVdULXRIYUFjNmRNV2t1UGtKUWc5WDEyWUJWbTl5OXFXdVFLczNjZUN2SlpXSzVqSkpzTGMtT2JWRjFNam53?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-15T02:33:34.000Z"
-        },
-        {
           "title": "How the BJP is reorganising Indian politics - East Asia Forum",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzg5ajgwZXFLSXhtTWFMNldUcnhZVUE1dzN2cm1pQkc2SVNnVXVvazRWTDBYY2tUTHI4NldMYS1oam83V1ZOVW91Smxrb3VlSnk0MWJmOUNtUmc4WkdkVkhYN2p1cGpURVpUbGdsaTdBWDRNaEZQbGlHNlJKMEpMbDZvU0M0Z1RU?oc=5",
           "source": "East Asia Forum",
@@ -215,10 +209,16 @@
           "date": "2026-09-16T07:00:00.000Z"
         },
         {
-          "title": "Uttar Pradesh MLC Election Results 2026: BJP Leads In The Biggest Constituency, SP Gets 5 seats; Check Live Trends, Updates and Positions - Jagran Josh",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaXJ5a3MxbzN3MHhiT0NNdlVhd3dITEVqUy1BRGh5UnNGcWE4THpwcFdMTVYybGVWeUpfcHRyaUlvcDk4alp3LUVJNmNDUS1Zay1kc2MyRnJJQ1ozRzJ6dVNkb1JCM2I5THVpMFc3VkJoNzdwVDhhaFA0VzVkRkJrejFPWFdvRUxjdXVUaHZwQVQzYmptRFhfVDlPa09IbmtfSEhwZTFLbG1XYnFKQVBNQTJ2T3ZTY0JIQXJtNGQ1N2puMmZMUy0xYmROai1nUkNUQTRLUU1RUm5IU18zbEw1QTFuYmRKVFE0VHZVdXVNNHctMWRBZVNJVzl4ajNnd2JubEdNVdIBiwJBVV95cUxORVA3bE05SW05cjBUZlliVUVlT2NBNDFmZll0a1pQSEF0WUJuUEZnalgxNmctRUw4Q29Db3BRbDFOaU5VSnV3Uko1WEhUaFdQeHpZQkpTOEtpSmtqdWVZMTRwbm9saG5uNENzUnFJdFJvclNPNTJTRmpmbldQUm9wb1JadEtjTXFtZ0ZoREtEODl3TGRPR1lEQ1h0a0tRMklmd3hhaGxCeS1IQ2JNSG1uVGV4ZWVDbHR6czlRWFlmYnVsNTFpWGFLWndnZ0llRTdWMnd4ZEpQTUV5T1U3MHdxdzFvdmJJeTVLbTZncExpSmdIQ01WVzQzS0htQUhOWFhMSE1xQ1RXU1dzekU?oc=5",
+          "title": "Puducherry, Assam by-election results 2026 date and time: How to check Thattanchavady, Nagaon results online - The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RkNWRfdmR0dFBjbXc2V0lsZ2I3c3BjcDBuTDJXcHZTM1NmbmhWQjJOcW1Rd2VGbm1zMy1ZR0IzdV9QVFdxOTdBbkFnOXNadjRrenJBcmxfNHpzVnJlS01CNXpmeDByeWJsb0FTcEpFRUNKX2tqbHc4YU8yMTlUOWVJYVNVaGZJeE5rblVNcXQtdW52U1HSAZwBQVVfeXFMT0lueTlhUWppSm9DTWlhbm43akQ1Z0dsdEZBZ1ZuQ1kySEZ0QXNFU3U3aVBiZHAwSFdJc3gwSV9Dem1fdEt1TmpoLW1EWjVwd1F2YURwTGlHX2xGQnh3MjlNUGZ6a2hEalJBUmViVXJlOG5YdVdhOXlESVQ5M0dzU29LWTJzMWRid0pSMHNWZW5YWG5LSVBTYklsbXNk?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-10-08T07:00:00.000Z"
+        },
+        {
+          "title": "By-Elections Results 2026 Winners Constituency-Wise List: NDA Wins Puducherry; BJP Sweeps Assam, Bengal; TVK Bags Tamil Nadu - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbzhVQnRNWURXZzhya05kQ0l5MXR3WTNmTXFDOWV6VnpHV2FBa2xjMjdOSENPeHhDSE1QOE8wNEZJV0hXeG9vZ3RMdG9WUWd1aXVqRkhiUkdWQzBjY2JHQ0V4M1Y4YTVhNVlYa0NNN2VBUFhNUGxQcXhleTJIdDlDZ3A0VnB0SEQ4U2Y0S2EzZ1NtcHBHd1hBZ1RtVmt5Mk1LY1hmQ2U0bkN2bU9zRUhoMnZvZ0VWMWw5amdlbzlWU0ZRMjJQTnBoM0NjMVZGLXBhZXdZb1BVbF9wN3hScFpnZ3ZfRjV3U21pS3draUE5QjlZazdSTkRRVnBGbVlhcm1Md3ZfU9IBiwJBVV95cUxQemRvd012VHlFaUhPZndmdWFfdUtPdWxodnZJSUNJeEp6M3d3dzdtZ29MR2JrbnRJalBLcHFkRDlmYkxWeDNqVUg0cDQwV19KV0tlVi1fQ2xmaVg5WXpWSThxUDNDVlZHR0FkVzNQRzhFVXo0MGxjY0FDREtzSzQwcVFZSG9HX3VZV3h5RHFNbTNKMTA0TUw5b0l4Um1neXByS3h0TVR2MEJ1TmJrclRkYkhkSmRoLS1DdmwtblFEbmNMZk1ZRWc0LWEzcUJXeTNIQmNWRENkUjNDbF92cHNZTDl6b05WQXM0TkY2SmEtUEtYY0QyTTJ2Ujlia2hnVmZlS01KWVVsekFneE0?oc=5",
           "source": "Jagran Josh",
-          "date": "2026-10-29T07:00:00.000Z"
+          "date": "2026-10-09T07:00:00.000Z"
         }
       ]
     },
@@ -259,16 +259,16 @@
           "date": "2026-12-16T04:29:41.000Z"
         },
         {
-          "title": "Union Budget 2027 GST expectations: Reforms have eased compliance. What more can Nirmala Sitharaman do to - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNzZWczJrUnMwSHNXbDdWSElaTVFkdWYwd3dibWdERjVXbWpBUUNObWF6eV9QR2l2TS1CLXNsNGJtU1FIcnRNZWU3eEI2a01Rd2VnVjE5eTdDWTZ4eGdDNXlwSFZOaVdBUmtEd051RV8xM0N3NjRaME1Ca3pkTTlVTG55cTNJX1Q4aGtBSGxTajJXVHhJaTIyN3NVc3lJdG81WWtBLUw5N2FJSjJ6ekEtOGRKVHFkcFNEU1pMWWVRQWxSNmtTdUVLM3V0Uk1XT1RhTDUtYXY2WWRKU2I1NlZ4ZmV1TTNiUGJwc3RHYWJ1SGNWNU15TFptSWZxbFJQYVoyODA2cGtpYmVTVnhsbEYwd0Y4MGI5LU1lZDFJQjlESG9kZE5xNFZLUkdxZVlCdTZaTXNLLTV3YzVZRnN4dm5lVm9R0gHHAkFVX3lxTE9ZLWhfOW4xaDE4Y0FCNmJwUUczblRsb09kRUF2T1hLX3FVVjRlUnc5OFZ1bU5fa1JkSzhVOXg1RHBOdm5VZDVDQVJVSnZCMWhZM0lUV1NrNlhFak5nTTlZSnJ5djNsRWVMZWRhVXpYUTY4U1dnd3QwVWpWb21fZV93TUdESDBRVXlCbTZ3ZEZ4cVJHU05DYmtjU0tIcDQ1TXdkbDRkTEVqVGFucWNmd214WmZFb1Q2TXBpT3pLOVB0WmlCSmgxNDE0UEpvdjRmRnVVWVpybUU3bVlid1ZnYWZGVzhjZENlc2pkSjF1aW1zb1dfdzctNUYzNmJ6SXhaOHdPR0dMZnY3SnRyRUtKYlZDaUFocTFhYXhDMmR3MHZHWDBlLVVsZXpReEMyUHdvZWg3ZnNXRXZPTF9Eb2FZYmViOU9KcHBmZw?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-12-14T08:00:00.000Z"
-        },
-        {
           "title": "GST Registration Reforms 2026: Simplified Process - CAclubindia",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNzRHcG1IRkE1SmgxNUE2SUxCQXNMZnJJNTJIM2FzT1l3dXloSUxFZGVpbGdPOVVVRkxtWTFQekFfc21SWmRhU25QM1FBdzlzREkyeUUwVWRFekJQNVJveDJGN0JsME4zbkhRSV9ROC1GWDBlWVdna3hzYWdjMDdQQWViOWV2QVpPdVFmZFFtT2lUUnpjOVRCa2xrZFFZNWY4WEpLSERRdWhuRzM3aEd4c2tDWmRjR2h4T3Riem9wRlNBcTR4T0wxWkVuOUtwMjZFMVY2dldMNEJyVXRwcFhZZUVTSmw2Zw?oc=5",
           "source": "CAclubindia",
           "date": "2026-12-02T08:00:00.000Z"
+        },
+        {
+          "title": "Union Budget 2027 GST expectations: Reforms have eased compliance. What more can Nirmala Sitharaman do to - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNzZWczJrUnMwSHNXbDdWSElaTVFkdWYwd3dibWdERjVXbWpBUUNObWF6eV9QR2l2TS1CLXNsNGJtU1FIcnRNZWU3eEI2a01Rd2VnVjE5eTdDWTZ4eGdDNXlwSFZOaVdBUmtEd051RV8xM0N3NjRaME1Ca3pkTTlVTG55cTNJX1Q4aGtBSGxTajJXVHhJaTIyN3NVc3lJdG81WWtBLUw5N2FJSjJ6ekEtOGRKVHFkcFNEU1pMWWVRQWxSNmtTdUVLM3V0Uk1XT1RhTDUtYXY2WWRKU2I1NlZ4ZmV1TTNiUGJwc3RHYWJ1SGNWNU15TFptSWZxbFJQYVoyODA2cGtpYmVTVnhsbEYwd0Y4MGI5LU1lZDFJQjlESG9kZE5xNFZLUkdxZVlCdTZaTXNLLTV3YzVZRnN4dm5lVm9R0gHHAkFVX3lxTE9ZLWhfOW4xaDE4Y0FCNmJwUUczblRsb09kRUF2T1hLX3FVVjRlUnc5OFZ1bU5fa1JkSzhVOXg1RHBOdm5VZDVDQVJVSnZCMWhZM0lUV1NrNlhFak5nTTlZSnJ5djNsRWVMZWRhVXpYUTY4U1dnd3QwVWpWb21fZV93TUdESDBRVXlCbTZ3ZEZ4cVJHU05DYmtjU0tIcDQ1TXdkbDRkTEVqVGFucWNmd214WmZFb1Q2TXBpT3pLOVB0WmlCSmgxNDE0UEpvdjRmRnVVWVpybUU3bVlid1ZnYWZGVzhjZENlc2pkSjF1aW1zb1dfdzctNUYzNmJ6SXhaOHdPR0dMZnY3SnRyRUtKYlZDaUFocTFhYXhDMmR3MHZHWDBlLVVsZXpReEMyUHdvZWg3ZnNXRXZPTF9Eb2FZYmViOU9KcHBmZw?oc=5",
+          "source": "The Economic Times",
+          "date": "2026-12-14T08:00:00.000Z"
         },
         {
           "title": "57th GST Council Recommendations, 2026: Process Reforms in Registration, Refunds and Dispute Resolution - IMPRI Impact and Policy Research Institute",
@@ -302,22 +302,10 @@
           "date": "2026-12-22T04:27:16.000Z"
         },
         {
-          "title": "17 Days Of FII Buying, Record Rs 1.22 Lakh Crore Inflows In November: Why Financials Are Getting The Lion's Share - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQanlOcUNUWXlQZm1MSE04UUV3Tng5QjlubnNtTUJneG9xNTNRWTBoUGJCQi1PVDU5RkcxRm10Y3l3VjZwUUY0dVNBUFoyRk54dFNJZ2Rub2VxVXdxMGZfMEJ2LWUyQU5Pb253ZDhrZThGY3Q1WTFMRzgtZk9pRXkzMnRpN0hOSnpkSUxNTk5MbTNPOU5OTGp1QnJIa2plZktyV1Y0SnBhT21WSlEtTXRNYnRWUTY3WmU4VXJDRFpSWDlFLXp2c2dRNVBRUlRUYUZuUVF1T1BmZGQyeUtoSkdyQlo2YmRoRjVwVHfSAfIBQVVfeXFMUHUtcmpFNVNOZ1pnQ1JPOGVTZ0s3dndmNWR0RmoyR3ZmTngtQ3owZXpjcnQ0eWMteUhjYURlNHAzU19ISFdDRnplUVl2MDhEUkZhUUE4dXB4SFJVdlRWWHo1MWtXelYwbFZjWk5reGxTc1lCaWtxVllZNVpTU0NIQms2cHlQVVA5aWRxWFRHM19hWUpNTnkxNjU3eFdGRGpqQklaTUR3ZHNhUXl2Q2ZnVWZ3YU5jcTRRNGlBTW1CSXVHWXJfbmVNZTVhcHpRUW5OUUo1U0RoUExZcVlVUDAwNlUzRWhWVy02QllQeENBaGFONEE?oc=5",
-          "source": "NDTV Profit",
-          "date": "2026-11-26T08:00:00.000Z"
-        },
-        {
           "title": "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdHRLUWlWUGExQUVQdm41Q3RTXzVkdzhBNVY1ckc2X2VmRHQ5ZGdESlV2Z290X0lWVXdCcHh2MkZkZE9rcWRfUVBzVTFiWHZEZTZXV0R2VjVaZlh5dXFBQUw2WE0wcHF1ZnBlWWR2REFwS3F4dXlCR3FoLXNBZDBHYmxva3NhLWt3eHV4ZGxoSjBQc3RPQ1pNVXl5c2pVaGIzYU54Ni1TUHh1bzI3dG9UYWR4NTR0QUxjalFCV3pvTXV6MzJacy1ORmxHZU1FcDVrLWpSUjNwYjEzSVFOejc5N0hn?oc=5",
           "source": "Kotak Neo",
           "date": "2026-11-21T08:00:00.000Z"
-        },
-        {
-          "title": "FII vs DII Flows: Which Moves the Sensex More, and What Should Investors Watch? - Value Research",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDVhVG1nOG1UMmdFVnZGd01HR3VpNG5HMUNNUjMxZnFESlBKbXRQa3dCak8wNWk2WWhTeE5kRlFqS19VVGtvdGVnT044bmE1dXhMaTNuUm5nU1R1VWh1Tzhha0Z1bk9NN0VQYzVzZEVJVmVoMUhPRS1aQUFHRXBPX2tNTnREaFBaeENzejlGenBkRWFFb1V1MVRLbEdZV1FqMndCOWxNTmVzV2dXeFZGSEVGLWVxbVBf?oc=5",
-          "source": "Value Research",
-          "date": "2026-11-25T08:00:00.000Z"
         },
         {
           "title": "Indian equities outperform global peers in Nov; record $17.3 bn FII inflows power 13% Nifty rally - Fortune India",
@@ -326,10 +314,22 @@
           "date": "2026-12-02T08:00:00.000Z"
         },
         {
+          "title": "17 Days Of FII Buying, Record Rs 1.22 Lakh Crore Inflows In November: Why Financials Are Getting The Lion's Share - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQanlOcUNUWXlQZm1MSE04UUV3Tng5QjlubnNtTUJneG9xNTNRWTBoUGJCQi1PVDU5RkcxRm10Y3l3VjZwUUY0dVNBUFoyRk54dFNJZ2Rub2VxVXdxMGZfMEJ2LWUyQU5Pb253ZDhrZThGY3Q1WTFMRzgtZk9pRXkzMnRpN0hOSnpkSUxNTk5MbTNPOU5OTGp1QnJIa2plZktyV1Y0SnBhT21WSlEtTXRNYnRWUTY3WmU4VXJDRFpSWDlFLXp2c2dRNVBRUlRUYUZuUVF1T1BmZGQyeUtoSkdyQlo2YmRoRjVwVHfSAfIBQVVfeXFMUHUtcmpFNVNOZ1pnQ1JPOGVTZ0s3dndmNWR0RmoyR3ZmTngtQ3owZXpjcnQ0eWMteUhjYURlNHAzU19ISFdDRnplUVl2MDhEUkZhUUE4dXB4SFJVdlRWWHo1MWtXelYwbFZjWk5reGxTc1lCaWtxVllZNVpTU0NIQms2cHlQVVA5aWRxWFRHM19hWUpNTnkxNjU3eFdGRGpqQklaTUR3ZHNhUXl2Q2ZnVWZ3YU5jcTRRNGlBTW1CSXVHWXJfbmVNZTVhcHpRUW5OUUo1U0RoUExZcVlVUDAwNlUzRWhWVy02QllQeENBaGFONEE?oc=5",
+          "source": "NDTV Profit",
+          "date": "2026-11-26T08:00:00.000Z"
+        },
+        {
           "title": "Indian equities see record $10.6 billion FII inflows in Nov so far; here's why brokerages are bullish - Moneycontrol.com",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWThRSFEwVnpOSzdnVDZNN0t1TFJXMXZUeDl0ckQ2c1pZRjVvUW43LWZyZjA2a1UtWmR5Z01pbWMzNTNoZENDVjRIbVlSd1BrNEM4QmZnbHZtV01nNi1QZlBfZzFkb3NJMTdyWkp5TjVjWnBHRGxaUVZNamt6R3pNSDhVbnNRY2ozdWI1bW1MeWlOYUo1NG9uc0F2cnFhNy1fNlVhcVRucXZpaERMTXIzUDIyenlKYVh2dTR2amRJUVJYY0gwdnJOVWo4M0ZmTDdfOHhBT3BZSnJralBnMGlMYjQ0ZjZhY2FsSnNrUm93b9IB9AFBVV95cUxNbWZ1X0Zza1hZdXJsbDU4UjNkMkhxSmpma2dkdS1URkVvNkxhWUZHZUk2aVd4dFhRNWJGWkxwdW9DcDNRMV9WSUc5YWo5NEtfNk1QOUVTQWphRUVKOXVaWWstM29kX0VrdTlKZXZkSGk3R19oZ1BzQ1VwUzF1cXdwZzRucmk2R0RyWmM0b1FINHZUcXM0QzJlUGpMWHBrVHRFZ3hfRHRNc2hNcmlwUEtfaGtnYXdhelNENXJqZnlfbEg0TnVIU0g5T3d6UmZ6VWJTV0ZrTkVFeTZIOXhlVVRlRVQyVEE3bXl0WmRoQ2trT211dzN6?oc=5",
           "source": "Moneycontrol.com",
           "date": "2026-11-18T08:00:00.000Z"
+        },
+        {
+          "title": "FII vs DII Flows: Which Moves the Sensex More, and What Should Investors Watch? - Value Research",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDVhVG1nOG1UMmdFVnZGd01HR3VpNG5HMUNNUjMxZnFESlBKbXRQa3dCak8wNWk2WWhTeE5kRlFqS19VVGtvdGVnT044bmE1dXhMaTNuUm5nU1R1VWh1Tzhha0Z1bk9NN0VQYzVzZEVJVmVoMUhPRS1aQUFHRXBPX2tNTnREaFBaeENzejlGenBkRWFFb1V1MVRLbEdZV1FqMndCOWxNTmVzV2dXeFZGSEVGLWVxbVBf?oc=5",
+          "source": "Value Research",
+          "date": "2026-11-25T08:00:00.000Z"
         }
       ]
     }
@@ -399,22 +399,22 @@
           "date": "2026-12-22T05:40:11.000Z"
         },
         {
+          "title": "Gold vs Silver vs Copper: Which Metal Could Deliver Biggest Returns in 2027? - Dynamite News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUJ0ekxXMlJieTRSbTdvaFdkTkZCVEhVV2hxYW5IdDNvb2tsMC1iM0k2YXlCaXBPSzdyZlZ3R1BhMnVoZGxlTkktYUtucUVzUDQyVWsxU0dGQXZDUWExWHEyYkJuVmxPS2RoMjdkTXpXTWd6MVRuNTZXMjczVy1tZnFaaTRHU3kxTXBPYW5heXdVN29Tc2pic1puYy1RZHVUMmFEaGhmU0hoVEhBeEHSAbMBQVVfeXFMTjV0Tzd3S1cxNkdab1lMSlZLVmdDNjh2Z0U1VVc2dEk1Yzg2VVFuXzRmcDJvUzZEQ1F5S3d5ZXBpUGtZa0d4WktiaFI0dVFud3kzVmZ6LWdGWmp4a1BLa0RpX2ZNVWpZa2U4VXZFNFhGcE9mYnpXWmJKTjZQV1V0NUhQSnRUVjJIQTJCcDVMVk1NcFpJcGo5Tk53XzJQYU40SmxnOF91NEVlR19weTFIZTc3dnM?oc=5",
+          "source": "Dynamite News",
+          "date": "2026-12-23T08:58:30.000Z"
+        },
+        {
+          "title": "Gold price may hit $5,000, copper $15,000: What brokerages expect from commodities in 2027 - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9DWlJMZVcxZnN5Sk1EemdMYks1QUFocUZ1aTVDZV81MEo5UV80WDcyM3NhOVI2X0ZtZ1paZ0NlX3NfcFJuN2JTSVRtWHQ5dmM1TU5kRkVOWU55T0pDbmplRU1oVEFHSnlnd1N0RjRzc1BGeHdlMUFjN3NGME9tUWVZYjJhVVBSdXMzM01iOVhnSzFtcmxUNlhBQVNQbVNRYUlMd0hvcC1hZ2V6WHoyWGMxUDl3SmRBMlZUWXNPRmZyOHVDTk1INzktNDRIamxUMHVB0gHYAUFVX3lxTE42dUlDV2JPSm4wRkhyWk9nRkthOTVqcF9ORkt3dFlyeU5uS19VUkRJLThqMVh1MVpIaThUam9Yekl5ZV9RdTctOVVWYy1tVWtzU2tpNmcwNnd0ZlJSVWY4WFVWbzlDWHhDYjVQclhEaFYtNktXTmh4eTJzUU9FUEJJY1NLTmpRZ0NQa3ZXT2REXzdvdlFKWExtVm1zeXJmUlUtY0ZiTEQySWhFWk9KeWVDVHhJdXI1V25LdXk1UUQ4Ukd3d3Z6a21pbHhTOG5hcXhDeGVzY3gzNg?oc=5",
+          "source": "CNBC TV18",
+          "date": "2026-12-23T07:18:40.000Z"
+        },
+        {
           "title": "Gold, Copper, Zinc, Aluminium: Morgan Stanley's outlook on key metals - Business Standard",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHF1cktFNFhFM3NQbVBHaFZCdDJvX2g4ekJXQnFNRWFmcFhSSFpsYW8tdzRrQVBzeUJzQW1kRnlSY2puWXdnbUVzS0UtYTFxTDg3MXNpdkpRVm1raXp1ZTQ2TDlDdHFXcVM3dEt3RzF4c2tuRG9HT24xeWpMQWZiZ3hyb21xZ21KQkVtODN2OHVEN3laTU5mMThudlQweG5DSjA5QjhVWV9ZTWVNQWRUM1JMcjhqU0FJQTM1aVkybTRKLURNYW1FM2ZOaEnSAdIBQVVfeXFMUFBtT25nYzZIcUprRkJYSW9OLWRyLXhHQW5XRHZWNWNpQ05FZ1kxY2pSaUl0XzRnM0w5VG1ScWREdHdpUkxya25jZ0Q4aWlSNFptQUlGWWJJbVRmV19VM1duSEpJQmRRZUN2ZFBiUjNjaHlfbnNhc0hpbzhieDNQdG4yNlpCYW1yVGNHVVFMQURXU09fdDRNVk1JQXlPcVpsVDk5cHkzemRZREt1R3ZPcGZyblFGRktNV3BaNFRRaE5GdnRSN1h3bWhDOFAwTlJSV3hB?oc=5",
           "source": "Business Standard",
           "date": "2026-11-23T08:00:00.000Z"
-        },
-        {
-          "title": "ETMarkets Smart Talk| Gold, silver or copper? Tata MF fund manager suggests a 50:30:20 commodity allocatio - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQY25UdWxKc0UyUC1yLUpKdHpHRUlFVDVFZTJGbkZqX240QkRZeDdJVkthbVNyckowalZuRFVJU3lKU0dpblgwLXZRb3NnTWtFUHBtTUUzTUl6Tk9xTHZSeUFJXzJCM0txU0RRbWJWUm9RM0JoaFdqNlFoMnVwdkdNR1pDd0JEVE9qaTU4MTNaTkFKS0pzX05oTEtjVk93VFEzcW5rMXAza2tLSVI1dnN5QlpuSDF6bk1ZUHVjQXFCSEVRVFRjTk5mb2lzT0FOMUdjUURuWXFfY1ZvSnNldDhnSEpIY0k3NTUxcnY2cXhSdG1aNmNhTS11QWF6ODl0RlhXbk1ZeUpTUVp0bU9HN3ZCR0steTdsUlBsRUctbFR30gGjAkFVX3lxTE9DY01mc3RDckxyUDV0dUNlZ19hNTRvZ1pfYl9NcjNxYnhqTE1JaW1NazBZOFdIYkFOQ3hXem9WektSM2xPZnBsUG1zTDVXcm44YnNuM1ZqN3dVbjAzWVg5eHVtNjRTUXI5MXZsaUJxT1hjQU9KXzAxUjJ2akNsanBoUHRRYVRqUlpjTlRDbVNqSGRZdjctUmFBQXppNmxNYjFVRDVQdmlXSzB0dVJzdy1xd1lYMkNuY2Vyb1lVQVA5WHJxNUR6UjhJNUstQ25FWFlfOUxqN2Z5RWpjVW1RanVMdU5RckpWeGpGRnpmNEQ5dG5sc0hXY2xnMnktZkZzYngtSXhXcG5sbkNNMVhkaVRMRG9EWUdxMC1uWDVteTVmbi1PSQ?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-11-04T08:00:00.000Z"
-        },
-        {
-          "title": "Commodity prices to hit record highs before easing through 2027 - Oxford Economics",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTM4b0pDNndrNW9YQUR1YmtGdjRKT0JoRXBrRExJZ0ZVRVJ0alN0aWQwem5QMFo1SzBmODBTWDQxVkNzQUpnSXVFSUlHZHdXWGo5N01ZdF95U3BTSEZLUzdMTFVPN0p4RUZvbnVhTzlLTnpINDdJeDZHSV90RTJlcG1fWnc1eXZZVGEtNkJJa0FIb1pNYW85VFhTV1dFTG84LTV3LU5IRVI?oc=5",
-          "source": "Oxford Economics",
-          "date": "2026-10-14T07:00:00.000Z"
         }
       ]
     },
@@ -434,12 +434,6 @@
       ],
       "headlines": [
         {
-          "title": "7.9% GDP, 20% Credit Growth & 300% CapEx: Why Mihir Vora Says Boom Has Just Begun - Business Today",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN1dxZmkya0tIU05NT25CRkxZMjJsQkZDR0JfMHgzZ3dGWHVGTmZzVnVBWTVEcl9qam0tTkd1STdrN1ZHaUM4V2pYNm80LWJQdTZhYlEzWkxQa3MzVTViM3NOYjJ5Y1FLV194MnFMV3QtVHU2WWZRbDVMOVdmdTdsRXZqVFNxZDRfWDNsQW9TMDMxZThDMVdXbkx6LW1RRnBVcExMcGtQZGc5SHkwRWdzQnBXR3UxM04xYkFfOTFNMy1FSkM4bVlKTFB6dUpCTzhERWU3WGM2VU53Yk52RjRn0gHkAUFVX3lxTE14WS1oZHpVamNHcFBoODE2dm52SFRoc055Y2hONnVXSWpWRmo5RDdjYjZONjZ2elRQZUNqT2VaUklNZm1tXzNnVlRNMEZnSEJpWXhHNWp1eWR0Zmo1LWVmempBMTdweTZPU1N4TnNYcTZPVng1TmpMWExCa01ISzlRY1VsV1ZUdlBzNkI0MjJLb2pSRVlpSnFudC10cEtfaWJ1UjNweTBmalFOMF9Db1lwSzYyX0FaWmg2OEFrWmNmemE0UkNURzNmSU9JSVluaEJSYVhTQ29HMXBSelRnQTl2NDhGRg?oc=5",
-          "source": "Business Today",
-          "date": "2026-12-15T11:14:38.000Z"
-        },
-        {
           "title": "India's economic pillars show 'no fragility', says Finance Minister Nirmala Sitharaman - The Economic Times",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWGgyeElaVmhFXzF1M3pjNElSbVp3QTVfUHJHeWNKdGtNa3ZDem15d0VWT1hMdVZXLVNTWmFFNk5ydGN5akljbjVvT1pRVXZIaGs2Wk40RW5Sc3QyTW5TWDJqVjRIb3BuNUVxQkJ5WVFRc0w1WnZqQm9PZG43T0c3WlRnOGRKZktjUnNJN1hoX01KZFpkN0p5YjR0cHBGRHNKTWpsbUNLNDcyRXdHc01UNFBMeF83WUpYa1p2a1RlaUM1cUh2bHlRRlVmY3gxRjkxZHBjZ3l4U1prREdfMUttUnYwbHVwZnRhRWFVY1NYNWh1TllYUUkw0gH8AUFVX3lxTFBBM0pCdVRtZjBlcS1rY0FQa1BfQjhPYzBXcjFnQXEyUkQ4NkpTQVJfMGc2eFdXcUJoVVJpaE9nTE9JVUd2djdGdlc0WUZ5NTdkazN3OGdXNmhHel8waE5fNU5FRXc4MW9keXJydXJPY1FVejR5S0ZEU19BOTJTNkJFOEF5dU1vMUd6Tzg1MW1mRTQ3RFpBRTdINjZzQ2tQcHJkTk55dUhlbnV5X3JIR01mbWh0Y2JWZnEtU2c2ZG5ZSDFXbzJ0NFpoN183OVdYN3JiYUE5S3BjMldKczdubV9INHpOeFJiSnEzelVIZXgxclR5T1dQWlNlODB2NQ?oc=5",
           "source": "The Economic Times",
@@ -456,6 +450,12 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWld2SFJQZTZFSEloa3FxekVya01TNVhMR2lOV010YWJOc3AwS21KcVF4Z3VwYjVlRXFnZ010RS1JM2o2NnBMS09yRmt1UXRqYlctNGJ1VThXMEQ1a2ZxazkydFNzbmZnREVpT280VDJOQ2NsT01hUkgzd1hEMHBZRGRPVjhjSU5INzVsY1Qxa2EzV3FhOTFMQ1E2SXJHcXBaT3M2dUNSWQ?oc=5",
           "source": "UBS",
           "date": "2024-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "OECD lifts India's FY26 growth outlook to 6.7%; S&P retains at 6.5% - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2tXVm1lVE52Nm14anVtV0FBQ0RZelNPY2d0Q0FTWklyWjc1Rmx2cHJGSEtsNWR6WV9lYUJReWhVakQwTGRJbTdDbXl1VENSYlc0VjljZnRfX2Q4OTBTNUhGM0VBcnhYYjNwNFliWUN5aHdIWWwzYUp2VHRjNWJhcnd5QzVNV2lCWjEzTVhzLVNYaDBUVktRaU51UWowV0NPSkZ5ek1IV0dTakZHakZZZkNoV18wZUpPeFJMU0ZlQ1YwTGVmMEdod0hYRdIB0AFBVV95cUxOd291c2RxVE54SEp4SDI5NUxGcGx3RFl0cDZNTGY0aU4yWThYcnBtV01vQmpURjhyT1htbnNwSkVjY3F5dTJ0SHBZSVZSa2hhUm5aRnZEalVnQkY4NlhSSnpmN1h4MHRfc1VDTlg4aXAwY1RGX0EtbG9RdVZFLUJ2YUNaclZvYlN5NWNtdXo4LVFNazNwcVFiTkFsd2F5MTEyYmdJOElzZE9HNzB3TFl5Zk5BNzZWNEg5LXJhTDlVMGdXaHB4YlJOLV8wVldtRndX?oc=5",
+          "source": "Business Standard",
+          "date": "2025-09-23T07:00:00.000Z"
         }
       ]
     }
@@ -495,19 +495,10 @@
     "ICICIBANK": {
       "headlines": [
         {
-          "title": "Weekly Recap: ICICI Bank ADR Q1 profit beat and $300M 5yr USD bond sale - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjJqdUpQVzdMY2UtZlBoZkJkUGQ4WXlma3J5QVM1eFNDRm11dkpVczM5VDNmcVRrOXhGUG45b1ZuUU1GSXhXMHBqVUFHWVJlMmU3bHo1RnlNdHlzRzBWNWtlenJaNXp2bHhVZzZvUEMwTU5udEdkYlBUQ0NBSXZZNVowUDBhNHRLOGdNVkNhZnZCRG9idTNBUWJ0N1IxbUFfRGozNmZna1VucTNKTFJVTGZUNjJOQjRXX2NncDdtZUQ0MjktZjJDdVRpTQ?oc=5",
+          "title": "Weekly Recap: ICICI Bank Q1 profit rise and return to dollar bond issuance - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0VUQTRlTENyZ3k4ekpyaVU3VUQ1aFJWT0FlcHpIVG80dFltQ0Z1ckdjWWJXZUZnRnhFRWxCcG1KTmxCaDdvY3F6LTF5aVRVaWY3TDJHRnFMNnBOb01mUGQxWWhtMUJrb3VnT2Fvb05OdTNseVptN2lva2FURGNmT2tFMHJ5SDZiVFNpNzZPdnJDRDdIdUJWZHZYRDJzWHVXN2s5dEE4RmRtYXN3SGNhenRBeXBRR3M2WU55MlJlRUpULTQyMGFvS3YzQUh1cElZ?oc=5",
           "source": "TradingView",
-          "date": "2026-08-09T07:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "ICICI Bank board approves $5 billion overseas borrowing limit - CNBC TV18 - LinkedIn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFBFdnd2b2pGdG1MRUFtSVBVeTIxUFgyUlZJTGtPYUZ0cG10WjJZZGZYOG5tZHdrTVBuN2FzdERWcGdYMUFvemluRHFrTW5PdmlUUnZwTFBqX3RRd1YzdkZMcE5iRmlzejNTN0YtdzNqa0tHbFlubHBuS1VYZGFjdlZLdjIzNlptQTdfTmI3TUN1QXRLSE1Ec29BZncyTnNpczQ5ZHp4ZDZjci1UZmpwaHlDTEJWMXdEaUw4?oc=5",
-          "source": "LinkedIn",
-          "date": "2026-08-20T07:00:00.000Z",
+          "date": "2026-07-26T07:00:00.000Z",
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
@@ -520,20 +511,20 @@
           "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbE40dDBLWWlMengwbENrSEp5NkNSay1QWC1ZcGY5dHQ4OGhJMjJWamRxSS1zYzRUT2gyZjYyYmtNNVhFZGxOdFVyRU9VQVAxR3d5MHY2dmctTFRrNmNONWUxWENsQQ?oc=5",
+          "source": "Univest",
+          "date": "2026-12-09T11:35:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         }
       ]
     },
     "EICHERMOT": {
       "headlines": [
-        {
-          "title": "Eicher Motors EICHERMOT: Royal Enfield HPCL Used Oil Recycling MoU - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnpOU2RCeW05c0lndlk1ODdqUlBRWFVlRzl3Ty1ybWxISzgwb0g2R3FBeWZETEt0SE9PUDRMOE40cEIwdENVd2dtdXRVcms0eEdONjdsY0lfNTlXRnIxS25KZkR0ME1GNDZKSnlQSTJZNVF1c09hLVlfa3F3X24zbVpmUGwwYmVGVGNCZGNFTDFZNThJaVdRQVk0ZThCeUYtNDllMktlRmo3YzNweUpmZldCZlNrVmxhSXc2dk5CTGNodUNIVm56Zjc1ejFhVkNl?oc=5",
-          "source": "Kalkine India",
-          "date": "2026-12-21T05:25:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
         {
           "title": "Eicher Motors Limited Estimates – NSE:EICHERMOT - TradingView",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZSDlEb21uWUZOSEtfbkZCbGV6NzROU2lGWVVYenREeUNRa3JiQ3JfM0lCRWxSeEpXam5WejNudFY4U1N6TmtvUTRnUGZINnh0T0x3OG9hZjJSbUJ1OEdKajBMY2pWZ0UxRUgtSU9aMGV0YVJ1WXZ2UHZvaw?oc=5",
@@ -551,17 +542,26 @@
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
+        },
+        {
+          "title": "Eicher Motors EICHERMOT: Royal Enfield HPCL Used Oil Recycling MoU - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnpOU2RCeW05c0lndlk1ODdqUlBRWFVlRzl3Ty1ybWxISzgwb0g2R3FBeWZETEt0SE9PUDRMOE40cEIwdENVd2dtdXRVcms0eEdONjdsY0lfNTlXRnIxS25KZkR0ME1GNDZKSnlQSTJZNVF1c09hLVlfa3F3X24zbVpmUGwwYmVGVGNCZGNFTDFZNThJaVdRQVk0ZThCeUYtNDllMktlRmo3YzNweUpmZldCZlNrVmxhSXc2dk5CTGNodUNIVm56Zjc1ejFhVkNl?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-21T05:25:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         }
       ]
     },
     "VIJAYA": {
       "headlines": [
         {
-          "title": "Vijaya Diagnostic Centre (NSEI:VIJAYA) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlh4d2RHd1VoTWRyX0gwOWZTaFFhLU9VbkdSYmNEeEJ4cnNFdjVtVHJncTR0a0RkRGhEMHA0ZkJ3bENVNEJIMXRld0JtVHJ3clF0UGVFVll5RFpjY0VwQzN0bUJRdXA4OG10T0RWSDBBQ0VUOEh4OVNyMmg1c2h1ZllXWHpjUGpfbmg4N195WDlCNHNqbGsw?oc=5",
+          "title": "Vijaya Diagnostic Centre Limited Just Recorded A 10% EPS Beat: Here's What Analysts Are Forecasting Next - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1V1czdnWXF4ZmEtUS1nNmphYk95UmI5MTZkRThhM09TYVB0U2xuSG45c21iclg3VkljTUhlaVVxMHc1bnZMakJaLVRJU0F2Z21jVzd0cHhrWThoamdlOHJWTjZ0N1BYNVBWWnlLZ3pSVVBlS0NHNGFZNE5pV2RIUGFKOFpFVW4xeXVyei1mYTRmZ2Znd3Y1b1llXzA3LXhkVzBPRzhTYkVIU0hOUjZRUHY2eFRSaWRUMXotSVNKdmpGS3lIMmd5aUlTUDJwZVptcU9TcWVsTG4zSGlPQnNrUVN4ZjMxQdIB6wFBVV95cUxQT2Z1X2tYT1J6cW5ybU10SXlaUnRSRFRSc2VXOWFWUEg0NUpZNmNtbm1CTVFjR3JXQWRrWExiS0Z1b0Y3ZS1XbUJ1ZVhlMV96TUdHMDAzVW5RRlgzSTNXZGt6dWpTMEVLNmNWX1RObUxibm1IYkpQUTlvVXJxaGxVdzhJUkZJU3JESlpOMXZaQnp5U014dlo1aWVnVWpPQ0x1WVdCblMwWGFPbnl4VkhycnRIVUM4dUEyZ1llTnMzNkpTN3dISTNyQmFiSWZDV205VEtHdUhJRE5OMWdPMGVYa2lyQXp3N1FnTm5N?oc=5",
           "source": "Simply Wall St",
-          "date": "2026-12-03T08:00:00.000Z",
-          "sentiment": 0,
+          "date": "2026-11-06T08:00:00.000Z",
+          "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         },
@@ -575,18 +575,27 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Stocks to Watch Today: NSE, Lupin, Metropolis, MK Jewels, Lloyds Metals, MCX India, Awfis Space, Aarti... - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPOTI3VEQ4RUd2cjZIN0lEYXVwclFuNDZzRFVDS2NxR3Baek9OQnVHMmNQSkVHandlOGp1c3BiZE9HSVkydGVYYlRsbzFuSjBwcW0xN1FiWXVoWTVKWDU0bWxQUFowc1haQTIyb0k5blVONmdRdnVxMnlwNVBNa1FMQ2FCd0FrdE9wQmFId2ZvMk90d29iM0NUREhZN3pzME9wRzVPT0hUVlFTWDNpLWNHOUJRS1hZN1VTN2JSMkJudkQ0SVJNOWlEMUl1N1MyTzRNRmxyYVo3VDV1ZDFjYjExRFFiMEZEWGF5Y1E0Q0duenZ0WHNrNTZwX1FzREJ0a3o2Y3ptbVpGR0NKZGVCMWNhLTBqOWNKc2RKZlhPbGw0NGlDZFhoZUpzS1NnT0xLTkZVbnZxdmhGSFJub2pfalM2NHhR0gHHAkFVX3lxTFBhS3FPVDloTE1NdVJTTXlpT2dQTjhJOGxQbGRMRnRQSGUxTThDSlllTzloemdwLUxRWmZIQ3AtUUNReFJZaWFRMVp1S05fdmFkNG9qYmtmemRpUFNNRjdXMVIxQWV0a2c2UXdsQUlBYmF0UklNdmxjczBYTUV2X3lPTHhjN1FmQzRNVnFOUmhBRFVfSTJmUzg1TnR3dTQzb2tuSTQ0RXN6SUlXazRNMUE2YTJ3RmttZlJCNkVSXy14eTVXcnZ0Z0RKSG93cFRZeHRQQVU2UFNVRkR1SVpNRm9BU0N0M2l6XzdNSGVIVmFHbUFBbkh2SE1ScDdOai1IWXBQbVZQRGs4ZjhaWlQ2cnEyUVZLNWQxNXpxYjVQTU1nb1VrQUFlRzR4MjdjQS1VTmlhb2x1cDFWa1ZnakJhT2lZSDJaSTdSRQ?oc=5",
-          "source": "Moneycontrol.com",
-          "date": "2026-11-04T08:00:00.000Z",
+          "title": "Q2 results, Nov 3: SBI, NSE, Bajaj Finserv, Solar Industries, Lupin, MCX, Graphite India, Gujarat Fluorochemicals, GSK, others to post earnings - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaEZZWXFHSWc4RU9TNjdONnJqREQyQndNREdNbU1BcFYzZl81M2ctYWFOa2FNTjQ2VjZaV2g0RjIzX0Y5djFmQmo0dzYzMVZZb1o4OTZEOW1FMmNKOVo0bDJwSWxVdU4wb2R5eXFnNmgzZ1lPWVRpM2xSazVFY2pLTXRlX2RKa2lBRmhVbFZ2SGY2MnprMS1iWDNNZUM5Z1BKUHRoazNHUjdsQUpIWmpsM2JvWFRzT1RQbHZrUldjSjRtMTNPaVp2Qnk5WDhFc3JhbWpKTk5CMVc0YU9hNG4zd2VxR3pCeVYzSF9BaG53b1RSWC1VUTA4ejhvdmpKVnhmSHlycElIWWV6MDBqNW5HNDVwQ3NSRmtST1VMbGNB?oc=5",
+          "source": "Upstox",
+          "date": "2026-11-02T08:00:00.000Z",
           "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "BHARTIARTL": {
       "headlines": [
+        {
+          "title": "BHARTIARTL Share Price Today - Bharti Airtel on NSE/BSE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NenFfV0tfelcwTUZ5SVFva2hGZUdqekowbmVqMXpIQnFRVkgwakU4MlpTUHNSVzU0Z2dXQzRpNW1zVl9pVndxWFVSRzhKTnhPWnVqa09hbUk?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-12-22T17:43:33.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
         {
           "title": "Bharti Airtel Q2 FY27 results: Net profit rises 9% QoQ to ₹8,888 crore; ARPU stands at ₹271 - Upstox",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY1JGbEFXS3l5bUlpVlBkWi1PdElaT1Z3RlllQVlxMVUtcDZrWGt6TGxLTzFhd1dIUTl3YUNCSTJoZUdqZ2dLcXNfcW5oV2VENGF5S0FUTGhTdWVBOHhtWTQ0MHlnZHlSMm1rejM3RFZUZjZlVkcwNWVqSF9PRHdCRmV0bzFFZVU5UlpkR3ZxWXJ4SHVUWnhjUndCaTFrNTVpNFN1aUk2RUlBcjFVQi1yUXVONnFKRkRmbmZ0WEV4TWo0djBYcVBoa2N4MnQ1U3dzTHJVODZPWUVrNlZvSXpsd2h3?oc=5",
@@ -604,15 +613,6 @@
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
-        },
-        {
-          "title": "Bharti Airtel Q1 FY27 Results: Can ₹12 Lakh Crore in Market Value Survive a Margin Miss? - NiftyTrader",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVJGTFZmVkIwWEJrN2kzNXNtbDBhc2JuaWlOWi14RmdBVzZpWWxtMTE1c2lwakZEWUtEU3UtMUpVVFVIVGRIazkxaGRUNTU1YVZYcnhYNVFoZFItYVB3aXp2dzZQQzdydkJhY3NLOVZLOUVoRUJRR2dsd2QwWnlRTm1KWQ?oc=5",
-          "source": "NiftyTrader",
-          "date": "2026-08-05T07:00:00.000Z",
-          "sentiment": -100,
-          "materiality": 90,
-          "horizon": "Short term"
         }
       ]
     },
@@ -628,13 +628,13 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Glenmark Pharmaceuticals schedules investor meetings in Asia and Europe - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOelp0cUJraGpiRXpuc1FGVW1ZWVlET01SMTR1RG5MZnlwWWR0WXZGaVliTm1aT25uTGFmV09PX1otSXJYSUNkYzZIZUZHTFZlVnktN0JVNV9JUHNDLWo2Z3FiN1B3aGV3Q01qYmctWV9WT0pMeTdkYl8wOWd2ekRYY21ma0wtRHVpZ1B2YzRCYmRwV3pKeTY3SmZ2Zi1aR05RNDFUSTQ0cjEzNndsTlFiVzQybEgzNnpldHduTkJn?oc=5",
+          "title": "Glenmark Pharmaceuticals closes trading window ahead of Q2FY27 results - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZldCSnhRYUlFMVVZbnctSWZVMjVyeDFyTzNuZ3g5eUFSV3l4NkhmVF80ampEb3c1QlE2VWhVX2h2NjhnNy1vWXRkdUpENjZycmhtYkprdnVZS3dwc1VwU0NMQklpS0lRZHVFQWE3bVg5YUdNUXdCMi1KMzd6Tkx2bjZPT3JzTG5ITnZpVGRLV3lrM2pHLWxEZXVYZ21mc2dXMVp0WGFjQkExV3JSWVgtbGJWdHN3X2lOUHpuazJJVkZhZw?oc=5",
           "source": "scanx.trade",
-          "date": "2026-11-09T13:57:37.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "date": "2026-09-28T14:32:49.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         },
         {
           "title": "Glenmark Pharma FY27 guidance: ₹17,000-18,000 cr - Multibagg AI",
@@ -653,7 +653,7 @@
           "title": "IGI Q2FY27 Results: Net profit up 43% YoY, guidance revised up - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmh4V2Q3c2JwUW5TVE1NSVNoYk5GRTVqV3ZkTmc0c2xXN2pxTzhLd2RiOTBtSHFEMUluU0tJUkVROGdRQUpsRkpHV3ZVNnRyT2lIN0tQOE9MZVZQNjl6MVphOEl2enNUb21CVS1fbnJUSXZ3MHd6NjdpclludkJObjJzNkhybWYtNDNHMHdEWUE0ZEpBSXJiZEI3ZFY2eXlYSE5zNU96Q1NBSFJmZWVr?oc=5",
           "source": "scanx.trade",
-          "date": "2026-12-19T05:22:58.000Z",
+          "date": "2026-10-21T11:30:50.000Z",
           "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
@@ -668,11 +668,11 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Stocks to Watch Today, October 22, 2026: International Gemological Institute, Indian Hotels Company, KEI Industries, M&M Financial Services and NHPC - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2oyQnR0aEQwRml4N1NjZlJpS1pxTDQ0bG1hUEpjQm40VEVtQlBBOXkxcFg5a0Y0LW1vWnB3dkliTHMtMnQtUU5PYklFZFRMc0piYUNGOE5ZOV93WGVCUlVwSlQtVXY1QzFmTDBOS3hXcVFYUjFWU25TdWVRRnVYa19YVnpzc3J0UFUtSC1tMUVkbVNVNXh2akxDSHdWeElVemlhRndzS1dsSkQzNmphM2VIWnBoQQ?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-10-21T07:00:00.000Z",
-          "sentiment": 0,
+          "title": "International Gemological Institute shares hit 10% upper circuit as Q2 net profit rises 43% YoY - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1ZpMkk4bVBUcEhhOFJIMWw0V2t5a1QwT1NIbmNGMDZza3ZHNnh2d0JPRmV0T281ODNfZU1zTGc5VmRTLXJJalJWUWgyek9Bb2ZNaE11Q0JEazMyWUNaZGNOX0pZOGNlTm5ZSGwyclNOakxUU2wyWDUyTkpYcFFNYUs0UmtiVHpZNWc2RzRid0EwWDV1ZFdfLWJtV0JiODRrNG5fdXVReFdwVWFRdkRYOG5UX0xqYkVOSkxQaEFOYVFfaFJlZmt6X0o2WFBrbHJXUzVQVzFPeWZZM1BxSUJ6elNUelJBOFdRck5laFpvVdIB9AFBVV95cUxObFlBTDNNc0dTcno4cElhZURqaDJQYzVTLXV1aC1lZmszYXRwMFROQ0Z0TXUwa19laEgyUlJjaEduZmo2VGE3UkR6SUtEY21IZHJsQXFVT0YxLUwxN1FkRE5MV3d2bWpmakJWcXl3MV9JOFlSOGJtQXdoUUxJSDhXaUI3OGJuUGNaNW1KSjR4S0dVMHBNdDdMQV9qdkt0TGl4SjIzOHUxSHM5ZWlNWWZqRFZBYURmVzFDSExubTlsOEROU0dkY0JJeGwtUHVIZThKX2xydDdDNFJocmVKNG9EbWxybm5zdTdSOUJIZkNIamNfYVox?oc=5",
+          "source": "Moneycontrol.com",
+          "date": "2026-10-22T07:00:00.000Z",
+          "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         }
@@ -680,15 +680,6 @@
     },
     "INDHOTEL": {
       "headlines": [
-        {
-          "title": "Indian Hotels (NSEI:INDHOTEL) - Stock Analysis - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMnhLQ1B3YmE1S0kxajFrSUZKYmpZOGNuV1VGa2tUb3FCUnhHODRsOVVGeEZmelVfZXJ6UGJ1U2MyS25HSTRaX0tBS0NLQTU5NkQ3V21EWHROanpDTHd0WEo1ckpNNXh1UmhIajVRdmlmdDB5V09zQzZacVpBNHhVbWVEOV96QXJtOF9j?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-19T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
         {
           "title": "IHCL shares hit 52-week high on raising FY27 revenue guidance; here’s what analysts said about Q2 results - Upstox",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQnJGN3hDV191RlkxUGx2TWxzb05oSHZGSXowVDFMbHZXcGtlN3VNWXNWMjNhS1VPZFpoN1ZORzJ2LU5WS2VCZlBWc3NDZ3g0RjlWd3M3MlRNSk53VkVQMExLRlV5Yi1JdllZYnl2b21kTW5rbDh5cVE3N2FjYjdJZmQtSHRQSXF0S0NiY0QzeGc3TmlheG0tQXpGc0I3SlJiWlZ4TndfQzNuQmxQQXJwOGs5UDZGYUxvS2V5QzRLNFUxVHZwR2daYW5ZSkY5UW96VS1uTkZuVXRjcGk3RnJqSG1UTktvRUJWR0YzSmNsUm9sOE1MY2Qw?oc=5",
@@ -706,11 +697,29 @@
           "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Indian Hotels INDHOTEL Q2FY27 Results Investor Presentation - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmtRazQza2ZITzIxUGo2Y1JJRlhkU2Y0Qmk0eHppNlB4ZVBVWnJ0Yl9obnFFU2NRZEZiQ2p2eGd4UjdMaWZONHZOQ1lzQThoLTNYaEVzQUxSam5mZmpvcWZqTXp0ZkJ3WXhJcExUb2hYanhKM25SWlVOMHZWYzhlV3pYWnVxMEowYXRqcDJacVp5X1daVGJtUWc5NUZCcU1KU0hqWVhaSUlob1pEVnNNQm9yYTFpd0hubzJBR2pOYw?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-10-21T07:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "MCX": {
       "headlines": [
+        {
+          "title": "Multi Commodity Exchange of India Ltd. Share Price Live Today - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmpjdWsxX1l2QUg1WHhyUTBmTXJ1aGt0OWdIZjR0bHRWY0ZnLXJnSFd4RGtkQkNOODFWa0xuQ1ZsM1VZVF9pVXBqR1prNXU2dnhWNHFrU0c1am5hMGhlcmg0T0pycmFZWUhjcGZBblpobW9ERHYxR21xbm40NTJQSmZJTVZCN1V2NWt1R05OSkQ5X3lQUkxXcA?oc=5",
+          "source": "CNBC TV18",
+          "date": "2026-12-18T10:29:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
         {
           "title": "MCX Receives Official SEBI Approval for Coal Exchange with ₹100 Crore Investment - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlkzMnQ5d0xxTGpqNGpIUE1zVEpxakdRVTFUcFJndG9xZzNmRFlCajA4ei1qdGFadjNHSmhiVTllc2toNjdGbzgyU0RPbmN2M1g0OGZCZTMxVEVaLUNCQ2NFZTA4b09vN2dNT0pvTjFtNTdQNlViTmY3djd1eVNsdDVMMjFTNXByMXJlY3ZpMklwYnVWNjNaS0x1VHV0V2w5VFpNWDJZR3NVOFpBc0h4UlJEcjl0MWxTMWhaWUFGTG9nUk5IN3kzSEt4TnBSOXRPVVd3Sw?oc=5",
@@ -728,15 +737,6 @@
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
-        },
-        {
-          "title": "MCX Q1 FY27 Preview: Results Aug 4, Call Aug 5 — Can It Match Q4’s 76% Margin? - NiftyTrader",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nQ2tKYloyLXU3VU8xV2ZVWTZ0c1h6clR1bmFPalVrUHFmVnNzUzc3VUpuWDJZT1lKd0NBaWgzX0Z2S1I1azJwOTVyVXo5OV9MVG11YXo4bVZFdGhKLVBWZ0k4azRZRE1IaGRVYnNUTVhhWVUyWXg4bk55RlJaVVE?oc=5",
-          "source": "NiftyTrader",
-          "date": "2026-08-01T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
         }
       ]
     },
@@ -752,21 +752,21 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Here's Why We Think Force Motors (NSE:FORCEMOT) Is Well Worth Watching - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHpCcDV6b1M4RVdCdEpLOHp0Yi1jQTVjV2h5d2VKSm1wLXVnejFQeEszUlZJdC1HdURfLTBPaVVjbHU2aV9WRmNyeFhTMXdKbWhBQzJXSm9HMUpUUUlwMlR3VW1OcURCU3k2QkhzYlNRZXNPMHZ2UmNDWnlPa3djQlROTXhITzY1Vmo4dG5sLUxFcnZMX1JnSzdoTE5RZHp1TlBmcWhZbVQzVW94WjhBS25WVFd6clB5aGNydklPSno0UDM1RGs3UDItcXRmZWh6a21URTRyLVdCeVRpZ2pn0gHkAUFVX3lxTE13ZXYxRXhfb2pqZkNoZmdubTU1RFEyd2s3NEk5Xzd0Rks2VzBmUzNHcUFOeVhVSDhkOHZvMGRfcWRONm95VjVLZGF5dkhpbzFZUTdLQmdTN1NKNkJWTjQ5YTdfUlV6N1J0ZEtyNTNXdTJZcjd1b2xjVkZremE5SXFWbXhVYmtid1pzUk1aVGFoR3JuTXNWQXEzbU4zU243NTlFdS1idGFRS25VQVhiNFJOUmo2bzlGVk1fOVAzOHRsWS1CeWJXV2F4QWlHUXVXQnlBSlpPUEV2dktjZ1p2dHQ3QzRQeQ?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-05-27T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Force Motors FORCEMOT ESG Rating 69 CFC Finlease Disclosure - Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjFSVU0zS2loRWVPMGxvSHFsbkNoMEVCRENvelExR3RfaGVNQ0dYbTBzWHBodm9Dc2Z6eHgzRTRQM0NpN2FEMkZhYkxpVGFGZUpvdnVvQXpjQWhFUWQ5MzZabTRNNndQTlFJSjdrQ21UYzVZWGxfUlpKdGJDb3hMdG9zNFkyN3hYYjgySjJPZkpnTGpDM2JyT0RlQkNEeThzWjRPTkVpX2NHREJsSmJybERrQVJndWlFazBLNXZ4MncyQ1hrYnFzRTdqaG82UTlr?oc=5",
           "source": "Kalkine India",
           "date": "2026-12-11T10:39:00.000Z",
           "sentiment": 0,
           "materiality": 65,
+          "horizon": "Medium term"
+        },
+        {
+          "title": "Here's Why We Think Force Motors (NSE:FORCEMOT) Is Well Worth Watching - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHpCcDV6b1M4RVdCdEpLOHp0Yi1jQTVjV2h5d2VKSm1wLXVnejFQeEszUlZJdC1HdURfLTBPaVVjbHU2aV9WRmNyeFhTMXdKbWhBQzJXSm9HMUpUUUlwMlR3VW1OcURCU3k2QkhzYlNRZXNPMHZ2UmNDWnlPa3djQlROTXhITzY1Vmo4dG5sLUxFcnZMX1JnSzdoTE5RZHp1TlBmcWhZbVQzVW94WjhBS25WVFd6clB5aGNydklPSno0UDM1RGs3UDItcXRmZWh6a21URTRyLVdCeVRpZ2pn0gHkAUFVX3lxTE13ZXYxRXhfb2pqZkNoZmdubTU1RFEyd2s3NEk5Xzd0Rks2VzBmUzNHcUFOeVhVSDhkOHZvMGRfcWRONm95VjVLZGF5dkhpbzFZUTdLQmdTN1NKNkJWTjQ5YTdfUlV6N1J0ZEtyNTNXdTJZcjd1b2xjVkZremE5SXFWbXhVYmtid1pzUk1aVGFoR3JuTXNWQXEzbU4zU243NTlFdS1idGFRS25VQVhiNFJOUmo2bzlGVk1fOVAzOHRsWS1CeWJXV2F4QWlHUXVXQnlBSlpPUEV2dktjZ1p2dHQ3QzRQeQ?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-05-27T07:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
           "horizon": "Medium term"
         }
       ]
@@ -783,21 +783,21 @@
           "horizon": "Medium term"
         },
         {
+          "title": "Anthem Biosciences Limited Q2 FY27 EBITDA Margin Reaches 50.6% - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakstbGFsUzZNTUl4R1VtTmR5TTJ6TndWMnBLUGtGUGZ0YnZDR09fTVlJYmZ5U1pSdU5tallBZU4wRUpZTWlSTTZGcUJOZW1CT0RaTjhFN1RtWkl1c2RjZ0NYUnhyRFJwakpnNHNiVnF1UEFjczNPc0d0WUUwVnhidTJSbmktOE1jSVJOSGFXU0pTaUg3Sk92SmZjbXZYZjdoLXVicGdB?oc=5",
+          "source": "Multibagg AI",
+          "date": "2026-11-03T08:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
+        {
           "title": "Analysts Have Made A Financial Statement On Anthem Biosciences Limited's (NSE:ANTHEM) Second-Quarter Report - Webull",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GeS1QTjBuM1NyeWNmblVtUkF4YUdJeldRS3VlSXAtYlR6dnUycUJkWDhjT19rdGFyRjBSWDUxUGtyNGNpVkIxOFVLaGZuRkpGSnFHYlVHenE?oc=5",
           "source": "Webull",
           "date": "2026-11-05T08:00:00.000Z",
           "sentiment": 0,
           "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Anthem Biosciences Promoter Group Sells 2.66% Stake on BSE - Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmVxaVRCanktMmVVVDJvVnJGcERadDVrTkJ1VkpXTWNkdkY4ZnhYQnpncmVKOEl0VWpmZzIzdXFmb0ZVSHc3elZfcmNpMWNvSm11QmpydW5FQ0tfalJHTHZBRTJUOHMxV00zTzdhZXhqM1RTSmJuR3ZmSDFpR2dtVHFQZDRQRWxuQ1U2TmdHMURXMlRGZW9ReXJYbWZhOGMwMElZTWpVSVM?oc=5",
-          "source": "Multibagg AI",
-          "date": "2026-12-09T12:05:08.000Z",
-          "sentiment": -100,
-          "materiality": 70,
           "horizon": "Medium term"
         }
       ]
@@ -823,26 +823,26 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Navin Fluorine PAT surges 108% in Q1FY27; Analyst meet set for Aug 20 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmJ3VUgwckN6azVYQkJQVU1xcTYtNkdyLVZ0OW5MTndNeHJBODhLU2RPT01DaTBkdmV5RDFmZUZRcFRBbkpscWdCLXNqZXZOcTdsZG5POFpzbTFGWlVxaENOeWNjUENrMmlqLW5Mc2ZpeVpWdExPZ0ZVQS1ybEh1OEpBMVpySm1YNkxNdFloWXVrRTBZWVVXU1V2MjNKMWd5Z3R1eGRfQUs4bHNhbDNkb2Foenh4azNhM2hQMA?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-08-05T11:35:38.000Z",
+          "title": "Results: Navin Fluorine International Limited Beat Earnings Expectations And Analysts Now Have New Forecasts - Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTm9HT254MkdQTVRlN1NGb3ZMN1ZNc1dCWE5qQ1BaeUhTYWY3U1lwSDZpcTVZTXRKYU96YUZxUW9lNHJ0NlZDZFNYWncwRU1ySUxxWm84a18?oc=5",
+          "source": "Webull",
+          "date": "2026-08-07T07:00:00.000Z",
           "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "INDIANB": {
       "headlines": [
         {
-          "title": "Go Fashion Nine Monthly Results, Nine Monthly Earnings for Go Fashion - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmtsUkVoOHdUSGZwSW55R1pHZjVoQWtwd1d4LUsxQTJDM2VJaVZCWWhBMHFQZWU2cXF3WHktNHdTWkNLZDVycTh6LWRJazJYZmVLVW1nWXVnM3o0Q1dmTWNwOTlsb2xaRmllbG9GbC1zUGpzeC10MlJHRlM3SHFxV2k0NlpicUJibklwWElZM2tjY1Y3UDkxVw?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-12-21T20:27:46.000Z",
+          "title": "Indian Bank – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wYkFzeUowaG5GQXcxVll6dkpYZ212UW5YR1A0c1prWldhbEZvUWRvNjB3ZWV3N3NUY05SWGpaMHJ3bjVCWUE5a0FsWm9qalp1cGVXNm5Yc2dHREJkRzR4eVBVbw?oc=5",
+          "source": "Multibagg AI",
+          "date": "2026-12-15T14:46:54.000Z",
           "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
+          "materiality": 45,
+          "horizon": "Medium term"
         },
         {
           "title": "Indian Bank Q2FY27 Results: Net profit up 14.6% YoY to ₹3,462 crore - scanx.trade",
@@ -885,11 +885,11 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Best Retail Stocks in India 2027: DMart, Trent, Nykaa and 6 More - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XdUpSN2Y0S05mQnJjb0NqT2VoZ1hiamd6Z09wVWVhV08zbmJvQmJKNmx0RmRzU0ZuUENlMU1vRHcwYzZSZnNaVmRDUU03QzcyX2VSQkRnYVF3YVlZSjk5LTlB?oc=5",
-          "source": "Univest",
-          "date": "2026-12-04T06:44:00.000Z",
-          "sentiment": 0,
+          "title": "Kalyan Jewellers Q4 FY26 Concall: 66% Revenue Growth, 150 Showrooms Planned for FY27 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOXy1GcW5TLWEyTzRHTXJkQnl4SFhybG1GVW1XbEpQUDJaSnV0aXJRZkEzVGhacGhEWFNCdlpPUkdWYUpnRFhXOVRsWkh4UkgwMnQwX1NvUmh6YXB3X1oyaXhpMGxCZzU3bFB6ZWtic3BHQVVzUFFlNEtxcW85THVyMG4wcWZlWHM4cUZZM1h2elprZ0lDZ1NKQnh6WnpTSUtfRjdGS1E2eXc4ZjVfbVI4dzVTTTZjQnNacm5yNWRpQXI2YlQ2V3BlcnAxTlM3YUV3NDFNZUMwYzFpTW5ZM1pWMXNmSlU0UGRqaHFtbzY3QnFpWnBNRWJRSlBR?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-05-08T11:12:33.000Z",
+          "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         }
@@ -963,7 +963,7 @@
           "title": "MAHABANK Share Price Today - Bank of Maharashtra on NSE/BSE - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYVl6STljQklBa3Q5NW1xalUwS0VDMEJ1ek4wOVRtT2RDeXVyUkswTzdGS2t3VHZoZnNnUXpEaklZc1Jzcm1ya3BmTklUMWVVZXYycHJCY0NRVFQ4eFhiYg?oc=5",
           "source": "scanx.trade",
-          "date": "2026-12-20T01:12:55.000Z",
+          "date": "2026-12-23T02:09:34.000Z",
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
@@ -991,15 +991,6 @@
     "COFORGE": {
       "headlines": [
         {
-          "title": "Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture... - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT0tNaF9tdWVVNGJwVWxhTEZVcW85Sk05bGhpVnhqSHNOZDNMd1ZWRE1tRVRJNzE3dmN0LU16ZUVOMEpyRlBIMlE5V2paRURNeE1sOEtReU0zSlg4SE50Y3J4dHo4ZDB0NXJ1ZlJPaVhmRnd1NWFkb1BxSWNKOXZWbG0wQ3VUcXVjRGlCRk5pazZzNnE4Tkh2US1oMWJkdk5WQ3RiM3d4TU5WU0VzSDhSNFRydE9RbGxQZ2lIZGtZMU1MXy1CQWR5Tk9iVjlQeDFUb3dlQ251R1pqVnRyb3d6dTFVRGI0VDlraVlYcDZDQ3NMbFpHSmgzN013aVVtWndOUkHSAYcCQVVfeXFMTk5sdmZZMDVyaU9jakkwaDJjRlFlRmNhZDUwYTd0UTg1NDRFcXRVNVBvdUhRTEhFQWdzVUh5NGx1OHA3T0dPbzhJQ0NMWHFFQ05XbjFybkVHNjFiNFV4b3BjUDhZTFItRVNRUmdUdnFPb3pOU29KWDNvSHpwWV8zR0NwNVhPaHdDSkY2Q21rckVDMXUwSzdIQlh0WEhrUWkwVUxNQXhTWk1kTHlhaHFlQzBDQ3NxLXFWd240ZTRkUEJodDNFRHJ2bVY4ZUtoYjNXVTlwR2hrVkhmTHk1YUtaZUZwN1JqSVZ3YkNlUXF4cHFySVlobFhvQ1ZRYUo5cTRJYV9Gb3ZYSXc?oc=5",
-          "source": "Moneycontrol.com",
-          "date": "2026-12-21T06:11:26.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Coforge Q2 FY27 Results: Net Profit Jumps 56.5%, Revenue Rises 53.6%; Shares Reverse Early Losses - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVm9xcXNMSWVESEVQbk8ybGNyd0M5SEc2Qmx5S1NCZ1h2bmdIMEEwZFlyMzZjREFfbXd2X0t6MWFYOHVZODVaZnUweUs2b09uM1NrOUptdVdpSV9ORkxlSTFuMnBOeXJYbGVxcmdRNTFQbHdEN1Y1NUloWmRzd2pMMzNxNHVPVElPcHBkWWFGS2dfdUFV?oc=5",
           "source": "Kotak Neo",
@@ -1007,6 +998,15 @@
           "sentiment": 43,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT0tNaF9tdWVVNGJwVWxhTEZVcW85Sk05bGhpVnhqSHNOZDNMd1ZWRE1tRVRJNzE3dmN0LU16ZUVOMEpyRlBIMlE5V2paRURNeE1sOEtReU0zSlg4SE50Y3J4dHo4ZDB0NXJ1ZlJPaVhmRnd1NWFkb1BxSWNKOXZWbG0wQ3VUcXVjRGlCRk5pazZzNnE4Tkh2US1oMWJkdk5WQ3RiM3d4TU5WU0VzSDhSNFRydE9RbGxQZ2lIZGtZMU1MXy1CQWR5Tk9iVjlQeDFUb3dlQ251R1pqVnRyb3d6dTFVRGI0VDlraVlYcDZDQ3NMbFpHSmgzN013aVVtWndOUkHSAYcCQVVfeXFMTk5sdmZZMDVyaU9jakkwaDJjRlFlRmNhZDUwYTd0UTg1NDRFcXRVNVBvdUhRTEhFQWdzVUh5NGx1OHA3T0dPbzhJQ0NMWHFFQ05XbjFybkVHNjFiNFV4b3BjUDhZTFItRVNRUmdUdnFPb3pOU29KWDNvSHpwWV8zR0NwNVhPaHdDSkY2Q21rckVDMXUwSzdIQlh0WEhrUWkwVUxNQXhTWk1kTHlhaHFlQzBDQ3NxLXFWd240ZTRkUEJodDNFRHJ2bVY4ZUtoYjNXVTlwR2hrVkhmTHk1YUtaZUZwN1JqSVZ3YkNlUXF4cHFySVlobFhvQ1ZRYUo5cTRJYV9Gb3ZYSXc?oc=5",
+          "source": "Moneycontrol.com",
+          "date": "2026-12-21T06:11:26.000Z",
+          "sentiment": 100,
+          "materiality": 45,
+          "horizon": "Medium term"
         },
         {
           "title": "Coforge Soars 10% as Record $2.23 Billion Order Book and Margin Beat Drive Earnings Upgrade Hopes - BigGo Finance",
@@ -1053,13 +1053,22 @@
     "SAILIFE": {
       "headlines": [
         {
-          "title": "Earnings To Watch: Sai Life Sciences Ltd (NSE:SAILIFE) Reports Q2 2027 Result - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGQ5a2xvbGZyeHRrMF82aWVPZ2xMcTFMckI1VkpWWVZteGhUREVuYUFlcGhsVHBnemRvaUpyM2pKTjNNSkNCUkxnSUtWeEhXWmVJeHdFYWNIMkdTVGItMEZuOHN4bEZPRDN3a0cwQk5LdzVYeld0U2Y3TWNZbkxvcENkR1BXckRDNUpJSURqMGZTcXEzSmxJQ1NRODZlUE9XZlhMbVdVNjhVVjdtYzlyQjFn?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-11-04T08:00:00.000Z",
+          "title": "Sai Life Sciences Q1 FY27 Results: Dates and Estimates - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjhxcURnWFVrbmFZSE1UR09hWDd6cTQ1UnIteDVUWElTRVBNY1dtaGswc1k3RzlCQXdpaXVpdTlJeVdOVC1uZjV5RkpQMXFTOHNwQy1ONmhpd0NPaFYxeGFLZmNkZ2k0Ulc1MzluRzdMRlNVdmlGX01lMDg1eXNSb21QejBTRDQtT0YzaldBMjd1WnR5QWl3T0VhVmtJOUU?oc=5",
+          "source": "Multibagg AI",
+          "date": "2026-08-06T07:00:00.000Z",
           "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Sai Life Sciences Ltd (NSE:SAILIFE) Q2 2027 Earnings Report Preview: What To Look For - GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzJmVzkxNTl1UTZCZ2kwZXcxVkdYdkdhRy1jY3FqdE9xMmM0WXNqalFhZGNNek8zanN4VVBHQjYyOWNMRmFlajY4MFFuZFNGSGNMcjFsQi12WEVlN05IUWJOOFBDMk5rY2IySWt4aU9iOFpkNTNITnR2SnpoTXQzaU1sQ1hMZ1hPTWpNdl9DbV9lam1XWjIySDh6c0Y0bU02djlzZUY5WEZWM1FoeDdhUXBleHljLXptckxTMQ?oc=5",
+          "source": "GuruFocus",
+          "date": "2026-11-05T08:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         },
         {
           "title": "Sai Life Sciences SAILIFE Q2 FY27 Results Investor Presentation - Kalkine India",
@@ -1069,15 +1078,6 @@
           "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
-        },
-        {
-          "title": "Sai Life Sciences (NSE:SAILIFE) Board Meeting Outcome November 2026 - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbklFRlZnOU11bFlUVHdBaG5fN3JhUWJ0Qk5jY2FMbFRmWmlCVzB1RERrRzBsQVlMVFI3OEI2dkoyOXZWWEpZUXkxSHduSzRla2lQMkE2Z0FqZFJCQ182TGdaMnVxMlNlWC1wam1iRkRJbnB4eHFCSkZob0JxeWV6a3loZkIyZlE0VHRWMTQ0WnR1VFo4SUJTcjNvSndTd0NfTmt1c1ZSajEwUndhbnVRaGlTTjFFU21SNENsV1JR?oc=5",
-          "source": "Kalkine India",
-          "date": "2026-11-05T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
         }
       ]
     },
@@ -1124,10 +1124,10 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Dr. Lal Path Labs Q1 profit jumps 28% YoY, dividend of ₹5 apiece declared; shares gain over 2% - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSll3bXNKdTFjUncwV1lFSzNaQ2pVOUpObVV4NEl6NVlWb0UzMWFMUlFDUGdDaTBsRUdaMUlwdlk1SUV3b3l3cDJYaFBQcmtpdHd5dnNoeXBlUjBPTGdxV2FBUldaWEJfRnphWjU2N1NoVElNLWdVSFZpSTQ4Z0pCQ1RFSzUwUWRCYnY0aEZXNzBTTHA0R0JmU3FpVFQxQnRuczV6NjRGUkk5cmRRZWp4dXlnbmR2TnloMm01VFNqdGR0c2NuYTV3ZnN4eXpPS3p3Z096M1FaSGY0T1RUUG80UXR3ZG0?oc=5",
+          "title": "Dr. Lal Path Labs Q2 profit soars 28% YoY, EBITDA margin expands; dividend of ₹5/share declared - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ0NHRXk2QXZqYl9KaHlxTjZoYWtNcVF1eUh5czRPd0l0UlpFVEpoVXZUX2YteXRrZUwwUFJNNnlnaWMzM0syV1hQY1c3eDk4MFU3OEs4QmtYQUNZUlI2S19Va0xYTGRQUkE3UkJoWUo3M0pmcG9maloyOW1BRkJ0aFJHbGI2bzBaY0ZGQm5ubkRuQy1YcXNMaktpSDliZ204TTRXUHhObmFMQ1hQQnp1eXVZVEpWMWZxeUU1eVRGLW85cTUzcVVIUVh4NFA0cDhIb0djQjcwcG13aXFSeDhfd3lnZGlLUms?oc=5",
           "source": "Upstox",
-          "date": "2026-07-24T07:00:00.000Z",
+          "date": "2026-11-04T08:00:00.000Z",
           "sentiment": 100,
           "materiality": 60,
           "horizon": "Medium term"
@@ -1146,7 +1146,16 @@
     "AXISBANK": {
       "headlines": [
         {
-          "title": "Axis Bank AXISBANK Trading Window Closure January 2027 - Kalkine India",
+          "title": "AXISBANK Share Price Today - Axis Bank on NSE/BSE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVXUtc1U0cjFQWFcwTXdJeWFBU1JYMWI5dXBRdk1yclJ4b0diRE15WHNGV2FsWUVqUUZYZGpDMWZxYTloaW5oSmREX0Y5NWFkNW9Z?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-12-23T14:37:29.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
+        {
+          "title": "Axis Bank (NSE:AXISBANK): Why Has Its Trading Window Been Closed Until January 18, 2027? - Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHlidndHZnlwSVdVN3M4OFVjdGNfcDlJX20xUm9LNkpEeVZYem5DMTk5UWl6VWIwcWxpTmF5VEFfT0VTcWRXV0Z0ZVRROFplbWktRkRiRG52eFVLMG9pMG5rOEpxNkJmVkg0ZlV4cEh0bmRyQUJWREdLbERoVGdWVFdNdUtHWk5saDM4Z0NtTXBLSE9Xam80VVlvcmRDaW1ZTEM3dFR5b1hHWEZLOWFrcm5HUS1UWEswNVZlZ3BzYWRZT0JoLWZUTWhR?oc=5",
           "source": "Kalkine India",
           "date": "2026-12-22T09:11:00.000Z",
@@ -1162,74 +1171,65 @@
           "sentiment": -100,
           "materiality": 45,
           "horizon": "Medium term"
-        },
-        {
-          "title": "Weekly Recap: Axis Bank Q1 FY27 earnings and filings to exchanges - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1RPM2dUbEQxbHRJN1NEUmVqM0Z4QnRoajVLNzdsdU83QjFTTzlpSG9JZFBCcVF0eUZtcEwwWHpCclBoTXNhcHg0ckk3dzVkM3lCUUQwWUNhbTNVUlNjSnZXUGRBVVNwb1YyMDlXdENkR0gtRktsRG5fZEtWZ0tXUUp4cXczSm9xYmhLWE1TYmdFOGlpMmZ3QjFkMWlfSnFvelZUQm9tcndZZzZkbElzN2ZyR0lqTUtYWUJCNDBGT01hWTdi?oc=5",
-          "source": "TradingView",
-          "date": "2026-07-26T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
         }
       ]
     },
     "UNIONBANK": {
       "headlines": [
         {
-          "title": "UNIONBANK Forecast — Price Target — Prediction for 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NNkRLTlVfMmEwamxQN3ZyRktqdzBsZ1R0R3Y1dUtDbVhUOWpodWlWbl9mRzhyQ296SWlLMzF1akwyZ2h1bzlpQzR2ejFOdVZRZ29zQUZnTmZLdWxJbmxVNzEyMFB2dUFOakdpR1BhemNZNlVDT0VpMzdrVzI?oc=5",
-          "source": "TradingView",
-          "date": "2026-06-25T12:18:15.000Z",
-          "sentiment": 0,
+          "title": "Union Bank of India Trading Window Closure Jan 2027 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmpWbEtHMENFbjdwakhJY1JaaU9QN2FpbkZBTjdibjBNa0F1MGd1VnZZODZjeXpINVFlRC1aMm83Z3EzVXpPRlFER0pIaW94bWJlSG1GYmpjenJDSWV4TFVVbjRIYlN6TnJZbmlvQnM1a1NDR01zc0t1NzNFRVNyakxJSVZSRXItUGh0d1FhR3BaWHdSS3VBSHR3NHlzRUs3anBmUF82ZGxYaktsMy1lY0Q1SWVpRU9zOGQ0cTQ1YW5RLTVzQ1RZYjhUR0hZa1c3?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-23T13:25:00.000Z",
+          "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         },
         {
-          "title": "Best PSU Bank Stocks in India 2027: SBI, Bank of Baroda and More - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VR0ZvaFM3amhrU0dwTkxaMjBVQVNpcUJheVhaSmY1eThjYXJoUDNaZkdrUWVtcUVydFpNV2p3Y25uVjJWXzJOajNkWkc3V2lHQ1hNOHdUbzB0WkV1R1E0U3l2Q0c?oc=5",
-          "source": "Univest",
-          "date": "2026-12-04T08:00:00.000Z",
-          "sentiment": 0,
+          "title": "Union Bank of India Announces Trading Window Closure From January 1, 2027 - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbndqdDd6Mmx4TmRaNFZyNF9WWHFBbTFFbkpMR2tsOXoyVXpROElfVFdGM1RDbXE1ei1MNEF0NnJaRkVOc1pGcEVmb083ekRQc08yT25VbVdsa3IzMFRVQWFHNXRXclNyV21SRndoaEQycXBnMW5XY1J0Tm02WnBoRGxOVGhfanppMkRmOUtaQ2hGM01jSTJCWWhUQWtUV2ZIQmMxX2xMbHZrd2w3TEJJSDdsU0ItRWZRcm5hZkRoZlhvUQ?oc=5",
+          "source": "TipRanks",
+          "date": "2026-12-23T13:38:47.000Z",
+          "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         },
         {
-          "title": "Should You Be Adding Union Bank of India (NSE:UNIONBANK) To Your Watchlist Today? - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeE9LTUFveTVmaUs1S0hxODdYaEZmT1lZVWhRUWVUUXlVdWI3Zlp1UFVIYU9USjZWUkNpR0ZXUmZVdEVkQTVaMDdLbmVPNFVCWm5iQ01FR00xWkVYNjB3OUMzclUyckx5RlV6SlA0Y0tjM2ZzdWRNQ3ViN3lWNmFYTDNrSnV4cHZISDJQR05hQV9MRzc5RVVFeDZrS2gzZWphVVprd2FNVUJGNjV1NlkyM3ktTF82N19VVmFlckdRRGdSazU3dEVKTFVoWlZnUUpzYWRRVWhwR1UzclpxQmVR0gHkAUFVX3lxTE9FOVZ0R1oxQUxtb2xzRll1WG8tMkRjZkh1cENCVEhfWVFieXZYSjE2ZVpGVkQtOUFvSEhrMG9YRS13RnJfN2NaQW1NTnJWNUJiS3NMb0Q5UkpZNEhvTkF4amhGUTRHX081amhPYzM1bl9HazVLbjZKeUw1dm9JZXA4cVg2TVNVWWpTSi12WW9aMUJQeUNXcTdydzA2ZkJFTkZ0UEVFbzYyaU41WjFGSFVYYmNIUjdxQXhiOFJmWkxtS2Nwd3V2eFhTbWZMZkpwWGZYcUg3ZVBES1pPWEF3ZkhjSVdfWA?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-10-03T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "title": "Union Bank Q1 results: Net profit jumps 29% YoY, asset quality improves; shares surge 4% - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmJLRkM2cjBocFVwN3IzdGFhcXl4aHRNZnZOR3VfMlV3Y3YtRG5NWFpOZ0hUU2RfcElESlE5bGppN21kTm1ZanZPTlNhTFg3N052LXJBTHpqaDZIdlhENEVWOXZaYjBQOGNBMXU4ZTZveHpFazVLcWhBMFVhVml5TWJ1NUM5azNlS0o2NExGVU4zOTRCMVF6ZWVXdHRFYU9nUDJval9faGx2aWZ4Z0FhOGIxcWxTUktDRFBDMGZxYVlSOFVsTnFlVEMxVGdRTzVwWmk1OTZEblp2Z2piZkE?oc=5",
+          "source": "Upstox",
+          "date": "2026-07-15T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "GLAND": {
       "headlines": [
         {
+          "title": "Q1 2027 Gland Pharma Ltd Earnings Call Transcript - GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdjFNU2Y0bmJXcWl1ZTlEUllQUEZ5LU5UUjRfZ0d6UlVabXlleS1ydEJ4RUlJZC01YmxJTnVzRFRtdkdrRWdSOWt5eVd6cmE1YTNQYUJfYVJLTXhNMDhKOUFWREYzOVY0M0pnQnJR?oc=5",
+          "source": "GuruFocus",
+          "date": "2026-12-22T23:15:34.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
+        {
+          "title": "Gland Pharma Shares Jump 12% To 52-Week High On Strong Q1 FY 2026-27 Results: Do You Own This Stock? - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNclNieW5tZkNPTFFyUndfbzRfMEJpMUZMT3Q2ZmZ5QS1MUzlSUjY0MU5aak5BbkJWdS11T01pa1VYM0lPcXRKTkVCNUJ6ME9IcndUeG10NGk0VkhoSDNhTGg5X2FNQ0pYS01xYWNxNlJ5LVVNcm14VjUxd2NURlRoQWJ1YkZoUXkxOVhlLW5WZw?oc=5",
+          "source": "Kotak Neo",
+          "date": "2026-08-11T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
+        },
+        {
           "title": "Top 14 Pharma Stocks To Buy In India December 2026 - Samco",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
           "source": "Samco",
           "date": "2026-12-22T06:50:54.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Pharma shares shine: Sai, Gland, Divi's, Laurus, Glenmark surge up to 9% - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0YzSVZPeEtId1FPOFNFcUY4d25BWmVzUGF0bEVoRElSUHBPT1o5d242R3JXVjlSOE5Yb2c4MWdxbWR6Y3psMHVGU0RQWm13YXZxaUliVWpiTE1peHgzeUN2dWNGTktZYjF0ZnFUYmJJamNyU1Y1anNhOGczX0pJaXVqTmFJMW82eUxjRDBBUWwteWtpMk1ramZFNTZnSS1MQVIzTGI1aDI1dDdiMWdZaG1yLVBjbjd4bUZWSmxoeUJaXzB1MGxZTkhBQUJMUdIB0wFBVV95cUxNaUJfRUNrRXJTSUZFWVotSy1RMlFFa1VKN1VackxndGotVkc3ZHhKZHo5UVJjLVg5THBmZVN6WmNnLTdodHNTb1dCT0hWQ2hQa2hZb2hTS1BHUVZHc2pGNzhrOHlpa3I1NTBsT0RmaVlrSW5kNy1LQjVoTkdiUmNlOG8xQV9LZHNtTWZkV19FQmJjYTNnNTNGMFFSbWJmekVlbmsxSGc2TFdJcjUwWFR4Z2UyVEJ1UUNhVkludHlkTTFmbTRuOUx4Qm1fQUtNMDhzVW9r?oc=5",
-          "source": "Business Standard",
-          "date": "2026-11-09T08:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Gland Pharma Q1FY27 profit up 47% to ₹3,170 crore on strong CDMO growth - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb1ZOOUpUdXZvbl9EbTY4UDdNT3lmZzV0MWNwQThYTnRnZjlza2JXNmFXM0pITXc5aHd0OEtSU3N4eHhqd1R5b1lSekg4clJaNGZJcXNJNXVBUlRobXpuMFNseVBFWExaLXk1TTZYTTZtR3NvVWtSbG9sMGNDY3VXdGNDazNoVmJMQzR6c0RhSGpFUndtajNVN3VZbEJFbTRJNUtxcVBsSGc0Z05nbjROTE5HYWNzaU5YSUtfTE1JaGlDYV9QY3Z1Nkg3dUl2dw?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-08-11T04:10:40.000Z",
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
@@ -1288,10 +1288,10 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Cupid Limited hits ₹418 all-time high in four-session rally - Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM0tFQ3BRTTZEeUJmb3EzR0lrclFyNXBDV0tScGJibDVYWTktUTVyS0stR0owS3ZsQ3RSUmhqTzltc3FGY0pZaXNZX2ZfeU1OMkpwQmdnZ04xUDNXMVBvNGdZdHNDYVdsY1dMYzA0OVBYSERuOE5wTHd5S0RzUmFib0tySHVMMFVaSXJyaGJGc25zOVBKUjlOWVJubzZrYm8?oc=5",
-          "source": "Multibagg AI",
-          "date": "2026-11-30T08:00:00.000Z",
+          "title": "Cupid Share Price: Gains 2% intraday, surges nearly 300% in 2026 - India Infoline",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTVvcVB3VjM1eTIxZWZtOUlvVjRIWE5QeFFxeG1mR3BmMC1Bc1lhVmdJamNKY2hzT043NzdZUGxhSmhIMVVNa3lJSjF6WUY5SnJ1Vk12eS1TZnc2OThNZmU1OFJ0VUhXczVDenUtbzdKVGYtU3p6WnFlTVBkUVQ4QXhnRUt4UjBCRmlPU0xZRUt5V01lRkVmRHZnOEJvTk5KWHVYQnBYeVM?oc=5",
+          "source": "India Infoline",
+          "date": "2026-12-01T08:00:00.000Z",
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
@@ -1332,15 +1332,6 @@
     "HDFCAMC": {
       "headlines": [
         {
-          "title": "HDFC Asset Management Company Ltd. Share Price Live Today - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREFJM05HaGljVFRqVzZFY3ZReWVFU0N4b2lic3pzTXZyRXdfVWxRRjJNLWlTcjBISzZIVld6Ni1RRDZXa1NjWThrNEp3SzRlSzh0bTVuUWJrSjZ5bGhjdlR0M1ZPQmRJTXo0b01jbHlnY05XT0lNc1AzajdnRjF6WGxrbUNwdDAtRDlONXl4Z21hVHJOT1E?oc=5",
-          "source": "CNBC TV18",
-          "date": "2026-12-18T10:23:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Best HDFC Group Stocks for 2027: HDFC Bank, HDFC Life and HDFC AMC - Univest",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WaE5fNHA0UnVVWEpqMEJxNzJMU2RjeS1Rd0Fjck5mbjhTUVdtV1ZfYmt5a2NlYXl3ckhnNUhkX0htYldmd2NMdWZKQ1BUR0ktdl81Z3pvc3FaME0?oc=5",
           "source": "Univest",
@@ -1350,18 +1341,36 @@
           "horizon": "Medium term"
         },
         {
-          "title": "HDFC Asset Management Company Limited Just Missed Earnings - But Analysts Have Updated Their Models - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZEJOY0s1U1hqSlo0RTdBLWZTTnNvVGYtdU9XWjZXTGRjcjJNaFVZamRXNWNJTTVhRnMwalBEZmtLTkQ3djJUQlRNYXBZa3dOS0Q5T2JMX2dPN0ozUFhFTnBkNXJrVGZPWmh2bjBCdDJOU0YwWFFMTjVQZ2doUXVHdDFJazVBaEl2MG1FY0N4NlJ0eXJJVnJ4Nkp5V0MwNzJYVWVzOUVrUGRGOWgtVDduajkyN2oyYkFtM3pmQWdSTDA2WlU1ZVR1UHJRQnlpckdxN2FkXzAwQzdKVnNRcFdwX1RkRXdEazBXWTB2VHNMbHpBUFHSAfgBQVVfeXFMTUJkQllHSFNmSDlZRnJ1SFB0V05rV1FMSU5rVWhOWVBycVI0WFBPTUNRY1ptUWpTd2tGSG5HeGZEMFNoVjY0VGliNXdIYUZPSXFYY3J5eW1Sb3dmSGlnV2VENVZzOHpaX3VUVUdGTVlSUHVmeTZ2YlVYaFFncmxXeVRQNjh0bGtjYmxtci11U0JWT0dOclI4MlplU1pTd1lfbFNCNTRHVm9nUTBScGd1djdFcUM4UnExNFgwMG9tdndMU0MwSnFXUUV0cWFLb1pncjRtbXBiS0FyeFJ6RDBhUDFyUTh5a3JJYnBLSExGaHo1eDdMeGpQU28?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-10-18T07:00:00.000Z",
-          "sentiment": -100,
+          "title": "HDFC AMC Publishes Complete Q4FY26 Earnings Call Transcript with Management Commentary - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREZ4dGo4ZDRjS0hjMUpqS1R4QWZGR3JBRkhDVlpqanNYMnFNWlIxZDdXcE0tTHZMcUtCT1ZLVkZyUWJVYVUtTnViZTdhbHlnUE5GMGtXeHhNS0tuZXlGdU9rMkQxMElTRUpNMzBXRzhDbUVMVUtxQ0V4TXczekdYbmFka2RDUDNhdGM0b1J5SXFVcE9zWmV4ZVNhM3JWU2FfTVdTT1AzUEpxUm1penF1N1VMX0lWdm5XdUd0Vl9hQzRDNnJlcGc?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-04-22T07:00:00.000Z",
+          "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
+        },
+        {
+          "title": "HDFC AMC jumps 5% post Q4 results; Motilal Oswal retains buy for 18% upside - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNDNfS3R3SG5xUDZmV1BLc2hnT05ZSXE4bU1QVXRsS0VCRV9BLW9xUXZjaXQtWFdDZ21vc1RabDVremx1aWZWM0l4NW55LV9HMnZsOHN4RVBBVU1vNDdCLTItelZPMmc2bjNLbDdVTVVnekhsR09aQW5BcmJvMEhJNXl1WWo5WnE4cF9vSkRyTjFkbEVkSGpmVzRRR251YVBZcUQ0MDVpWEZaVkdLODl0TUxfTFVWWF9Mb0pST2laLU9BTHo1Vmkxbk5lU0hOZFZ2M3kwX2QxdXlPaEZfUFItM2h1RjB1QdIB6wFBVV95cUxOX2RlTHI2UUFfQlhsWF9qN3NHSk1scFNfbmRSMk5ESUtpTEJhb1VRZ0ZOems3MnNsaDBiTjB3VWVsYjZPNWprbk11bVpjWDlxTXVlNnZuUTJrcjlwUGpLa252S3VnRmVGUnNjYmotQ2h0YmNtNjVocHFfZDdzaThGZlVod3NHdkhabG1GalIyd0dBTXVwSjA1eHdvaElSTlhqem9hb3N1dnlneFBBS3pZNHZfMEF0dGcwQlhoQVRucGJqeHBjbDRRZkx0RmxnWEZkUS02d2s2SFZjSGE5ZTV6bWktLVFfTWg2T21r?oc=5",
+          "source": "Business Standard",
+          "date": "2026-04-17T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "PNB": {
       "headlines": [
+        {
+          "title": "PNB Trading Window Closed Ahead of Q3 FY27 Results - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG1ORlFqVjdiWFhiLTJOUENway1ZWlFXbzYxSml1LVYxbHpoNWs2QnpxMjItNndDU0s1MXBQNGhQWGxtSDFvQU1Ba0Jpd0E1WVh2ZjJxUF90bG5DNkJsRWQxa2czLTRJWVpQTi1QeDJJQmFKS0t3REJUd3JIS1R2djE1QzAyMDVmYWphQ2dLTFVFYW9xREJCdktqaEVXeTdjRkhMTmR5WlpUd3IwWnMxS0tuNlFJc0JQZDV2OENlc1VkNS1GNml3dTl5RXE?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-23T10:37:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
+        },
         {
           "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice - Livemint",
           "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbnZBNUxnc21Ba2pjT3B2cjY4MWdEQVQ0VUtvc19Ka0xQXzhINzFvY0RUS0RxVUxzTkdSeGNsWVlBQ0VRNEs3NGpIcjhFYUZOVXhkSGw3MnRxRHJqSkkzVHJRQjR0eDgyNXRhdlFoYTlSNG12Q2QtN0NoOEFRb182ajQxZUNIS2FDdFlHMW5ZVGI4ZWQtN3lvek1jbFhDaC0xcVI4bnVPUlZNQUFLWDlTQm4zRHBUUmhwd29idWZDU2YycVpqSDRrVVhoQXpBVU9xOXNuVjV1Q28xLVk3Z0dsYXJER3VZYzNXbHRWUGNaMEtHRkdhcHl0dHluU0dtVWM4Nkl3aWI2QmVUUFFyRW1YVnp3alRidU3SAZwCQVVfeXFMUEROQ0dxaFVzNGwtSGlHNXZ2aWdMQUhNWGM0VDI4bzh0emRsWFFCRjRtOGJJQkdMVUZMRm1icG00Y3E4emNrdWVRRUpIaF8zd1JYbFVFVDBOUWNsTTljZHJ6MGZWemNZY0huYmFJX29WT0tSb0NnUklSM1dBd1ZNS2lkVE0xZl9zUVdyYjJZMzRhMDNFUklFM3RkaHUxX1NRQzl1T0hJTzNGbWJfbzMyWXRpdmJhYU5reG1NZXhXUzhteHBTRUczbnVYdnp3b2dSREd4V3FjNU5VVGVMLWJfNzZ4REtiek5DR0YxZEpEdEVlUTY1VGJuRzBEekctdUhOR3F4WUU0ZUlweDdSVWFRVlJ0U0c4LVJBU2wzX2w?oc=5",
@@ -1377,15 +1386,6 @@
           "source": "Upstox",
           "date": "2026-10-19T07:00:00.000Z",
           "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Punjab National Bank Q1 FY27 slides: profit surges 214%, NPAs fall - Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVZ1RkZDeERxYmpXUWVua0tadGNLY2tHSnYxWjh1SmxLZWF0OHctcUlJaXNsT1BGWXdMdjgwenVRQTl1WXFHbEt4X3k0QUNram1JNF83Ym5nRkxCbEVfdEpNUGROaDJnOVZVdlZCTFVvTnhsdXVxV2ZXVmtTUXAzWHZZQW4tS1hNRklIcmp2SXJYWkd2ZHhhdlVxZHJzcEJ6UGxoM0NTZXEzNlZnZXZUbHYxUnpDdDhTYW5FQQ?oc=5",
-          "source": "Investing.com",
-          "date": "2026-07-18T07:00:00.000Z",
-          "sentiment": 50,
           "materiality": 45,
           "horizon": "Medium term"
         }
@@ -1434,15 +1434,6 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Global Health Limited (NSE:MEDANTA) to Hold Virtual Analyst Meeting on 22 December 2026 - Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdERkYkVaN2xpNllzQlN1dnlzUUI0eUl6NWFfRDJFTl9xWHM0a21RT1FSajZvM0RvTHhwdVRIV1ZoWmtGSXZnZFdmdE1ZVWl1djIwLW0xUnJSVlpyMk9tUENwQTNxVG44Z21rT1VjdEI0S1pQdmljTzZYY19vbm5EQ2hwdTd0a19qcmpEcXZCWW5sMWQ1emw2UXotUXU1U3NnWHBfNnlNU1RwNkgwY1NIWlhWQk1VRC0ybjJLQllaWlJrNUVBWlVmOXZXWQ?oc=5",
-          "source": "Kalkine Media",
-          "date": "2026-12-17T10:17:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Zee Business. . #ResultsReview \n\nZydus Lifescience: \n-Mix results\n-Revenue slightly higher and EBITDA as per expectations\n-Margins 1% lower than estimates at 23.35%\n-Stock fell 3% after results then recovered \n-Strong guidance for growth in USA business\n\n#ZydusLifesciences #Q1Results #PharmaStocks #PharmaSector #StockMarket #ShareMarket - Facebook",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2tkZjVtUUw0YWlkYjVfZjJUM1JDNjJHNXJTU0Y1T3VteHZfSlRUWl9HeUoxckJtQ19Sa2F5MDZIYmcxZ1puUXZtTzd0dzc4eWV0b2dGcE5xLWRRME5vQ1dKaUpFNVBBZ2hmT0hEWHIwMjZzNnVxS2F6WEZod1ZURlNaVzY3b0RjbmJ2ak94QTBrUEp6V19MdThYMjFiOWRHZzg2TnlvSU5VY1NKRWN1SlJWRHdwQWF2RVpEcVU2enRyalRmZ2QwTDQ4VndqOEhycXdoUklJSnR3aTRRYTdRT3ln?oc=5",
           "source": "Facebook",
@@ -1450,20 +1441,20 @@
           "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Global Health Limited (NSE:MEDANTA) to Hold Virtual Analyst Meeting on 22 December 2026 - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdERkYkVaN2xpNllzQlN1dnlzUUI0eUl6NWFfRDJFTl9xWHM0a21RT1FSajZvM0RvTHhwdVRIV1ZoWmtGSXZnZFdmdE1ZVWl1djIwLW0xUnJSVlpyMk9tUENwQTNxVG44Z21rT1VjdEI0S1pQdmljTzZYY19vbm5EQ2hwdTd0a19qcmpEcXZCWW5sMWQ1emw2UXotUXU1U3NnWHBfNnlNU1RwNkgwY1NIWlhWQk1VRC0ybjJLQllaWlJrNUVBWlVmOXZXWQ?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-17T10:17:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         }
       ]
     },
     "DLF": {
       "headlines": [
-        {
-          "title": "DLF promoter group confirms no encumbrance on shares in FY26 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEVFd1BETHZEb2tHZmVraUxFeXNjRVE5eHhiaEt4RFl4LWxoTlljT3dadVFhQXIyaktsTWc1ZnVCTFVLZDZ4M3ZoeGVyREdkX05FMlVNRVVScUd5Q0wxYUs1Nkh4QTdYTm54aEVaQlpQdVF4VVItd0RMUWh2OExrUjM5NHNxdUswS3pxU3ZfRnppTThIS3NhX0pVQmNyaUFKUFNKTjBORnBsT0U2dzV2dm54d2R3TVFo?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-21T23:26:01.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
         {
           "title": "DLF Q2 FY27 Results: Revenue Reaches ₹2,298 Crore As The Developer Reports ₹3,800 Crore In Quarterly Sales Bookings - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VW5YZERabmdRUGRnTGF6ZHYwdnNhVUJydW9odXcyd1I4Qy1pZWVmRTZpazUyaTBoLVhVRk9Vd2xIWWZrS2NQVkRHUkZhYUhWaGtHYUpSWlV0dTFlTTVHTEZpZHN3Ujg5Y0JDMlVwNEhReXEzc2k5em1YdjhMWTg?oc=5",
@@ -1474,13 +1465,22 @@
           "horizon": "Short term"
         },
         {
-          "title": "DLF Q2 Results: Earnings Call Scheduled for Aug 4 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXZVMi0waDFSZGs1S3h6X2E3NGsyX2l0VmdjVTlmT3UwY28tY25QTFNPVkc2bl9UcHpfU0YtY09aTEl3eUttZGVwNUtWc25MVDlBbkpRT2gtOEc2OEVuRWx4Q3J1dzVqdHRQLUFjRHA4S3J2TWJzejhremprU2l0R1NVakdPTWotNVg1OWJhazJZM19Wc0lNajRsd2MyZ2gtVVdSXzlpUkk?oc=5",
+          "title": "DLF Q2FY27 Results: Net profit up 10% YoY to ₹1,301 crore, beats estimates - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1F2OU9XZFBnRHBsSy12OGRrbmJCR0Fab2pVWDFhY0R0eF9DcFN3Y096MWtPV0paUFpLTTJWaE1xeUhCUHE3cUh1UTl5Q05IVXRvSHVFWE9yaUpjZXVMQkVEZmtKejNRRUxUYWFTc0d5SzA4ZG5FN3prRFRMU3RreEd3MkJQT1UtU0EybDdhcE8yQlFPcWhDX05TOG92dkVOZlBWbmMzMU5jbkgycjJYZkNkeUtoUQ?oc=5",
           "source": "scanx.trade",
-          "date": "2026-12-19T18:47:29.000Z",
-          "sentiment": 0,
+          "date": "2026-10-16T12:08:09.000Z",
+          "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "DLF (NSEI:DLF) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzlTNDNRYkZFd0lkRFdYa3lDMVp6Nm9acmtoekhFMFRGaGJyMTBsQ2JialdBOHNCWW8yTjZDRWRJYjJXbkp6QWhsNFZrVXlmTDhpWUZLVk5fZGJqY0Zsa2ZyOFZrc0h1Rl9BaXBsVkVEbEJXN0VZb0dPQkdHcGlkUHdWc3hpX0J4SW9uSUJhWC1QUlc3MWVnX0pCdzA?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-14T08:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         }
       ]
     },
@@ -1496,22 +1496,22 @@
           "horizon": "Short term"
         },
         {
-          "title": "Stocks to Watch Today: Piramal Pharma, Tata Motors PV, LG Electronics, Honasa Consumer, Welspun Living,... - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxON2ZvMHlqYnlteGJpcmRIUUEtX3hMbXdhVGt6a214NXpnQ1NkNTVva2pudGFJdmlUYzFyZWRPdkZHSkpScHdZeHlUanJqRTdRaTMtNEhGMFBmTUFMMmVSdkhvVmptS3FjQWtGNWgwTWI4TXY5Zk1zMFR0QXE3YzhNTUZ4dXlSX2pBSDhCaDJUdGNYMVdHRVgzX1JWTzBfSUlMaF8tbG4wV3BGTjlaamgwbV9JSE5NTEgzM05qT00zSHdybTdCQTBad3JLb2ZGZm9wMV8xMlMzT2MzZzZHQzB6b2ZxWHc1eFNaZmludUljTDFEcG5DM0VzdHpKS292SUF6RHVPa3dpUXVkeE03RmQwNjhkdzJYdTNtSnlURDBGdU9LeERSS0ltNERNVThVSm15ZXdlWjB1ZHBlQdIBvwJBVV95cUxQWjE2U2FWN0JnejhZV1VpY2gxVXA1NkgtY1hyamR6Mm1jOTBXUGIxZ1VFUlRNZW9UeG43dW4yT05rUjFBT3A5bER4ZUg5UzY2NTdoVkpOV2xZd0dUSHREODNFcUN1T1BySFdhRU5mUUt1TVc1WUtQd2taZDlTX2dNYTFvTG9KZDNmVU9sRElDV1lrYWgta3ktWUZwcmg2WVBnOVNjXzRIVjVqMkI0NXVCa2F3OWxOVHlLZlVOek1jYWNGeFpEVEM0eTM2ODBtcS0xOWJxd2NINVA2eWZaZ2NvM3Y5ZGx0ZGo3YXFDN216VlhHTWNWV0VWOUtwSkNRZFo4MDE4Q0EtTWd6VTZtMzlyQURtNzgwdGNnbHdNWnhSQUtOM3dUd2NDREJBNzhzdWVQS1dVcGJjZ2tHcmlNaXBJ?oc=5",
-          "source": "Moneycontrol.com",
-          "date": "2026-08-14T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "title": "Vedanta Q4 results: Revenue jumps 29% YoY to ₹51,524 crore; check FY27 production guidance - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzRCNHY1eWNWbEh2TW1aOXh3eE5KdjF3MHlLSUVIaEk3WEEwd2pNQnZHS1Y5NjR4aVd0ZDlCeFE3MEdrN3UwWUU2aUtLZnZCVW9QSHZkQUFMZzBnVW5HT2NOYmJtQjF1Um9yLXA0M2Q5MXdKcndQLUUyX3NGQnRCS0p6Znh3Y1VuS2o5UHhfUDVCRjBhR1pVN0NVV2JGUGpTYkRwRUNGLTBKMURmajhWd2ZyYU9TcVpJejFoYjMzaFZlWHg4dTBRSWNMcGk2a1JNNVE?oc=5",
+          "source": "Upstox",
+          "date": "2026-04-29T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         },
         {
-          "title": "HONASA Share Price Today - Mamaearth on NSE/BSE - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUbldsMy1BemJ2MVFwQ29TbzRWSDE3bVhKaXBNQ2hvTFFiWGQtV3Z0cUVTNUtYTEMyWkRXRFA4RU5lMDQ1YjFxbkJHUFppaFJwZjFLVw?oc=5",
-          "source": "scanx.trade",
-          "date": "2024-10-16T08:25:59.000Z",
+          "title": "Cupid shares fall 5.5% in two days after rallying 500% in one year post-Q4 results: Should you buy, sell... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRHBjbUQyLURKRG93UURVTnFQQTFCanozSElHVkFhckNra01RS2R4WkEydmdvblhQMURZbF8wLW1tZTc3aXpEOEdVQ3pJdDJzbDBjTWNVTTlOMVg4MHRwZWtrdzluRmNzYUk0MHJEOTBrdDlMejhvWUlnVm9ybVo5VnAtSThCWUN4Q3B2WmN6LVllTU1aVUJ5VUctblFlSktuU1BWUUFxWDQzOFhmeVp4YWktbHpPSF9fTUYwMEloMTU4WmtuaUE3cUJJTDZsYnRFM1BpdEpQNEp1T1JxQUltS2ptM2RvUDdHN1FqWUFYSFhyUV9TaXh1WWRHa01zVy15X21Z0gGIAkFVX3lxTE5hd0RjYm1QYTB2ODFRY2ZDblZjWXFPZ1c4VFF3SVo4OUZqcHZxVERHSzZIMV9UaW01anY4SjBUall3NUJFVnktb1djNG1jWnJjMHZEbHMxNjlpX0RZWGt0YlFwYkEtTS1wcjN6dnlFSWt3eTRjSjhsZWZhWE50aTBuRUY3VHR5YS02MXliY3VCOUk2em1OalFPMWNILW5PXzJvM29lczQyTlJwMWhtM1FqV3V0SXNvQmhqMzhBUlM4UFVJMEp0YVQwb3czMXNlNkNpLU1Sd19Sdkk2V291OGFMRXRpbFBEUld3LXdrZDhRX3pIZnl4MkNOMFdOcjNNYVJJY3k4ajdKWQ?oc=5",
+          "source": "Moneycontrol.com",
+          "date": "2026-05-19T07:00:00.000Z",
           "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
@@ -1536,33 +1536,33 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Best Stocks Under 10000 in India 2027: HAL, Eicher, ABB, Apollo, More - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JbHd5WExadm54OXBKQVF3ZllnYkk3TW1ETnhXdnlIYXowV3lSREhwbG1ya3ZJOUtNSGZXVmpYTldpcHFVRmI5RFdwdmQ0ZnR2WTVSNWRB?oc=5",
-          "source": "Univest",
-          "date": "2026-12-09T08:00:00.000Z",
+          "title": "Apollo Hospitals to Consider Q4 & FY26 Results at May 20 Board Meeting - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUE5NUzFTVXpNVzR4cDVtRFBPY1pRWE5kWl9zejJBQVBGWlhJQmlhMVR3N2VwZDhIc1FsdEJ6T3VjQWstYm14T3VlV3daSFdUYVcxRC0zRDYzU1FoMGZTQlpjX3NrbU8yelMyMGhGQl9VSjVha0pxeGUzazhBSXRLa3ZVVVlvcU13djZtRFNtcTRPdjJsR0hmTG5vTHV1RlJXZjVPaHlXWjMtODk5NlBRdUpxSVo3QlVKdHg3SHU5cTVqWDUzNUNQY0dINTFzaTQxWG9nZWZmYUVESGMwUHlMMDJRZGxqN0J2Mm43ZzMwbzV4RlpMd1NTNA?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-05-20T07:00:00.000Z",
           "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "ACE": {
       "headlines": [
         {
-          "title": "Action Construction Equipment Q2 FY27 Results Due November 12 - Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlRXT2tHYlNtNDJueWdqZ2R4UHBaazZoVHFrUVg1ZlVIaVJnWGMxaTRPcXpWd3pQUS0weEZaOUJtMkdFaVozSmswVHE1R25RLVd2RDNvRXMxckZIUTV1MldoYVd4c0MyOXlKSzRobWRvUE93QWxKNEstMURpbExFbDY4N0Vsa09wOGM4NWdWZTdPZHNjdG5fazZhVnZXZmdiRG9RSFVFcnYtTFB4?oc=5",
-          "source": "Multibagg AI",
-          "date": "2026-11-12T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
-        },
-        {
           "title": "ACE Q2FY27 Results: PAT up 82% YoY; guides FY27 revenue growth at 18-20% - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaW55RFpuRGJ0QjV4a2Q0YmhzOThIdFR3NUlJNlY5VEpTYmpLWHlCYnRORFpoeVdYbzd6aDZ4d25TT0Q2OHlqYjdZcWJoU1F2blFMVU1lMm4yTlVOcEZQakREUXd0UFhaT3d3YXQ4bVJuRmM4bFBGMDV0SElsQkhZODNtWGFpaF8zdlZqSTZlOVdReFFEQnRBOUdqNTVDQ1RVb1lvTVI5RHNSazJZMk1VTWxJbG9vRGtXR080UndHNEhjQUE?oc=5",
           "source": "scanx.trade",
           "date": "2026-11-12T12:43:31.000Z",
           "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
+        },
+        {
+          "title": "Action Construction Equipment Q2 FY27 Results Due November 12 - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlRXT2tHYlNtNDJueWdqZ2R4UHBaazZoVHFrUVg1ZlVIaVJnWGMxaTRPcXpWd3pQUS0weEZaOUJtMkdFaVozSmswVHE1R25RLVd2RDNvRXMxckZIUTV1MldoYVd4c0MyOXlKSzRobWRvUE93QWxKNEstMURpbExFbDY4N0Vsa09wOGM4NWdWZTdPZHNjdG5fazZhVnZXZmdiRG9RSFVFcnYtTFB4?oc=5",
+          "source": "Multibagg AI",
+          "date": "2026-11-12T08:00:00.000Z",
+          "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
         },
@@ -1611,15 +1611,6 @@
     "ZYDUSLIFE": {
       "headlines": [
         {
-          "title": "Zydus Lifesciences Q1FY27 revenue up 22% to ₹80.2 billion; margins hold at 24.1% - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOVpiNWhENDVsN2hBSXJtWFdXUjdYVmQ3MGg2SEJXSm1UUjcySnA3ZXZxREZiLUFWaWRvczFPaW1hZGVtc3JOTUxyRzFld3BjX0diU252OHZnYWZpYlFDVU1wdC1SSHRNWmdiS2luaWdva3JsSmRUU1ZMVy1DSzRNTXphbDFGdzlSOUJnNEU5TEFEQmRyNU5kdnNBeTFpbHRFSkp4Q2sySEZ6ZkR1VVRETVNGOVY5VDNIdTk3dVZwTnhoNUE?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-22T09:11:12.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Zydus Lifesciences Q2FY27 results: Net profit falls 27% YoY to ₹9,255 crore - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2lKRUM3d3FPbFYtdE5lejVxajZfSnpZaTZiQnZhaVNFbzZuTThURUVONlVvLWZUNTRkSGhoSC1QOUpEbWFkSVRjdU45YWFEY255a2N5cUZiY0dETXAxa05SdkdfM0xCNzFTUDU4akNFeU0wOElCSnBZbFJiSVpHTUhlQ0dVQ3hLU3dQYW45dGNySW8tS18zVV9TU2NRZTQxc0FQcUg0WDk1aGNQMGZIUA?oc=5",
           "source": "scanx.trade",
@@ -1636,19 +1627,28 @@
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
+        },
+        {
+          "title": "Zee Business. . #ResultsReview \n\nZydus Lifescience: \n-Mix results\n-Revenue slightly higher and EBITDA as per expectations\n-Margins 1% lower than estimates at 23.35%\n-Stock fell 3% after results then recovered \n-Strong guidance for growth in USA business\n\n#ZydusLifesciences #Q1Results #PharmaStocks #PharmaSector #StockMarket #ShareMarket - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2tkZjVtUUw0YWlkYjVfZjJUM1JDNjJHNXJTU0Y1T3VteHZfSlRUWl9HeUoxckJtQ19Sa2F5MDZIYmcxZ1puUXZtTzd0dzc4eWV0b2dGcE5xLWRRME5vQ1dKaUpFNVBBZ2hmT0hEWHIwMjZzNnVxS2F6WEZod1ZURlNaVzY3b0RjbmJ2ak94QTBrUEp6V19MdThYMjFiOWRHZzg2TnlvSU5VY1NKRWN1SlJWRHdwQWF2RVpEcVU2enRyalRmZ2QwTDQ4VndqOEhycXdoUklJSnR3aTRRYTdRT3ln?oc=5",
+          "source": "Facebook",
+          "date": "2026-08-11T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
     "PETRONET": {
       "headlines": [
         {
-          "title": "Petronet LNG pays ₹5.42 lakh penalty to BSE and NSE for compliance breach - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGVjMkJnNFlnLWRrVmJ1bFdzLVZRS1dwTExERl9kUjdEMEtINXRTLUQxQV9OTWtxUUtaZ2JnNC1TZ0VsVDBiUTVadmFHZXhGcEdIQ01WUXJ5SldXSTNGRlFzSTJKMHBjb2ctWGgxUjRNNVBQS2xpQ0xuVWstOS1ncjRReWx3YnlrelA1cHR1Xzh2Y0QzQTZUVnNvR0NoVlVsbzR4aUVPaG83bF9VV2ptVjhiQjFTaUdSMXc?oc=5",
+          "title": "Petronet LNG Q2FY27 results: Net profit up 9% QoQ to ₹1,235 crore - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkduQW5hRGRhMFkzdXNwTXZHUktRSVRMU0g5NElXejRqUGktcWNqcnl2eGh2bWxGZVZNTWFvdkNxUHdrM3BiTWkza0ZueGlZWFB4aEtvQlhNMlg2YTg2emZWUUs0eHpXNTR2bGZPWEF3NUgyaE1XMmdtdzZPZVM4cjU2S3YzNXpTYjZlejRGX0VrVU5zUGRsM0dhV3RHbE5fSXpyTDgxYXdYeUx0ajExRUR4WURVbHd5?oc=5",
           "source": "scanx.trade",
-          "date": "2026-12-09T08:00:00.000Z",
-          "sentiment": -100,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "date": "2026-11-02T10:39:20.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
         },
         {
           "title": "Petronet LNG Limited reports record Q2 profit of Rs 1,235 crore - Multibagg AI",
@@ -1674,35 +1674,7 @@
       "headlines": []
     },
     "SBIN": {
-      "headlines": [
-        {
-          "title": "SBI Q2FY27 results: Net profit rose 14% on loan growth, stake sales - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzNVVXdjci1BOUNLR2s5WERRUm53NVZGdXdGVThDZkVZVDUxV2diVkhraXhwc3V3dWk1b1dhMmJEckNWMkxWUnNHaG1oeVRGSHU3TTJMQWFCdEUyNm8tV0NxZ2NHTUdFbUhVVHlkT1R4LUZDdE5DVkRsNFU1YWRvY3dvS1V0X1NRazh3Ukk5bzN1dXpRVG56M0ZIOWNKS05jTHE4clNia3Z6YzFNdVNodTY2VFM1N1VIekVwbmc3aHBzbmFIbjN6Y2FBaTZud9IB0wFBVV95cUxOUTVVRVIwTHJ0RWktSHBub1lKUzNLUHJxaWw3b1N5RHV6Y2I3UE1Ra1QyMkhVSFFhM0owZ3NXclNISnQ2NlVEdFROeEFCQ3EycHhuM1hGb3AweTJudWI4SU1PbGJENS1UaEd4NGNXaUR5Q3JjLVJXS1NVOVIwYmJrRkpwU01RdHhReUIwUnlyc3Myb1lLbGpRcTdkVUhFbnh1dzF0bEZGazFwVzFQM2p3NEZucWxQV3lnOENiMGIxMUVBYkU1dVdoZktUWjEyckNhMzRB?oc=5",
-          "source": "Business Standard",
-          "date": "2026-11-03T08:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 90,
-          "horizon": "Short term"
-        },
-        {
-          "title": "SBI Q2 FY27 Results Tuesday: Can the Bank Beat a Record Rs 21,121 Crore Profit? - NiftyTrader",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpTXB2ZmljZERtNk9yX1JJY0d2SWRYV0prMWFFaFhsZkxfOS1yS3huUEwzUGpYcEREMkM3Ukp0VndMdGtRbmFSd19YUmpLRXJLQVVVTnQwWk1ibUxPUXBZdWNhZktiQQ?oc=5",
-          "source": "NiftyTrader",
-          "date": "2026-10-31T07:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 90,
-          "horizon": "Short term"
-        },
-        {
-          "title": "Earnings call transcript: State Bank of India Q2 2027 profit rises, stock falls 5% - Investing.com India",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2hkY3MxbkRqWG5uWlpXdXZicGk3VUlPdWtkOVIxOXhKQll3aW1ZTDJXRnZxcXVRSkZBQzJhbG5SWnNjNlhZbjJWazBZV2V0Ykg1RWdrZG1MbWtJdVFIUTFNcHVBSVJrWEFCN3cyVDV0OUdFZllaVmV4NTJvbHBva3luU1RQMFRtUy04akk4VjBNUVoxMUxhSXdxNWFuRGNkTGRDVXhYMlh3NTI1VFZRa1gteU1YUV9TVjFWTGVydmNDQ0ZZQmNlcTdPY2w2MG4xTnNwT0ZkSQ?oc=5",
-          "source": "Investing.com India",
-          "date": "2026-11-03T08:00:00.000Z",
-          "sentiment": 20,
-          "materiality": 45,
-          "horizon": "Medium term"
-        }
-      ]
+      "headlines": []
     },
     "CEMPRO": {
       "headlines": [
@@ -1756,13 +1728,13 @@
           "horizon": "Short term"
         },
         {
-          "title": "HDFC Bank shares end 2.3% lower after reversing early gains; Anup Bagchi appointment in focus - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRmQ0Z2N2NkZoTGF3b3FiVHJGOHV6cFRFWXIzMDVvZE5FZmFQSDBBSXJYY0JzZVQxWVF0dHhzQjBCTFdBZUNRZ3E0RXJkaWxQQ0kwY0tlMEJiVVQtZFZBT3JXVzFfWm5XTTRkeFpzRlhoc3pjM2JpMkN5S2MwUDZuQjgxSlVHOGVfY1JPaC05M1BlX2VKS01ROUVZRnNtMmxObmxOUFZTQVRPZFlNanlTdzVFTC1FcnMxSmxKSHBoUFZUb0xhNWZ1UVRuT1RoVlNGcHhDRzJoR1hMYVhFS2E1NkhUbHAtNnBUVElyZnlZekFTcEJKUTU00gH8AUFVX3lxTFBXM09WeldlSWQySFlsQ2pfRjF6V3BYVUQ1OEd1ZTFKR2N6NzkzRUVGS0FneEtOMGFNZEItdnFuZFlyY3I0NTZTM1ZLLWF6NXZlQ0p6MkpFR3owUThLeDBnajhwWTBORzdvUFVVUnhiYnk5RjlBeTZwQ3M4dVRNakZ6S3M5VS1YYVBQd1VPX2IzTjlTbTF1ekxfRlJuMUI5eWJPN0ZpUXJfNzh3b2t5SlJRamZBTGt4dmhmT0hYMTJ5d3U2RjNFMTNhUDFIamY2TVl6bWtYN09LRll1djE4SWQ1QURLdXlmVDB3R2diVmVDSWpDN1hGWjk1MlE4Tg?oc=5",
+          "title": "HDFC Bank stock: Brokerages stay bullish despite target price cuts after Q2 results; Bernstein sees 58%... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOFp4eUhjaVQ3b2pVNWJzTFZhZnFpa3pTZ2FrS1hPdG1aNFRsWlZBaTJaYkdlVEV3SW1GMTNSMC0zSVlJbWJ3emRvOU5hb3ZRc2FYQ29RbTdlcUt0RVY5bWtuUGY3Q3FtZmZOLU5NMGRqSHB5WmhYSDg2ck9GM1pZQmVadml4NXZYUnhObWxmbGR1cDZwRkM5RExjMEtTbno1ZkF1MGRLbzVoNTZ6bTVtSjN4UE9temFFbDV2Yk5SUnp1dUYxa0RnWm9CVWpldXJtcU1rVHFOSUJWRXU2bWZObGhrZmFENmdKTXVYNXR3NlVELWRiX0N2TjRPeFpPZFJZT3fSAYcCQVVfeXFMT2Z2TW4yU2M4MElYWHRUeU9fV3RtcHVneURqUm4ycTA0ZEx6dmFNbXk5UVNTWEJTNkUzNVpxRl9OZF96QWsyajc1Q0huTFdwNWVubm1EVUI1bDEwdHpHZFFHY3FNdEtYVGh4dnplVWRTdXFwVF9nOGtNT0hxOVRrZXpxX1Vjcm1Ca3Q3cTBFd0hrYzdvZDVTRW1tQktLOWRsUjJMRkh3RTdQdTJPRVZLUHZpWXpFYnpMOVh4Q3JIMkRTalJ3cFBkbXB4eXkzbG5kcVVLS2pteEpELS1mQVJTaTlval9mNzE4MUZkMW1ZYzFNY2dZWENhY2UxSG9YX3owSHNEVEgwSkU?oc=5",
           "source": "Moneycontrol.com",
-          "date": "2026-10-05T07:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
+          "date": "2026-10-19T07:00:00.000Z",
+          "sentiment": -33,
+          "materiality": 90,
+          "horizon": "Short term"
         }
       ]
     },
@@ -1800,15 +1772,6 @@
     "ADANIPORTS": {
       "headlines": [
         {
-          "title": "Adani Ports and Special Economic Zone (NSEI:ADANIPORTS) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGltSUxKOUlUVnc0QTliWEd3MnE5TWtBU3R0cTl0blpHUFR1RmVNNFFSQ0Rxd3ZrdnlIRmlvSnlFTmx4WGRzUTk3SzBhdjRGeEZqOHZRWjJtX09QTTBOWWJ4dFNSOXgwcmZKMFczOGIyS2M1VWVyd0Y1ZUV1WnMwZ1lNN0RjdjFPMXBzQUtBTHk0eENUTGFUNFJnMEh5YkNpNXc1OFR3a1ZvUi1WQk03WDB3VQ?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-15T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "Adani Ports Q1 FY27 Beat Fails to Impress; Shares Slide Despite Strong Results - NiftyTrader",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fTGxHdmZaVFBIS21qekZNQ3pHZ09XQzJ0TnFGQ29XLXYzaHZpWkJ5QjhkOWtsbHhPT0gwTGNzelc0YWNmT3VFajRib3JIVlh4UFd6ZU5neHJXbVJuR2FsbmRnWlN2LTlwdVJ4bUNMbFpDazhld0RWR3NueWd5QQ?oc=5",
           "source": "NiftyTrader",
@@ -1818,21 +1781,8 @@
           "horizon": "Short term"
         },
         {
-          "title": "Best Port Stocks in India 2027: Adani Ports, JSW Infra and Pipavav - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSZl9VTG5jTlJBT05RYUNLLWVLTlVNSEpyckNSejF2aGVzYkFJZDdwdFNMOVVFcXRwaFc3QVhyTUdMUVUzOXo2ZHZFSVFabE5yTGFXVTVaU3RiNlI4cE9J?oc=5",
-          "source": "Univest",
-          "date": "2026-12-09T11:31:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        }
-      ]
-    },
-    "DIVISLAB": {
-      "headlines": [
-        {
-          "title": "Divi's Laboratories (NSEI:DIVISLAB) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJ2NE9zT2FLY3JwdlNoQWJCNXpfMXB4QU5YbE9pWEtNaE9RUlJsbThWRzUtVHNiQkNtcEVpakQ3eUJUc3lncWFFNkZyUVRqY3kxeThPVzNzRXJxT1RmczBlaXZIbW9uYU15ZUF3WHJ5QllHQXBtTGpxX2VEV1k0VjRFYm13UFQxRWF6MGxUUFBCeG1XRVNLVFZNWmlPdElzSDlv?oc=5",
+          "title": "Adani Ports and Special Economic Zone (NSEI:ADANIPORTS) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGltSUxKOUlUVnc0QTliWEd3MnE5TWtBU3R0cTl0blpHUFR1RmVNNFFSQ0Rxd3ZrdnlIRmlvSnlFTmx4WGRzUTk3SzBhdjRGeEZqOHZRWjJtX09QTTBOWWJ4dFNSOXgwcmZKMFczOGIyS2M1VWVyd0Y1ZUV1WnMwZ1lNN0RjdjFPMXBzQUtBTHk0eENUTGFUNFJnMEh5YkNpNXc1OFR3a1ZvUi1WQk03WDB3VQ?oc=5",
           "source": "Simply Wall St",
           "date": "2026-12-15T08:00:00.000Z",
           "sentiment": 0,
@@ -1840,24 +1790,18 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbE40dDBLWWlMengwbENrSEp5NkNSay1QWC1ZcGY5dHQ4OGhJMjJWamRxSS1zYzRUT2gyZjYyYmtNNVhFZGxOdFVyRU9VQVAxR3d5MHY2dmctTFRrNmNONWUxWENsQQ?oc=5",
+          "title": "Best Infrastructure Stocks in India 2027: L&T, Adani Ports and More - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YLWg1RGYxc3BYeTkyMmw1cm5sSmlYZV9SOEJKd0FtbW9LMElQbFd0Z2hLQmsyT3lCR1VzY1pWQzV1N3l0OGo0MkRQWGRlcDkwS0hLeUVXZFhScERU?oc=5",
           "source": "Univest",
-          "date": "2026-12-09T11:35:00.000Z",
+          "date": "2026-12-04T08:00:00.000Z",
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
-        },
-        {
-          "title": "Divi's Laboratories DIVISLAB Q2 FY27 Results: Key Figures - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM3FISmV0TTVuZ2RoM2V6Rml1RmFabnh5REFhWmhGRlE0LUlpaTFfSHhuYW95aWZDRHBPUXBpWTFSclhWeUlXQXc4Mk9ycEdnckZyUC1ueC1mNFJpQlJyNkhCWV9TY0dsdVhpcVhWOXJzSUQtaGU4SC05MW11TS12b0E2M283Smw2QVJVZFZCai1NOHVOWWFSV1MwLXFVUUhwRmpYYURuZlZwNmNxVElhYVFDRUFHbnNxSVM3QXp2ZDVlWUZ6V3JjcG4zRkw?oc=5",
-          "source": "Kalkine India",
-          "date": "2026-11-07T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
         }
       ]
+    },
+    "DIVISLAB": {
+      "headlines": []
     },
     "ITCHOTELS": {
       "headlines": [
@@ -1871,15 +1815,6 @@
           "horizon": "Short term"
         },
         {
-          "title": "ITC Hotels Share Pros and Cons: Luxury Stock Guide 2026 - Univest",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Lc0xTMHhkTHlnSEZiaE9BQ0J4N3hxSDRJcnR2aEJ5eDc4SGRyTnRuVFpmdF9TUDYyUUhnb3lpVGlYcVRwZGRVUEc2aXU4RXdBaWJHamQzLXh1M0hEcUxDTV9Nc0NVbXBvTk53eQ?oc=5",
-          "source": "Univest",
-          "date": "2026-08-05T07:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
           "title": "ITC Hotels Q4 results: Profit rises 34% YoY to ₹316 crore; hotel business income weighs down revenue growth - Upstox",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOUQ4RlJ4U196aFE0T29qMFM5bDRLWi1IcXNLM29mUGRITGxuY2YzZzhzYWFfUHA1WG9PVkctUjN6ZlZVZURORDQzcUZtelRWMWNvU3VCaV8yc1BKVkxZcGZkTm01U2VoYzNsZEVKZ1ZYVXY5UU1ZSE0wZ1pEMnJaTTFzanlHaWJXRjVpR3ctQnVId3JGUEdyYjFIcTFEZzloUGNsNkJSLVQ4bXVBdWVSQmJyWFZ4Vm9wWGVOdndma2YyQktKem9EVm9iTEw0b1BpY29vUlZRdjd2MlVhUlY0NS02V2YwVmZPTHgyeHNSN1pWVnctSWJUTw?oc=5",
           "source": "Upstox",
@@ -1887,6 +1822,15 @@
           "sentiment": 100,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "ITC Hotels Share Pros and Cons: Luxury Stock Guide 2026 - Univest",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Lc0xTMHhkTHlnSEZiaE9BQ0J4N3hxSDRJcnR2aEJ5eDc4SGRyTnRuVFpmdF9TUDYyUUhnb3lpVGlYcVRwZGRVUEc2aXU4RXdBaWJHamQzLXh1M0hEcUxDTV9Nc0NVbXBvTk53eQ?oc=5",
+          "source": "Univest",
+          "date": "2026-08-05T07:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         }
       ]
     },
@@ -1902,15 +1846,6 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Aurobindo Pharma Q1 Results: Earnings call scheduled for Aug 6 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FucmJYOEU5YUw5S19LUzl1aXh2OUNfTXJGWHFfYzJkcFo1MWVRbVBnd05GM1VKM0U2NU1CU05vSU9vSF9jeVhxRldPQ1FZcEhjUWs1WHNGRW1rb2NrTXkzYW1zd0wydUxvUzF2WWdlWkVFYkNnUWxBUEhUQ2VjTHY2T2pvR1RuYXNaNzBGWTEzeS1MZEVDMlhhTXo2RC1SZjI3MHNaUVBMa2hWaTFCR2N2Ung3bVFTSWc?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-20T11:40:35.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
-        },
-        {
           "title": "Aurobindo Pharma Shares Tumble 2% Despite Q1 Profit Jump, Double Digit Revenue Guidance For FY27 - NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVjJTdWlFclMxRmxrTUVHVVZCb081OUVGamNBUEJZZUVPVURGeU9JZXN6WjBualRQNEV3RWZERVJQSmJua2VMZUJQUkdWWnFlU1RVUHNDU0Nfd2lKOFVuU1ZpWFItOUYzd0lOOHdaZURNQWhod1RCcDhEOG1tT0xyYWlnUllPNFMxQ2dtYWlkcGJ1TkpSMWlwa0ZHRWZOMmlIQTBPeXJxLVE5RnRzdXRYYmRXUnhybUVNb1MyNkw0a3hiQ2VERXFpZjlVS1VyX3E2VVBz0gHbAUFVX3lxTFBKMW5yTEo0bnlTODZtMlp4VHBkMjFKQlZweXBqanNubUJRc0FZSVZKMjZsYnBCSXI1bTRZbXVqQXpsQ2ZHZFJkWGlhTkNvRDI3a2d3TVFUcG1fMC1BMXN1cF9hSWlteXFfcGJiREV3eFZ6SmU2UklDUm1NV2hCa0VZQk9nSVpHNUFVTEJyR2xTMXFKSWt5T002bE41Wjl1ajh1VnlyNFdEa29FQUZUaVZiWkc2YjkyYVRUVGJnSmpTcXlUc0E2ajRPcFRyNE0wT3JFWnQzSGk0REEzWQ?oc=5",
           "source": "NDTV Profit",
@@ -1918,51 +1853,23 @@
           "sentiment": 100,
           "materiality": 85,
           "horizon": "Medium term"
-        }
-      ]
-    },
-    "LENSKART": {
-      "headlines": [
-        {
-          "title": "SoftBank Group Sells 2.72 crore Lenskart shares; Alivus Life Sciences Promoter Offloads 2.31% Holding - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQU4wSldNNkY3eXpET0djUjdsMFVrRHA4dTlOemNWejJCUnhFMmI5dGZVX3RyNGxVVGJmTE5vMExlb0F3TzZUYklRTGIwMXFrYXFrY0x6akk2VE1ra0l0MEtRTjlrZnR4eXF5eEJlSk1Oa1NwQTZXbnhCN2pISUg2bjZMU1RUTDVZejFYNmNkMVFZcy1Pekw0QWRvYkl2RHFSMkRwLW5n?oc=5",
-          "source": "Kotak Neo",
-          "date": "2026-11-07T08:00:00.000Z",
-          "sentiment": -100,
-          "materiality": 45,
-          "horizon": "Medium term"
         },
         {
-          "title": "Cupid, Groww, Lenskart among 7 stocks set to enter NSE's F&O segment from Dec 30 - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWFzYV9EejNlX1B2WUdScVNxUm0tOVFpNzNlbURDajdoY0V6S3ItVWZLbTJibm5FVUs4QTJiS1FOdWxlbE5OcWJ5YXRKZF9YZFoxcXFqLU9RNmpyelAzaUhScU1uWS1rWHFPZmF1S1RuMmwwbzlRaWFvNzNHUGhnWFM3LUpUN25GaTVzU0FqMzVKdWktOWhuNDdRVy1TMWFxVENHdmtqMHJabkt3YU83ZXQ4cnFzYzRIVVFtZmVWbmJGMVJwbHBOTGYzcWVBWkxjbERCMnk1anM?oc=5",
-          "source": "Upstox",
-          "date": "2026-12-09T08:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Lenskart Q2 Results: Profit zooms 122% YoY to Rs 227 crore; revenue grows 36% - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdUZrWHVBMmtZTkg1cmNjZnFhRmNEQklKaTQydUUxeVpWZ091Z2ktMVdSWjVYaHRPcXJzY1RjVFlyYWZoZk1pSEJNVDFqYkxWM1hYY21tWnRMQ1JHMDI4MHZSdW5mN3dULWVzSjFvbm80V05PZUUzajBTYmE2WVFzZ1NkYVNHZWwyWUxiWFozYTVRZTJ3UkE2WHk5N0M3VnNVZWQ1YmNsSWJkWGJmSVNZaFZZcmVTcGhlVkhneGd3YjNxSXNaVFNIdml1Qm1QWFpUdmxIUDJQcVp1S2dYaERNcEYwU2dkd9IB6wFBVV95cUxOang0X1liRVl6dkcwMDV0aDBla0IyNEtSUWJWYk1SUXl3VlR5b3ctLVNrdGVwSWptekg0ckwyZ0xVWlYzcmVnTGYxNXZCVGcyVTZTVHp2bVN2N054Nm55cWk2YjNidTkzbzd2Q2tqa3hPdUFrN3dYT0JxNkNTVGc2aGlBSUhadmpOaXV0YlZKMDgtcFV0cV9jWWZQUDlrMXVPLXJOOHdzczNwRTUyLUFuamwyY05lSWVLSnhrZk0waTdVUzZwS3ZRQndEekJCYjNjWGVQTElpb3RkX1lOZl8zcXFEalc2Z0tyMURZ?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-11-04T08:00:00.000Z",
-          "sentiment": 100,
+          "title": "Aurobindo Pharma AUROPHARMA US FDA PAI Unit-IV Result - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUZzd1J3eThIa1FwVGVxcHNPME82bzVPa3J3c1NDSEk2MTVFakl3VWZmT0toWjY3a01NbjVBM1RsNXRuM2Z6d0JLQ2hueFJmbVhCNmI3aFpDc0NzSU1mMmU0ZmhGQVBuXzZLcmNvQUpfLW96M28wbzFEQ1c2amZEa3NwcnFXd1pyR1ZpNC1YclA0RnhmTlg3c0d0el8ybnNpRlhKODJPclA2Nl9XV3ZUWVhCNjQzZ3pLbTVwVXFFYkhjZ0kzZ3VfZ0Zn?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-10T08:00:00.000Z",
+          "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
         }
       ]
     },
+    "LENSKART": {
+      "headlines": []
+    },
     "CDSL": {
       "headlines": [
-        {
-          "title": "Breakout stock: CDSL gains 4%, up 30% from 52-week low; more upside ahead? - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdkpvZmNyZnE3NUlzUE4wcjBUWExSZEVNTDVXSlJSeUVSS25uYmFqVHlTcFhPbnRvTGlSUGUzYjJ4Q3YyN0VkZDFWOVM0c05LRUp3Vnl3OFpyNVdXS21Kd3c3TjBpLTBaRHNTZjBWVVBjXzUxZjdfSUVFeFJ4aXktWDgtUjJpSXNucEhTVG52a01zQ2tSNlZGOEZXcmpuX0pvalk4cXlXVXk3WGJSY3hKckhpUTZBOEo1dl93ZnREYzJPMzhVb3BFLUxhSXRsWHky0gHWAUFVX3lxTE5JLUlSZWNIMUtnZ2NCOW53VnpfUllPeU5RMFZnVWtpcjdHZUZ2cE8tei1WaXM4UmhHRlpCUVhSM1ItX1hFOUxwRmMxNXRhNGpoODFlaEJQWVhWSlpRTmJVVllHUFc4bEwyeTV1eGNTYmtKNlRIeUdUNDhydEkxeGtwb0JNM0VGTlNCbW0tU1dGTjFWSlQ3c1dZdHBlSW0tQ1V4dmt4NlRTcUg5UllqQWd4dTc4LVpHYkxFdkxZeWZTMkVqTmRNZElvanBwS3NmaWVfWGFMOUE?oc=5",
-          "source": "Business Standard",
-          "date": "2026-11-12T08:00:00.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
         {
           "title": "Q1 Results This Week: BEL, L&T, Bajaj Finance, Sun Pharma, Maruti Suzuki Earnings Calendar - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdm1HSHRfcVBHVkJNQWN2TFU1QzR1cXU4TnpXcXZ2Ylc0em5RS3M5YnlmSFNlVmtrMXFqY1FOUjZ1TkxkQXdhZzRXdUlMdWNBLVlqWE9ic2Y3OGpPMzNVY1RWX0x5MURBSUVFTW1ZeWExNEoyeXJpaWw3R3daVXh4YnVUMTNXRG93WEpFQ3p2UmUxMkRPNVBKMU9tUWItaDF6dkROMXNWYllRZDVpZmRQN1JWTEJZaGR5M1AxZ2QxZw?oc=5",
@@ -1973,58 +1880,30 @@
           "horizon": "Short term"
         },
         {
-          "title": "Central Depository Services (India) Limited Estimates – NSE:CDSL - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iTjNBalE0OWdPT1R6c2dCYUNpd0RkNGQxWVJrV21QVFltMUp3cXVCNk5qTnc0MVVvd29BN3FPVnF6X3paQ2toalptQmJ2a3hfN0JubXk1M0sxeFo3ZFdvdGtuY2V2c2tpNXRKVVEwTndtTXN0?oc=5",
-          "source": "TradingView",
-          "date": "2026-10-23T17:28:40.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        }
-      ]
-    },
-    "NH": {
-      "headlines": [
-        {
-          "title": "Narayana Hrudayalaya declares 26th AGM voting results; all resolutions pass - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT280TUhmWjFTbkU4V2pzaUs5dUFtR0FZS2Q0UTAxX3lRSVpReGp6aTJ3M1pLQ21Ydk5fWW5PWG1EMTJTTzFBaTVuOXU3MkMwckNXMmVYc2VEb29ER3gyeEROVWRuQUF3WTZ3TUR5NDBldVdzY3pQcVIySXZVZXpISERlTUtTRFNTanE0S0V0emNhd1RjaDcxLXZkQk0yUFMxOU5MSEhackhibkRXbHM3X09EOUNTV3pxTnpGWHQ0ZV9MVjQ?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-19T04:10:00.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
-        },
-        {
-          "title": "Narayana Hrudayalaya (NSEI:NH) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDZBaXl0bDU0aTR3SUJjNkdvM1JKeDllczh3OE9NSjQ3elR5VVF2cWp2RVFUajM3NEpuREIxdmFSNS0zYXRhb0k4Slo0Rkp3Y2FZZTk4aktZOVdXU3lOUDlXR1hqMmk2azhPZXk1RXR2bnFVSkk3M3RRUldwSHdSOGsydHRCZExaTnNPaw?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-08T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
-        {
-          "title": "Narayana Hrudayalaya NSE:NH Q2 FY27 Results Investor Update - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNEd5Y0M0SnVvOHFfQmFTVWg5Q29obU56ZG5LdExOM3otWGlGX0tKbjBiSTc2ZG9zN0EzbF9WTHMxczFoSXEwR2diVUVWeTlQaFp5X0ZxSHpnZjhwb0V5UEM2NVlvZ3RIMmpIR2lYU3ZMeVJMZGRYaEFFeGdIQmUtZldVU1c3Z3d1b2xfYVlOamxnb3pIWVRxaXc2R1pOSU16bjNpWUI3Z0RWVnM?oc=5",
-          "source": "Kalkine India",
-          "date": "2026-11-02T08:00:00.000Z",
-          "sentiment": 0,
-          "materiality": 90,
-          "horizon": "Short term"
-        }
-      ]
-    },
-    "FEDERALBNK": {
-      "headlines": [
-        {
-          "title": "Federal Bank Q4FY26 Earnings Call: Record Profit, CASA Milestone & FY27 Strategy - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTEZtRWdBVzNtTlBtRFA5RGMzZ1dDSzhfWXdySzVuSkRrdURvaXlhaUk3dndmWlpIeU1lNWdWVFRiaGgxUjdvcjZkZUs0MTItZ1dQY3VjblUtQVNURm9mc1pkanRVaHFzRkdaRGtVNnNZWm1GRC1pcUQzYWtiZ0s2RGZaTEpybFF1UmRuZlR2Rmt0RGVJSWhLZVJMcDBxV0pmMzVSZGpWRkVXb05EbUJ1bkRwY3lid3h5R1VPWl9LZFdTYTFQeGpaeUVXdkhXZw?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-19T21:04:56.000Z",
+          "title": "Breakout stock: CDSL gains 4%, up 30% from 52-week low; more upside ahead? - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdkpvZmNyZnE3NUlzUE4wcjBUWExSZEVNTDVXSlJSeUVSS25uYmFqVHlTcFhPbnRvTGlSUGUzYjJ4Q3YyN0VkZDFWOVM0c05LRUp3Vnl3OFpyNVdXS21Kd3c3TjBpLTBaRHNTZjBWVVBjXzUxZjdfSUVFeFJ4aXktWDgtUjJpSXNucEhTVG52a01zQ2tSNlZGOEZXcmpuX0pvalk4cXlXVXk3WGJSY3hKckhpUTZBOEo1dl93ZnREYzJPMzhVb3BFLUxhSXRsWHky0gHWAUFVX3lxTE5JLUlSZWNIMUtnZ2NCOW53VnpfUllPeU5RMFZnVWtpcjdHZUZ2cE8tei1WaXM4UmhHRlpCUVhSM1ItX1hFOUxwRmMxNXRhNGpoODFlaEJQWVhWSlpRTmJVVllHUFc4bEwyeTV1eGNTYmtKNlRIeUdUNDhydEkxeGtwb0JNM0VGTlNCbW0tU1dGTjFWSlQ3c1dZdHBlSW0tQ1V4dmt4NlRTcUg5UllqQWd4dTc4LVpHYkxFdkxZeWZTMkVqTmRNZElvanBwS3NmaWVfWGFMOUE?oc=5",
+          "source": "Business Standard",
+          "date": "2026-11-12T08:00:00.000Z",
           "sentiment": 100,
           "materiality": 45,
           "horizon": "Medium term"
         },
+        {
+          "title": "CDSL Q2 results: Profit grows 24% to ₹174 crore; demat account base expands 17% YoY - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXpGa3prMWo1RWMzZUNEMXlSUHlPWFdEekJ2azhfT0NiaEZKYmY1M0ZmcklmQkZQMnVoRXZDMGs2NjRROVZMRDBFODdtNlpvcTRNSGxpbTVyRkZlQlRYZXhvek4yNGNIb1R3bmdiTWpoTjFRQ1NIQnk5YlhjREdhd0YtUkF6M2p1X2pjeXRPandyX2U2b2dVWkotUjVHbGFraWNXaXJMbnR6U3JEd0xDeGJUbHlwazljTXNwaXNHV0FiRDdKQTAtb1d0RFJyc2lIb2fSAdcBQVVfeXFMTlFNSHpMcXgtNDFRX3BrYmZWZG1DOVFPY2FpQ2tMRHRzQlZjd0VoZXNXV2pBdlBhZnA4dEdXdDhLbVNyX1Y3Z245UEQxV29KanEwcnFJMWJoQ2p5Q1pCcFpmM2xPbjJCeGRwa1NFOTFIcVdrNHg2NTJGTFFVTEY1WUkzX05CWEhMWmZPdGRoWEhTZ2tmY19CYWJzU3p1TXp4d3FBYWRUVlF0czkzVnNoRGVsdTFiTFFRUUVzaU4wLU5qTm5vcEhEZDRYNzQzZlc2aC1DbmprY1E?oc=5",
+          "source": "CNBC TV18",
+          "date": "2026-10-31T07:00:00.000Z",
+          "sentiment": 100,
+          "materiality": 90,
+          "horizon": "Short term"
+        }
+      ]
+    },
+    "NH": {
+      "headlines": []
+    },
+    "FEDERALBNK": {
+      "headlines": [
         {
           "title": "Federal Bank FEDERALBNK Postal Ballot Results December 2026 - Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX09JblRmWVVRd1VQSUdRV2tJdDVYanNkMVVJeEw1OGdFLXdJbVBlazdUbGV2d2dSeXkwd1F5aTdfYXhycnZuc0x4UWszYW9vWDJFS2VHVDFHemtiOWRtX1BpNHE0WUFfRWJGUnVYSzB6OXN4MFBRSUNLemd5bHZjellSaTkxdmJRQ2t3OHR4OVd0VmJFelY2Zmw2TU9jZXJrOG83Yng5LURrc3RJYXFOSmUwNkRKM1Y4MlFhM2VYTEtHWTBxSUo3QkVZcXVERkhMQVE3dA?oc=5",
@@ -2033,6 +1912,15 @@
           "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
+        },
+        {
+          "title": "Federal Bank Q4FY26 Earnings Call: Record Profit, CASA Milestone & FY27 Strategy - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTEZtRWdBVzNtTlBtRFA5RGMzZ1dDSzhfWXdySzVuSkRrdURvaXlhaUk3dndmWlpIeU1lNWdWVFRiaGgxUjdvcjZkZUs0MTItZ1dQY3VjblUtQVNURm9mc1pkanRVaHFzRkdaRGtVNnNZWm1GRC1pcUQzYWtiZ0s2RGZaTEpybFF1UmRuZlR2Rmt0RGVJSWhLZVJMcDBxV0pmMzVSZGpWRkVXb05EbUJ1bkRwY3lid3h5R1VPWl9LZFdTYTFQeGpaeUVXdkhXZw?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-04-29T09:02:25.000Z",
+          "sentiment": 100,
+          "materiality": 45,
+          "horizon": "Medium term"
         },
         {
           "title": "Federal Bank Q4 Results 2026: Date, Revenue Estimates - Univest",
@@ -2051,7 +1939,7 @@
           "title": "Bajaj Holdings & Investment Ltd. Share Price Today - Bajaj Holdings & Investment Ltd. Stock Price Live NSE/BSE - CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGdsMFVHMnNTOXV4WFM1ZmNOeEx2RHM2MF9GczdIaUMwWnBENDlxbUJyTEQ1NEUtOHV4S3cxVEthOWlQeXVaMHQwekdreXlSeDloM21Hd1ZtTXVoSGYxcTI3ZVZZejE2VWFDRTNFUUFPRnpsLVBkOGwyZEszRTdsVVRLMzhlWFQ4OFEtWUhwQTBzUQ?oc=5",
           "source": "CNBC TV18",
-          "date": "2026-12-10T10:00:00.000Z",
+          "date": "2026-12-22T10:21:00.000Z",
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
@@ -2151,7 +2039,7 @@
         },
         {
           "title": "Sagility shares fall 4% despite 22% revenue growth in Q2: Should you buy, sell or hold? - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLUVlWUN1YmxTeDNRbDFVMmFnY1NDOTJ0OTRtN1FkUkVvRk5LZldzdHZ0UllVN0dnUXVSX3RES19NNVFYZnY5N05NX2lTY3FuTFFBMERJVEYyZ2FzbHVyY1lFV0xXa1JSZjFaTEFmajV1b3JkU2pUMXFpVFBZVjBObTRlT0dzYURlZHpIdlMzcVl6RU4tNVNSTmJweVRTb2REdEtTX0EzYTVzRlNMaW04S0lHNkZkOEdHVTdQb3hxTzJRdDRTb1J6REVXSFNnQnFtZnBHaXFNOWpGVGRONWRr0gHkAUFVX3lxTE5vc1V3Zy1CaVViTVlwNnVSYXZxMUNhYTZOc3pqdWF6c1RHSDJTSk5iZzFjUV8ySHdHODNtRTdEaUwzaS0wYjI0ZWFsOS1KdlN0NllkSjhhcFozU1FaRmYzZVljX1diTDJNZ1kzU2ZDVnVUdFRReG1YeGtZems1VjUxb2tlWTQtS2VnLXVrdHY3b0NPT2JPY0Q4dDZwdWZRemhhQUhsS2p4VjRFU2xOaVduTXNUNzN5MTEtek15S09reXF1a1N5UENsRGJPTEp1M0NzcktoSFdhdFJRTWprTGVnYWFXSA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLUVlWUN1YmxTeDNRbDFVMmFnY1NDOTJ0OTRtN1FkUkVvRk5LZldzdHZ0UllVN0dnUXVSX3RES19NNVFYZnY5N05NX2lTY3FuTFFBMERJVEYyZ2FzbHVyY1lFV0xXa1JSZjFaTEFmajV1b3JkU2pUMXFpVFBZVjBObTRlT0dzYURlZHpIdlMzcVl6RU4tNVNSTmJweVRTb2REdEtTX0EzYTVzRlNMaW04S0lHNkZkOEdHVTdQb3hxTzJRdDRTb1J6REVXSFNnQnFtZnBHaXFNOWpGVGRONWRr?oc=5",
           "source": "Moneycontrol.com",
           "date": "2026-10-23T07:00:00.000Z",
           "sentiment": 33,
@@ -2203,13 +2091,13 @@
     "TRENT": {
       "headlines": [
         {
-          "title": "Data Patterns Q2FY27 Results: Order book visibility hits ₹2,698 crore - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeExWcFNPaXRVYWFiQTVTejRWWTF4VWwzMjhLX3dBWkIyaVRqSzV4U3ZUdVdCLTF5c2tNbWctazdKek5TMGdFUGxKSzZMNUsxM1l2WlNQQUtzT1FLaTlDUEZuaU5UdU9ablRVY0FraWtnS3FYcUYwaEk1cUZUY2MyY2k0TDFIUDNHcWZ5b1NYZWhJWG9LLUl2QnJPRGE0NFRvZjgxeERGU0hfQQ?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-19T01:06:15.000Z",
-          "sentiment": 100,
-          "materiality": 90,
-          "horizon": "Short term"
+          "title": "Trent (NSEI:TRENT) - Stock Analysis - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZXFSWWpaSGJlTFBzbEU2LV80WTlaX3lnU3JmVl9ET0d3V3owdEY0RF91UU1VR1poQWhaWVNfekIzTjBJR0NtMTRJeFpSVXhqdFh0TzN5WHFWZ1RXNF92elF1dG5EVno4UWJuTUJ3?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-21T08:00:00.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
         },
         {
           "title": "Trent Q2 results: Revenue and net profit likely to see double digit growth aided by store expansion - Upstox",
@@ -2221,11 +2109,11 @@
           "horizon": "Long term"
         },
         {
-          "title": "Trent Q1 FY 2026-27 Results: Net Profit Rises 22% To Rs 518 Crore - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUNuNWF6SkpqaEdnaFFSSTNVbWlzcXhUZlR0R1Buc2pyWERaRlhRZUNjYXlpQktNUXctdUNhUXY4RExRRkdKeGVPdHpnbXZsSFg1RFRFcDlkTExPVnZtZzNNRnJpVE1rdEd4NEVFT0IyeWtCbjRCa3VMY241TnhudkdBOHA5WlVFa1E?oc=5",
-          "source": "Kotak Neo",
-          "date": "2026-08-06T07:00:00.000Z",
-          "sentiment": 100,
+          "title": "Harish Bhat exits Trent board ahead of Q2 results - ETHRWorld",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWRDQTZCMHJWQ0VIbVoybS1sSFFGZjBIdUJqLTlpVExfcHJmeDg1WmR4SFhHTWQzWHpDYmlHQ0dwRnl6cWtXLVRqOWdZTXFVYlFvT3JRMTlWdmVZQ0VWcWNEUGZ0aXBUbURlQXdOV3VYYlRYZzdYZnZBQ0JRcGUwZzEzcmJZSldlQmdzRXBkb21Nd2wzdm93bktqckdnN0F0SGNsT1dTOVZKNF9uc05Zd3ZMd9IBuAFBVV95cUxPWjA0MkM0dUNBTUVRNXZSLTVHSnFPRGEteHBoQW5sT3hMaFVwUE9JLWwyMGtXSlZQOVN1VzhuRmhlUllMeUZXTlBhWFJMOExGc1FhdmlpYS1hUS1WZ25qTmlfU19jaGRxcjlZdVdfRmRHdnZQQ3F5dWVtYTZqdWNaU3dxcTRYQVM4cDNyMmpLU0ZfUGxEVWVueVJoY2kxY3JlZDVnUXRJZzRsMzFaaGw2M2d5ZHpkOS1l?oc=5",
+          "source": "ETHRWorld",
+          "date": "2026-10-21T07:00:00.000Z",
+          "sentiment": 0,
           "materiality": 90,
           "horizon": "Short term"
         }
@@ -2233,15 +2121,6 @@
     },
     "BANKINDIA": {
       "headlines": [
-        {
-          "title": "Federal Bank Q4FY26 Earnings Call: Record Profit, CASA Milestone & FY27 Strategy - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTEZtRWdBVzNtTlBtRFA5RGMzZ1dDSzhfWXdySzVuSkRrdURvaXlhaUk3dndmWlpIeU1lNWdWVFRiaGgxUjdvcjZkZUs0MTItZ1dQY3VjblUtQVNURm9mc1pkanRVaHFzRkdaRGtVNnNZWm1GRC1pcUQzYWtiZ0s2RGZaTEpybFF1UmRuZlR2Rmt0RGVJSWhLZVJMcDBxV0pmMzVSZGpWRkVXb05EbUJ1bkRwY3lid3h5R1VPWl9LZFdTYTFQeGpaeUVXdkhXZw?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-19T21:04:56.000Z",
-          "sentiment": 100,
-          "materiality": 45,
-          "horizon": "Medium term"
-        },
         {
           "title": "Bank of India (NSE:BANKINDIA): Why Did It Change Its Statutory Central Auditors for FY27? - Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzNNZGN0RXNvUC1QdFhOVjRZcUczbjNaVGN6Nm1PSWFmaXJTdmdKSE5LSzJwdkctcFlUbF84Q0xsQ19vd0tfSjk1d3VXaWpWMmhJd0diNXNzUTVHRExvRG1DYmxSbkM0MHhQOExhNzVCR3FCeWZWUmlRZUZDZnBhaTNmXzc0SzVIMWRmUFdmZXZIYVk4aXFTWXZaSzZjQ2VoMmpOUzcwTWJiYlBkTTREbGd3Z1N2NEFYWGVYVmN5VzItOVh1ZmY0WVhKUUw?oc=5",
@@ -2252,10 +2131,19 @@
           "horizon": "Medium term"
         },
         {
-          "title": "Bank of India Estimates – NSE:BANKINDIA - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QUEJWVG1ROUFXczA0Q216SFcxekNibnNQeUFVUFl3Tm9ERzlydTk2ZXF3UmFrWjhYcGtucVhLVWRGbm12aDVtMktfVnEwRzljcDBfTHpjZnIwN01lTmRMLXZYSTZWQjJaTU1sdVFxLVRqVnNQVFFOZkJCdw?oc=5",
-          "source": "TradingView",
-          "date": "2026-10-23T17:18:15.000Z",
+          "title": "Bank of India discloses Orion V Conference attendees including Axis Pension - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbGpJdVZSWm1mSzJYdkI0V0o1dzFQbVg5Wmtscmd2RnBteTR5X3VyNnpQYlNUTXlDZGl3eThRVTdtbnZrUGhwOW54dG5mUWN1cG1NNmozTjRUSVQyTVJJM3lvOXZlblJoT3BGMmpTbTZPY0FfWVN6ajRDX3FYbGJRUm1BdkNiOGJhaldydVlmTlh3ekcyVkFkd1lDakRDQWVIeThkcXY3SEdiUTFOSGM5b3RPUU5mNzVhT3FmT1d3WU4?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-12-02T10:47:58.000Z",
+          "sentiment": 0,
+          "materiality": 45,
+          "horizon": "Medium term"
+        },
+        {
+          "title": "Best PSU Bank Stocks in India 2027: SBI, Bank of Baroda and More - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VR0ZvaFM3amhrU0dwTkxaMjBVQVNpcUJheVhaSmY1eThjYXJoUDNaZkdrUWVtcUVydFpNV2p3Y25uVjJWXzJOajNkWkc3V2lHQ1hNOHdUbzB0WkV1R1E0U3l2Q0c?oc=5",
+          "source": "Univest",
+          "date": "2026-12-04T08:00:00.000Z",
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
@@ -2277,7 +2165,7 @@
           "title": "K P R Mill Share Price Target 2026 Analyst Forecast - Univest",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPc2llY2wwYk5BYl9PRmVwa2VUaDQxNE53MEhBMFVDR0tSa3JoeVRHWjdYMVFJNjBIbUtUejhCVjVpU0JSaDZBV3VhZ0VQSlFYYzZ0V08xal9NSUxJTkdXeVh0OHpTeklmbGx3?oc=5",
           "source": "Univest",
-          "date": "2026-11-23T08:00:00.000Z",
+          "date": "1970-01-01T00:00:00.000Z",
           "sentiment": 0,
           "materiality": 45,
           "horizon": "Medium term"
